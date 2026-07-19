@@ -1,0 +1,19 @@
+package com.aliyun.oss;
+
+import org.springframework.boot.autoconfigure.condition.ConditionalOnMissingBean;
+import org.springframework.boot.context.properties.EnableConfigurationProperties;
+import org.springframework.context.annotation.Bean;
+import org.springframework.context.annotation.Configuration;
+
+/**
+ *  auto configuration class for aliyun oss
+ */
+@Configuration
+@EnableConfigurationProperties({AliyunOSSProperties.class})
+public class AliyunOSSAutoConfiguration {
+  @Bean
+  @ConditionalOnMissingBean
+  public AliyunOSSOperator aliyunOSSOperator(AliyunOSSProperties aliyunOSSProperties) {
+    return new AliyunOSSOperator(aliyunOSSProperties);
+  }
+}

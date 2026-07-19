@@ -1,0 +1,753 @@
+2026-07-08 00:46:11.522 [http-nio-8080-exec-8] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-08 00:46:28.683 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Retrograde clock change detected (housekeeper delta=28s62ms), soft-evicting connections from pool.
+2026-07-08 00:47:24.554 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=55s876ms).
+2026-07-08 01:07:53.865 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=20m29s306ms).
+2026-07-08 01:08:22.789 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Retrograde clock change detected (housekeeper delta=28s929ms), soft-evicting connections from pool.
+2026-07-08 01:24:28.365 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=16m5s576ms).
+2026-07-08 01:39:29.177 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=12m762ms).
+2026-07-08 01:49:45.075 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m45s249ms).
+2026-07-08 02:00:04.289 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m49s209ms).
+2026-07-08 02:10:21.642 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m47s332ms).
+2026-07-08 02:20:08.822 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m47s180ms).
+2026-07-08 02:30:24.074 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m45s246ms).
+2026-07-08 02:34:50.219 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=3m56s134ms).
+2026-07-08 02:44:37.277 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m47s58ms).
+2026-07-08 02:54:54.610 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m47s325ms).
+2026-07-08 03:05:11.870 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m47s242ms).
+2026-07-08 03:14:58.974 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m47s104ms).
+2026-07-08 03:25:16.115 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m47s135ms).
+2026-07-08 03:35:33.411 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m47s287ms).
+2026-07-08 03:45:48.728 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m45s296ms).
+2026-07-08 03:55:37.759 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m49s38ms).
+2026-07-08 04:05:54.800 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m47s18ms).
+2026-07-08 04:16:12.160 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m47s346ms).
+2026-07-08 04:25:59.439 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m47s279ms).
+2026-07-08 04:36:16.696 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m47s243ms).
+2026-07-08 04:46:33.931 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m47s211ms).
+2026-07-08 04:56:21.372 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m47s441ms).
+2026-07-08 05:01:24.061 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=4m32s684ms).
+2026-07-08 05:12:11.343 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m47s266ms).
+2026-07-08 05:21:58.541 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m47s198ms).
+2026-07-08 05:32:15.395 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m46s843ms).
+2026-07-08 05:42:32.859 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m47s452ms).
+2026-07-08 05:52:20.028 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m47s169ms).
+2026-07-08 06:02:37.329 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m47s292ms).
+2026-07-08 06:12:54.684 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m47s320ms).
+2026-07-08 06:22:41.825 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m47s141ms).
+2026-07-08 06:32:59.214 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m47s361ms).
+2026-07-08 06:43:16.439 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m47s208ms).
+2026-07-08 06:53:33.781 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m47s336ms).
+2026-07-08 07:03:21.079 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m47s297ms).
+2026-07-08 07:13:38.175 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m47s86ms).
+2026-07-08 07:23:55.371 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m47s184ms).
+2026-07-08 07:34:12.760 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m47s381ms).
+2026-07-08 07:43:59.641 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m46s881ms).
+2026-07-08 07:54:17.303 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m47s297ms).
+2026-07-08 08:04:34.181 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m46s861ms).
+2026-07-08 08:14:20.146 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m45s965ms).
+2026-07-08 08:14:49.988 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Retrograde clock change detected (housekeeper delta=29s842ms), soft-evicting connections from pool.
+2026-07-08 08:24:07.842 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m17s854ms).
+2026-07-08 08:52:55.905 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=28m48s60ms).
+2026-07-08 08:55:42.507 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2m46s549ms).
+2026-07-08 09:10:36.594 [http-nio-8080-exec-10] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-08 09:28:13.138 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Retrograde clock change detected (housekeeper delta=29s856ms), soft-evicting connections from pool.
+2026-07-08 10:22:34.924 [SpringApplicationShutdownHook] INFO  org.springframework.boot.tomcat.GracefulShutdown-Commencing graceful shutdown. Waiting for active requests to complete
+2026-07-08 10:22:37.382 [tomcat-shutdown] INFO  org.springframework.boot.tomcat.GracefulShutdown-Graceful shutdown complete
+2026-07-08 10:22:37.605 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Shutdown initiated...
+2026-07-08 10:22:37.701 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Shutdown completed.
+2026-07-08 10:47:25.450 [main] INFO  com.zzy.TilasWebManagementApplication-Starting TilasWebManagementApplication using Java 17.0.18 with PID 1349 (/Users/zhangzhengyang/code/web-ai-project/web-ai-project02/tilas-web-management/target/classes started by zhangzhengyang in /Users/zhangzhengyang/code/web-ai-project/web-ai-project02)
+2026-07-08 10:47:25.457 [main] INFO  com.zzy.TilasWebManagementApplication-No active profile set, falling back to 1 default profile: "default"
+2026-07-08 10:47:30.978 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer-Tomcat initialized with port 8080 (http)
+2026-07-08 10:47:31.012 [main] INFO  org.apache.coyote.http11.Http11NioProtocol-Initializing ProtocolHandler ["http-nio-8080"]
+2026-07-08 10:47:31.015 [main] INFO  org.apache.catalina.core.StandardService-Starting service [Tomcat]
+2026-07-08 10:47:31.016 [main] INFO  org.apache.catalina.core.StandardEngine-Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-07-08 10:47:31.171 [main] INFO  o.s.b.w.c.servlet.WebApplicationContextInitializer-Root WebApplicationContext: initialization completed in 5298 ms
+2026-07-08 10:47:34.892 [main] INFO  org.apache.coyote.http11.Http11NioProtocol-Starting ProtocolHandler ["http-nio-8080"]
+2026-07-08 10:47:35.143 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer-Tomcat started on port 8080 (http) with context path '/'
+2026-07-08 10:47:39.437 [main] INFO  com.zzy.TilasWebManagementApplication-Started TilasWebManagementApplication in 17.494 seconds (process running for 22.722)
+2026-07-08 11:53:52.019 [http-nio-8080-exec-1] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]-Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-07-08 11:53:52.032 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet-Initializing Servlet 'dispatcherServlet'
+2026-07-08 11:53:52.604 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet-Completed initialization in 64 ms
+2026-07-08 11:53:52.771 [http-nio-8080-exec-1] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-08 11:53:52.979 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Starting...
+2026-07-08 11:53:54.806 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@5bf47be4
+2026-07-08 11:53:54.812 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Start completed.
+2026-07-08 12:27:16.714 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=51s115ms).
+2026-07-08 12:28:32.850 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=46s87ms).
+2026-07-08 12:32:21.264 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Retrograde clock change detected (housekeeper delta=28s255ms), soft-evicting connections from pool.
+2026-07-08 12:52:11.339 [http-nio-8080-exec-2] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-08 12:56:40.200 [http-nio-8080-exec-3] INFO  org.apache.coyote.http11.Http11Processor-Error parsing HTTP request header
+ Note: further occurrences of HTTP request parsing errors will be logged at DEBUG level.
+java.lang.IllegalArgumentException: Invalid character found in the request target [/emps?name=${name}&gender=${gender}&begin=${begin}&end=${end}&page=${page}&pageSize=${pageSize} ]. The valid characters are defined in RFC 7230 and RFC 3986
+	at org.apache.coyote.http11.Http11InputBuffer.parseRequestLine(Http11InputBuffer.java:466)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:270)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1801)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+2026-07-08 13:01:05.166 [SpringApplicationShutdownHook] INFO  org.springframework.boot.tomcat.GracefulShutdown-Commencing graceful shutdown. Waiting for active requests to complete
+2026-07-08 13:01:07.270 [tomcat-shutdown] INFO  org.springframework.boot.tomcat.GracefulShutdown-Graceful shutdown complete
+2026-07-08 13:01:07.309 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Shutdown initiated...
+2026-07-08 13:01:07.337 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Shutdown completed.
+2026-07-08 13:01:21.198 [main] INFO  com.zzy.TilasWebManagementApplication-Starting TilasWebManagementApplication using Java 17.0.18 with PID 5009 (/Users/zhangzhengyang/code/web-ai-project/web-ai-project02/tilas-web-management/target/classes started by zhangzhengyang in /Users/zhangzhengyang/code/web-ai-project/web-ai-project02)
+2026-07-08 13:01:21.205 [main] INFO  com.zzy.TilasWebManagementApplication-No active profile set, falling back to 1 default profile: "default"
+2026-07-08 13:01:23.520 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer-Tomcat initialized with port 8080 (http)
+2026-07-08 13:01:23.542 [main] INFO  org.apache.coyote.http11.Http11NioProtocol-Initializing ProtocolHandler ["http-nio-8080"]
+2026-07-08 13:01:23.545 [main] INFO  org.apache.catalina.core.StandardService-Starting service [Tomcat]
+2026-07-08 13:01:23.546 [main] INFO  org.apache.catalina.core.StandardEngine-Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-07-08 13:01:23.656 [main] INFO  o.s.b.w.c.servlet.WebApplicationContextInitializer-Root WebApplicationContext: initialization completed in 2348 ms
+2026-07-08 13:01:25.438 [main] INFO  org.apache.coyote.http11.Http11NioProtocol-Starting ProtocolHandler ["http-nio-8080"]
+2026-07-08 13:01:25.466 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer-Tomcat started on port 8080 (http) with context path '/'
+2026-07-08 13:01:27.555 [main] INFO  com.zzy.TilasWebManagementApplication-Started TilasWebManagementApplication in 7.651 seconds (process running for 14.609)
+2026-07-08 13:03:14.589 [http-nio-8080-exec-1] INFO  org.apache.coyote.http11.Http11Processor-Error parsing HTTP request header
+ Note: further occurrences of HTTP request parsing errors will be logged at DEBUG level.
+java.lang.IllegalArgumentException: Invalid character found in the request target [/emps?name=${name}&gender=${gender}&begin=${begin}&end=${end}&page=${page}&pageSize=${pageSize} ]. The valid characters are defined in RFC 7230 and RFC 3986
+	at org.apache.coyote.http11.Http11InputBuffer.parseRequestLine(Http11InputBuffer.java:466)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:270)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1801)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+2026-07-08 13:06:59.997 [SpringApplicationShutdownHook] INFO  org.springframework.boot.tomcat.GracefulShutdown-Commencing graceful shutdown. Waiting for active requests to complete
+2026-07-08 13:07:02.332 [tomcat-shutdown] INFO  org.springframework.boot.tomcat.GracefulShutdown-Graceful shutdown complete
+2026-07-08 13:07:14.322 [main] INFO  com.zzy.TilasWebManagementApplication-Starting TilasWebManagementApplication using Java 17.0.18 with PID 5189 (/Users/zhangzhengyang/code/web-ai-project/web-ai-project02/tilas-web-management/target/classes started by zhangzhengyang in /Users/zhangzhengyang/code/web-ai-project/web-ai-project02)
+2026-07-08 13:07:14.333 [main] INFO  com.zzy.TilasWebManagementApplication-No active profile set, falling back to 1 default profile: "default"
+2026-07-08 13:07:17.802 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer-Tomcat initialized with port 8080 (http)
+2026-07-08 13:07:17.818 [main] INFO  org.apache.coyote.http11.Http11NioProtocol-Initializing ProtocolHandler ["http-nio-8080"]
+2026-07-08 13:07:17.821 [main] INFO  org.apache.catalina.core.StandardService-Starting service [Tomcat]
+2026-07-08 13:07:17.821 [main] INFO  org.apache.catalina.core.StandardEngine-Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-07-08 13:07:17.973 [main] INFO  o.s.b.w.c.servlet.WebApplicationContextInitializer-Root WebApplicationContext: initialization completed in 3462 ms
+2026-07-08 13:07:21.444 [main] INFO  org.apache.coyote.http11.Http11NioProtocol-Starting ProtocolHandler ["http-nio-8080"]
+2026-07-08 13:07:21.468 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer-Tomcat started on port 8080 (http) with context path '/'
+2026-07-08 13:07:25.409 [main] INFO  com.zzy.TilasWebManagementApplication-Started TilasWebManagementApplication in 12.855 seconds (process running for 18.216)
+2026-07-08 13:07:29.805 [http-nio-8080-exec-1] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]-Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-07-08 13:07:29.816 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet-Initializing Servlet 'dispatcherServlet'
+2026-07-08 13:07:29.840 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet-Completed initialization in 23 ms
+2026-07-08 13:07:30.778 [http-nio-8080-exec-1] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=1, pageSize=10)
+2026-07-08 13:07:32.302 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Starting...
+2026-07-08 13:07:34.402 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@312bb10b
+2026-07-08 13:07:34.407 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Start completed.
+2026-07-08 13:07:46.796 [http-nio-8080-exec-2] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=1, pageSize=10)
+2026-07-08 13:08:01.639 [http-nio-8080-exec-3] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=李, gender=null, begin=null, end=null, page=1, pageSize=10)
+2026-07-08 13:08:06.897 [http-nio-8080-exec-4] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=1, begin=null, end=null, page=1, pageSize=10)
+2026-07-08 13:08:09.402 [http-nio-8080-exec-5] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=2, begin=null, end=null, page=1, pageSize=10)
+2026-07-08 13:08:30.905 [http-nio-8080-exec-6] ERROR com.zzy.exception.GlobalExceptionHandler-Exception caught in GlobalExceptionHandler: 
+org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public com.zzy.pojo.Result com.zzy.controller.EmpController.PageFind(com.zzy.pojo.EmpQueryParam) with 2 errors: [Field error in object 'empQueryParam' on field 'begin': rejected value [2012/07/03]; codes [typeMismatch.empQueryParam.begin,typeMismatch.begin,typeMismatch.java.time.LocalDate,typeMismatch]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [empQueryParam.begin,begin]; arguments []; default message [begin]]; default message [Failed to convert property value of type 'java.lang.String' to required type 'java.time.LocalDate' for property 'begin'; Failed to convert from type [java.lang.String] to type [@org.springframework.format.annotation.DateTimeFormat java.time.LocalDate] for value [2012/07/03]]] [Field error in object 'empQueryParam' on field 'end': rejected value [2026/08/22]; codes [typeMismatch.empQueryParam.end,typeMismatch.end,typeMismatch.java.time.LocalDate,typeMismatch]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [empQueryParam.end,end]; arguments []; default message [end]]; default message [Failed to convert property value of type 'java.lang.String' to required type 'java.time.LocalDate' for property 'end'; Failed to convert from type [java.lang.String] to type [@org.springframework.format.annotation.DateTimeFormat java.time.LocalDate] for value [2026/08/22]]] 
+	at org.springframework.web.method.annotation.ModelAttributeMethodProcessor.resolveArgument(ModelAttributeMethodProcessor.java:157)
+	at org.springframework.web.method.support.HandlerMethodArgumentResolverComposite.resolveArgument(HandlerMethodArgumentResolverComposite.java:122)
+	at org.springframework.web.method.support.InvocableHandlerMethod.getMethodArgumentValues(InvocableHandlerMethod.java:224)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:174)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1000)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:892)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:622)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1801)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+2026-07-08 13:08:32.247 [http-nio-8080-exec-7] ERROR com.zzy.exception.GlobalExceptionHandler-Exception caught in GlobalExceptionHandler: 
+org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public com.zzy.pojo.Result com.zzy.controller.EmpController.PageFind(com.zzy.pojo.EmpQueryParam) with 2 errors: [Field error in object 'empQueryParam' on field 'begin': rejected value [2012/07/03]; codes [typeMismatch.empQueryParam.begin,typeMismatch.begin,typeMismatch.java.time.LocalDate,typeMismatch]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [empQueryParam.begin,begin]; arguments []; default message [begin]]; default message [Failed to convert property value of type 'java.lang.String' to required type 'java.time.LocalDate' for property 'begin'; Failed to convert from type [java.lang.String] to type [@org.springframework.format.annotation.DateTimeFormat java.time.LocalDate] for value [2012/07/03]]] [Field error in object 'empQueryParam' on field 'end': rejected value [2026/08/22]; codes [typeMismatch.empQueryParam.end,typeMismatch.end,typeMismatch.java.time.LocalDate,typeMismatch]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [empQueryParam.end,end]; arguments []; default message [end]]; default message [Failed to convert property value of type 'java.lang.String' to required type 'java.time.LocalDate' for property 'end'; Failed to convert from type [java.lang.String] to type [@org.springframework.format.annotation.DateTimeFormat java.time.LocalDate] for value [2026/08/22]]] 
+	at org.springframework.web.method.annotation.ModelAttributeMethodProcessor.resolveArgument(ModelAttributeMethodProcessor.java:157)
+	at org.springframework.web.method.support.HandlerMethodArgumentResolverComposite.resolveArgument(HandlerMethodArgumentResolverComposite.java:122)
+	at org.springframework.web.method.support.InvocableHandlerMethod.getMethodArgumentValues(InvocableHandlerMethod.java:224)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:174)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1000)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:892)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:622)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1801)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+2026-07-08 13:08:33.534 [http-nio-8080-exec-8] ERROR com.zzy.exception.GlobalExceptionHandler-Exception caught in GlobalExceptionHandler: 
+org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public com.zzy.pojo.Result com.zzy.controller.EmpController.PageFind(com.zzy.pojo.EmpQueryParam) with 2 errors: [Field error in object 'empQueryParam' on field 'begin': rejected value [2012/07/03]; codes [typeMismatch.empQueryParam.begin,typeMismatch.begin,typeMismatch.java.time.LocalDate,typeMismatch]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [empQueryParam.begin,begin]; arguments []; default message [begin]]; default message [Failed to convert property value of type 'java.lang.String' to required type 'java.time.LocalDate' for property 'begin'; Failed to convert from type [java.lang.String] to type [@org.springframework.format.annotation.DateTimeFormat java.time.LocalDate] for value [2012/07/03]]] [Field error in object 'empQueryParam' on field 'end': rejected value [2026/08/22]; codes [typeMismatch.empQueryParam.end,typeMismatch.end,typeMismatch.java.time.LocalDate,typeMismatch]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [empQueryParam.end,end]; arguments []; default message [end]]; default message [Failed to convert property value of type 'java.lang.String' to required type 'java.time.LocalDate' for property 'end'; Failed to convert from type [java.lang.String] to type [@org.springframework.format.annotation.DateTimeFormat java.time.LocalDate] for value [2026/08/22]]] 
+	at org.springframework.web.method.annotation.ModelAttributeMethodProcessor.resolveArgument(ModelAttributeMethodProcessor.java:157)
+	at org.springframework.web.method.support.HandlerMethodArgumentResolverComposite.resolveArgument(HandlerMethodArgumentResolverComposite.java:122)
+	at org.springframework.web.method.support.InvocableHandlerMethod.getMethodArgumentValues(InvocableHandlerMethod.java:224)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:174)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1000)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:892)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:622)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1801)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+2026-07-08 13:09:12.794 [http-nio-8080-exec-9] ERROR com.zzy.exception.GlobalExceptionHandler-Exception caught in GlobalExceptionHandler: 
+org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public com.zzy.pojo.Result com.zzy.controller.EmpController.PageFind(com.zzy.pojo.EmpQueryParam) with 2 errors: [Field error in object 'empQueryParam' on field 'begin': rejected value [2012/07/03]; codes [typeMismatch.empQueryParam.begin,typeMismatch.begin,typeMismatch.java.time.LocalDate,typeMismatch]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [empQueryParam.begin,begin]; arguments []; default message [begin]]; default message [Failed to convert property value of type 'java.lang.String' to required type 'java.time.LocalDate' for property 'begin'; Failed to convert from type [java.lang.String] to type [@org.springframework.format.annotation.DateTimeFormat java.time.LocalDate] for value [2012/07/03]]] [Field error in object 'empQueryParam' on field 'end': rejected value [2026/08/22]; codes [typeMismatch.empQueryParam.end,typeMismatch.end,typeMismatch.java.time.LocalDate,typeMismatch]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [empQueryParam.end,end]; arguments []; default message [end]]; default message [Failed to convert property value of type 'java.lang.String' to required type 'java.time.LocalDate' for property 'end'; Failed to convert from type [java.lang.String] to type [@org.springframework.format.annotation.DateTimeFormat java.time.LocalDate] for value [2026/08/22]]] 
+	at org.springframework.web.method.annotation.ModelAttributeMethodProcessor.resolveArgument(ModelAttributeMethodProcessor.java:157)
+	at org.springframework.web.method.support.HandlerMethodArgumentResolverComposite.resolveArgument(HandlerMethodArgumentResolverComposite.java:122)
+	at org.springframework.web.method.support.InvocableHandlerMethod.getMethodArgumentValues(InvocableHandlerMethod.java:224)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:174)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1000)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:892)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:622)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1801)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+2026-07-08 13:09:13.480 [http-nio-8080-exec-10] ERROR com.zzy.exception.GlobalExceptionHandler-Exception caught in GlobalExceptionHandler: 
+org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public com.zzy.pojo.Result com.zzy.controller.EmpController.PageFind(com.zzy.pojo.EmpQueryParam) with 2 errors: [Field error in object 'empQueryParam' on field 'begin': rejected value [2012/07/03]; codes [typeMismatch.empQueryParam.begin,typeMismatch.begin,typeMismatch.java.time.LocalDate,typeMismatch]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [empQueryParam.begin,begin]; arguments []; default message [begin]]; default message [Failed to convert property value of type 'java.lang.String' to required type 'java.time.LocalDate' for property 'begin'; Failed to convert from type [java.lang.String] to type [@org.springframework.format.annotation.DateTimeFormat java.time.LocalDate] for value [2012/07/03]]] [Field error in object 'empQueryParam' on field 'end': rejected value [2026/08/22]; codes [typeMismatch.empQueryParam.end,typeMismatch.end,typeMismatch.java.time.LocalDate,typeMismatch]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [empQueryParam.end,end]; arguments []; default message [end]]; default message [Failed to convert property value of type 'java.lang.String' to required type 'java.time.LocalDate' for property 'end'; Failed to convert from type [java.lang.String] to type [@org.springframework.format.annotation.DateTimeFormat java.time.LocalDate] for value [2026/08/22]]] 
+	at org.springframework.web.method.annotation.ModelAttributeMethodProcessor.resolveArgument(ModelAttributeMethodProcessor.java:157)
+	at org.springframework.web.method.support.HandlerMethodArgumentResolverComposite.resolveArgument(HandlerMethodArgumentResolverComposite.java:122)
+	at org.springframework.web.method.support.InvocableHandlerMethod.getMethodArgumentValues(InvocableHandlerMethod.java:224)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:174)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1000)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:892)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:622)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1801)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+2026-07-08 13:09:15.964 [http-nio-8080-exec-1] ERROR com.zzy.exception.GlobalExceptionHandler-Exception caught in GlobalExceptionHandler: 
+org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public com.zzy.pojo.Result com.zzy.controller.EmpController.PageFind(com.zzy.pojo.EmpQueryParam) with 2 errors: [Field error in object 'empQueryParam' on field 'begin': rejected value [2012/07/03]; codes [typeMismatch.empQueryParam.begin,typeMismatch.begin,typeMismatch.java.time.LocalDate,typeMismatch]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [empQueryParam.begin,begin]; arguments []; default message [begin]]; default message [Failed to convert property value of type 'java.lang.String' to required type 'java.time.LocalDate' for property 'begin'; Failed to convert from type [java.lang.String] to type [@org.springframework.format.annotation.DateTimeFormat java.time.LocalDate] for value [2012/07/03]]] [Field error in object 'empQueryParam' on field 'end': rejected value [2026/08/22]; codes [typeMismatch.empQueryParam.end,typeMismatch.end,typeMismatch.java.time.LocalDate,typeMismatch]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [empQueryParam.end,end]; arguments []; default message [end]]; default message [Failed to convert property value of type 'java.lang.String' to required type 'java.time.LocalDate' for property 'end'; Failed to convert from type [java.lang.String] to type [@org.springframework.format.annotation.DateTimeFormat java.time.LocalDate] for value [2026/08/22]]] 
+	at org.springframework.web.method.annotation.ModelAttributeMethodProcessor.resolveArgument(ModelAttributeMethodProcessor.java:157)
+	at org.springframework.web.method.support.HandlerMethodArgumentResolverComposite.resolveArgument(HandlerMethodArgumentResolverComposite.java:122)
+	at org.springframework.web.method.support.InvocableHandlerMethod.getMethodArgumentValues(InvocableHandlerMethod.java:224)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:174)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1000)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:892)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:622)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1801)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+2026-07-08 13:10:07.904 [http-nio-8080-exec-2] ERROR com.zzy.exception.GlobalExceptionHandler-Exception caught in GlobalExceptionHandler: 
+org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public com.zzy.pojo.Result com.zzy.controller.EmpController.PageFind(com.zzy.pojo.EmpQueryParam) with 2 errors: [Field error in object 'empQueryParam' on field 'begin': rejected value [2012/07/03]; codes [typeMismatch.empQueryParam.begin,typeMismatch.begin,typeMismatch.java.time.LocalDate,typeMismatch]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [empQueryParam.begin,begin]; arguments []; default message [begin]]; default message [Failed to convert property value of type 'java.lang.String' to required type 'java.time.LocalDate' for property 'begin'; Failed to convert from type [java.lang.String] to type [@org.springframework.format.annotation.DateTimeFormat java.time.LocalDate] for value [2012/07/03]]] [Field error in object 'empQueryParam' on field 'end': rejected value [2026/08/22]; codes [typeMismatch.empQueryParam.end,typeMismatch.end,typeMismatch.java.time.LocalDate,typeMismatch]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [empQueryParam.end,end]; arguments []; default message [end]]; default message [Failed to convert property value of type 'java.lang.String' to required type 'java.time.LocalDate' for property 'end'; Failed to convert from type [java.lang.String] to type [@org.springframework.format.annotation.DateTimeFormat java.time.LocalDate] for value [2026/08/22]]] 
+	at org.springframework.web.method.annotation.ModelAttributeMethodProcessor.resolveArgument(ModelAttributeMethodProcessor.java:157)
+	at org.springframework.web.method.support.HandlerMethodArgumentResolverComposite.resolveArgument(HandlerMethodArgumentResolverComposite.java:122)
+	at org.springframework.web.method.support.InvocableHandlerMethod.getMethodArgumentValues(InvocableHandlerMethod.java:224)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:174)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1000)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:892)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:622)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1801)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+2026-07-08 13:10:21.403 [http-nio-8080-exec-3] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=1, pageSize=10)
+2026-07-08 13:10:23.705 [http-nio-8080-exec-4] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=1, begin=null, end=null, page=1, pageSize=10)
+2026-07-08 13:10:24.552 [http-nio-8080-exec-5] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=1, begin=null, end=null, page=1, pageSize=10)
+2026-07-08 13:10:30.579 [http-nio-8080-exec-6] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=2, begin=null, end=null, page=1, pageSize=10)
+2026-07-08 13:10:38.139 [http-nio-8080-exec-7] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=1, begin=null, end=null, page=1, pageSize=10)
+2026-07-08 13:10:53.505 [http-nio-8080-exec-8] ERROR com.zzy.exception.GlobalExceptionHandler-Exception caught in GlobalExceptionHandler: 
+org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public com.zzy.pojo.Result com.zzy.controller.EmpController.PageFind(com.zzy.pojo.EmpQueryParam) with 2 errors: [Field error in object 'empQueryParam' on field 'begin': rejected value [2002/07/03]; codes [typeMismatch.empQueryParam.begin,typeMismatch.begin,typeMismatch.java.time.LocalDate,typeMismatch]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [empQueryParam.begin,begin]; arguments []; default message [begin]]; default message [Failed to convert property value of type 'java.lang.String' to required type 'java.time.LocalDate' for property 'begin'; Failed to convert from type [java.lang.String] to type [@org.springframework.format.annotation.DateTimeFormat java.time.LocalDate] for value [2002/07/03]]] [Field error in object 'empQueryParam' on field 'end': rejected value [2017/08/23]; codes [typeMismatch.empQueryParam.end,typeMismatch.end,typeMismatch.java.time.LocalDate,typeMismatch]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [empQueryParam.end,end]; arguments []; default message [end]]; default message [Failed to convert property value of type 'java.lang.String' to required type 'java.time.LocalDate' for property 'end'; Failed to convert from type [java.lang.String] to type [@org.springframework.format.annotation.DateTimeFormat java.time.LocalDate] for value [2017/08/23]]] 
+	at org.springframework.web.method.annotation.ModelAttributeMethodProcessor.resolveArgument(ModelAttributeMethodProcessor.java:157)
+	at org.springframework.web.method.support.HandlerMethodArgumentResolverComposite.resolveArgument(HandlerMethodArgumentResolverComposite.java:122)
+	at org.springframework.web.method.support.InvocableHandlerMethod.getMethodArgumentValues(InvocableHandlerMethod.java:224)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:174)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1000)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:892)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:622)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1801)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+2026-07-08 13:11:00.855 [http-nio-8080-exec-9] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=1, pageSize=10)
+2026-07-08 13:11:19.198 [http-nio-8080-exec-10] ERROR com.zzy.exception.GlobalExceptionHandler-Exception caught in GlobalExceptionHandler: 
+org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public com.zzy.pojo.Result com.zzy.controller.EmpController.PageFind(com.zzy.pojo.EmpQueryParam) with 2 errors: [Field error in object 'empQueryParam' on field 'begin': rejected value [2018/07/03]; codes [typeMismatch.empQueryParam.begin,typeMismatch.begin,typeMismatch.java.time.LocalDate,typeMismatch]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [empQueryParam.begin,begin]; arguments []; default message [begin]]; default message [Failed to convert property value of type 'java.lang.String' to required type 'java.time.LocalDate' for property 'begin'; Failed to convert from type [java.lang.String] to type [@org.springframework.format.annotation.DateTimeFormat java.time.LocalDate] for value [2018/07/03]]] [Field error in object 'empQueryParam' on field 'end': rejected value [2026/08/15]; codes [typeMismatch.empQueryParam.end,typeMismatch.end,typeMismatch.java.time.LocalDate,typeMismatch]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [empQueryParam.end,end]; arguments []; default message [end]]; default message [Failed to convert property value of type 'java.lang.String' to required type 'java.time.LocalDate' for property 'end'; Failed to convert from type [java.lang.String] to type [@org.springframework.format.annotation.DateTimeFormat java.time.LocalDate] for value [2026/08/15]]] 
+	at org.springframework.web.method.annotation.ModelAttributeMethodProcessor.resolveArgument(ModelAttributeMethodProcessor.java:157)
+	at org.springframework.web.method.support.HandlerMethodArgumentResolverComposite.resolveArgument(HandlerMethodArgumentResolverComposite.java:122)
+	at org.springframework.web.method.support.InvocableHandlerMethod.getMethodArgumentValues(InvocableHandlerMethod.java:224)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:174)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1000)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:892)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:622)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1801)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+2026-07-08 13:12:07.892 [http-nio-8080-exec-1] ERROR com.zzy.exception.GlobalExceptionHandler-Exception caught in GlobalExceptionHandler: 
+org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public com.zzy.pojo.Result com.zzy.controller.EmpController.PageFind(com.zzy.pojo.EmpQueryParam) with 2 errors: [Field error in object 'empQueryParam' on field 'begin': rejected value [2018/07/03]; codes [typeMismatch.empQueryParam.begin,typeMismatch.begin,typeMismatch.java.time.LocalDate,typeMismatch]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [empQueryParam.begin,begin]; arguments []; default message [begin]]; default message [Failed to convert property value of type 'java.lang.String' to required type 'java.time.LocalDate' for property 'begin'; Failed to convert from type [java.lang.String] to type [@org.springframework.format.annotation.DateTimeFormat java.time.LocalDate] for value [2018/07/03]]] [Field error in object 'empQueryParam' on field 'end': rejected value [2026/08/15]; codes [typeMismatch.empQueryParam.end,typeMismatch.end,typeMismatch.java.time.LocalDate,typeMismatch]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [empQueryParam.end,end]; arguments []; default message [end]]; default message [Failed to convert property value of type 'java.lang.String' to required type 'java.time.LocalDate' for property 'end'; Failed to convert from type [java.lang.String] to type [@org.springframework.format.annotation.DateTimeFormat java.time.LocalDate] for value [2026/08/15]]] 
+	at org.springframework.web.method.annotation.ModelAttributeMethodProcessor.resolveArgument(ModelAttributeMethodProcessor.java:157)
+	at org.springframework.web.method.support.HandlerMethodArgumentResolverComposite.resolveArgument(HandlerMethodArgumentResolverComposite.java:122)
+	at org.springframework.web.method.support.InvocableHandlerMethod.getMethodArgumentValues(InvocableHandlerMethod.java:224)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:174)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1000)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:892)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:622)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1801)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+2026-07-08 13:16:06.046 [http-nio-8080-exec-2] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=1, pageSize=10)
+2026-07-08 13:16:34.177 [http-nio-8080-exec-3] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=2004-06-09, end=2011-02-02, page=1, pageSize=10)
+2026-07-08 13:17:14.203 [http-nio-8080-exec-4] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=1, pageSize=10)
+2026-07-08 13:17:21.777 [http-nio-8080-exec-5] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=1, pageSize=10)
+2026-07-08 13:17:25.414 [http-nio-8080-exec-6] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=1, pageSize=10)
+2026-07-08 13:17:27.478 [http-nio-8080-exec-7] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=1, pageSize=10)
+2026-07-08 13:18:17.367 [http-nio-8080-exec-8] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=1, pageSize=10)
+2026-07-08 13:18:19.550 [http-nio-8080-exec-9] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=1, pageSize=10)
+2026-07-08 13:18:27.304 [http-nio-8080-exec-10] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=1, pageSize=5)
+2026-07-08 13:18:29.763 [http-nio-8080-exec-1] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=1, pageSize=20)
+2026-07-08 13:18:31.929 [http-nio-8080-exec-2] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=2, pageSize=20)
+2026-07-08 13:18:33.989 [http-nio-8080-exec-3] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=2, pageSize=5)
+2026-07-08 13:18:35.295 [http-nio-8080-exec-4] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=4, pageSize=5)
+2026-07-08 13:18:36.230 [http-nio-8080-exec-5] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=3, pageSize=5)
+2026-07-08 13:18:37.629 [http-nio-8080-exec-6] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=7, pageSize=5)
+2026-07-08 13:18:38.843 [http-nio-8080-exec-7] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=1, pageSize=5)
+2026-07-08 13:18:41.449 [http-nio-8080-exec-8] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=7, pageSize=5)
+2026-07-08 13:18:44.014 [http-nio-8080-exec-9] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=4, pageSize=5)
+2026-07-08 13:18:49.665 [http-nio-8080-exec-10] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=1, pageSize=10)
+2026-07-08 13:19:04.474 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Retrograde clock change detected (housekeeper delta=29s778ms), soft-evicting connections from pool.
+2026-07-08 13:54:35.503 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=35m31s58ms).
+2026-07-08 14:46:18.953 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=51m43s452ms).
+2026-07-08 14:46:24.713 [http-nio-8080-exec-1] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=1, pageSize=10)
+2026-07-08 14:47:24.693 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Retrograde clock change detected (housekeeper delta=29s680ms), soft-evicting connections from pool.
+2026-07-08 15:13:18.580 [http-nio-8080-exec-2] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=1, pageSize=20)
+2026-07-08 15:13:21.573 [http-nio-8080-exec-3] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=1, pageSize=5)
+2026-07-08 15:13:22.905 [http-nio-8080-exec-4] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=3, pageSize=5)
+2026-07-08 15:13:25.873 [http-nio-8080-exec-5] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=7, pageSize=5)
+2026-07-08 15:13:28.029 [http-nio-8080-exec-6] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=5, pageSize=5)
+2026-07-08 15:29:05.891 [http-nio-8080-exec-7] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=1, pageSize=10)
+2026-07-08 15:32:11.862 [http-nio-8080-exec-8] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=1, pageSize=10)
+2026-07-08 15:32:13.135 [http-nio-8080-exec-9] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=1, pageSize=10)
+2026-07-08 15:32:15.457 [http-nio-8080-exec-10] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=1, pageSize=10)
+2026-07-08 15:32:18.024 [http-nio-8080-exec-1] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=1, pageSize=10)
+2026-07-08 15:32:31.235 [http-nio-8080-exec-2] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=1, pageSize=10)
+2026-07-08 15:32:33.853 [http-nio-8080-exec-3] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=1, pageSize=10)
+2026-07-08 15:32:38.339 [http-nio-8080-exec-4] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=1, pageSize=10)
+2026-07-08 15:32:55.715 [http-nio-8080-exec-5] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=1, pageSize=10)
+2026-07-08 15:32:57.939 [http-nio-8080-exec-6] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=1, pageSize=10)
+2026-07-08 15:33:10.417 [http-nio-8080-exec-7] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=1, pageSize=10)
+2026-07-08 15:37:32.620 [http-nio-8080-exec-8] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=1, pageSize=10)
+2026-07-08 16:35:09.422 [http-nio-8080-exec-9] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=1, pageSize=10)
+2026-07-08 16:35:25.175 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Retrograde clock change detected (housekeeper delta=29s255ms), soft-evicting connections from pool.
+2026-07-08 16:36:30.678 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m5s498ms).
+2026-07-08 16:50:04.759 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=13m34s86ms).
+2026-07-08 17:00:27.737 [http-nio-8080-exec-10] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=1, pageSize=10)
+2026-07-08 17:00:36.515 [http-nio-8080-exec-1] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=1, pageSize=10)
+2026-07-08 17:04:06.194 [http-nio-8080-exec-2] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=1, pageSize=10)
+2026-07-08 17:04:28.310 [http-nio-8080-exec-3] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=1, pageSize=10)
+2026-07-08 17:04:32.177 [http-nio-8080-exec-4] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=1, pageSize=10)
+2026-07-08 17:04:47.323 [http-nio-8080-exec-5] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=1, pageSize=10)
+2026-07-08 17:04:53.364 [http-nio-8080-exec-6] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=1, pageSize=10)
+2026-07-08 17:04:59.800 [http-nio-8080-exec-7] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=1, pageSize=10)
+2026-07-08 17:05:02.565 [http-nio-8080-exec-8] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=1, pageSize=10)
+2026-07-08 17:05:05.764 [http-nio-8080-exec-9] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=1, pageSize=10)
+2026-07-08 17:05:13.790 [http-nio-8080-exec-1] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=1, pageSize=10)
+2026-07-08 17:05:15.477 [http-nio-8080-exec-10] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-08 17:05:30.894 [http-nio-8080-exec-3] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-08 17:05:30.894 [http-nio-8080-exec-2] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=1, pageSize=10)
+2026-07-08 17:05:34.378 [http-nio-8080-exec-4] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=1, pageSize=10)
+2026-07-08 17:05:34.378 [http-nio-8080-exec-5] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-08 17:05:38.528 [http-nio-8080-exec-6] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-08 17:05:38.541 [http-nio-8080-exec-7] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=1, pageSize=10)
+2026-07-08 17:06:20.050 [http-nio-8080-exec-8] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-08 17:06:20.075 [http-nio-8080-exec-9] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=1, pageSize=10)
+2026-07-08 17:06:28.231 [http-nio-8080-exec-1] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-08 17:06:37.463 [http-nio-8080-exec-10] INFO  com.zzy.controller.DeptController-Saving dept with name: 政治部
+2026-07-08 17:06:38.546 [http-nio-8080-exec-3] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-08 17:06:40.515 [http-nio-8080-exec-4] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=1, pageSize=10)
+2026-07-08 17:06:40.520 [http-nio-8080-exec-2] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-08 17:28:01.832 [http-nio-8080-exec-6] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-08 17:28:01.891 [http-nio-8080-exec-5] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=1, pageSize=10)
+2026-07-08 17:31:15.610 [http-nio-8080-exec-7] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-08 17:31:15.621 [http-nio-8080-exec-8] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=1, pageSize=10)
+2026-07-08 17:34:33.538 [http-nio-8080-exec-9] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-08 17:34:33.545 [http-nio-8080-exec-1] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=1, pageSize=10)
+2026-07-08 17:34:38.648 [http-nio-8080-exec-10] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-08 17:34:38.657 [http-nio-8080-exec-3] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=1, pageSize=10)
+2026-07-08 17:34:40.707 [http-nio-8080-exec-2] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-08 17:34:40.712 [http-nio-8080-exec-4] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=1, pageSize=10)
+2026-07-08 17:35:36.036 [http-nio-8080-exec-6] INFO  com.zzy.controller.UploadController-Uplaoding file: ronaldo.jpeg
+2026-07-08 17:35:37.724 [http-nio-8080-exec-6] INFO  com.zzy.controller.UploadController-upload url: https://zzy-java-web-ai.oss-cn-shenzhen.aliyuncs.com/2026/07/10764154-d80f-4963-a416-3f2d0b53905e.jpeg
+2026-07-08 17:35:54.208 [http-nio-8080-exec-5] INFO  com.zzy.controller.UploadController-Uplaoding file: ronaldo.jpeg
+2026-07-08 17:35:54.363 [http-nio-8080-exec-5] INFO  com.zzy.controller.UploadController-upload url: https://zzy-java-web-ai.oss-cn-shenzhen.aliyuncs.com/2026/07/943040e3-8044-43cf-8e79-57915aea0d99.jpeg
+2026-07-08 17:36:48.152 [http-nio-8080-exec-7] INFO  com.zzy.controller.UploadController-Uplaoding file: ronaldo2.jpeg
+2026-07-08 17:36:48.350 [http-nio-8080-exec-7] INFO  com.zzy.controller.UploadController-upload url: https://zzy-java-web-ai.oss-cn-shenzhen.aliyuncs.com/2026/07/d7b5af63-217a-4b89-830c-188ece3d9d42.jpeg
+2026-07-08 17:37:00.087 [http-nio-8080-exec-8] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-08 17:37:00.112 [http-nio-8080-exec-1] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=1, pageSize=10)
+2026-07-08 17:37:03.898 [http-nio-8080-exec-9] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-08 17:37:03.909 [http-nio-8080-exec-3] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=1, pageSize=10)
+2026-07-08 17:37:05.910 [http-nio-8080-exec-10] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-08 17:37:05.911 [http-nio-8080-exec-2] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=1, pageSize=10)
+2026-07-08 17:37:12.533 [http-nio-8080-exec-4] INFO  com.zzy.controller.UploadController-Uplaoding file: ronaldo.jpeg
+2026-07-08 17:37:12.773 [http-nio-8080-exec-4] INFO  com.zzy.controller.UploadController-upload url: https://zzy-java-web-ai.oss-cn-shenzhen.aliyuncs.com/2026/07/8d6227ef-13de-40a5-b3f8-6134e7c4625f.jpeg
+2026-07-08 17:37:24.188 [http-nio-8080-exec-6] INFO  com.zzy.controller.UploadController-Uplaoding file: 1.png
+2026-07-08 17:37:24.413 [http-nio-8080-exec-6] INFO  com.zzy.controller.UploadController-upload url: https://zzy-java-web-ai.oss-cn-shenzhen.aliyuncs.com/2026/07/4224a962-1a74-4850-9060-4db52747aaf3.png
+2026-07-08 17:37:38.422 [http-nio-8080-exec-5] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-08 17:37:38.425 [http-nio-8080-exec-7] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=1, pageSize=10)
+2026-07-08 17:37:41.760 [http-nio-8080-exec-8] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-08 17:37:41.761 [http-nio-8080-exec-1] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=1, pageSize=10)
+2026-07-08 17:38:07.409 [http-nio-8080-exec-9] INFO  com.zzy.controller.UploadController-Uplaoding file: 1.png
+2026-07-08 17:38:07.643 [http-nio-8080-exec-9] INFO  com.zzy.controller.UploadController-upload url: https://zzy-java-web-ai.oss-cn-shenzhen.aliyuncs.com/2026/07/75123b47-fd64-4077-996b-cebf94d162f9.png
+2026-07-08 18:05:59.011 [http-nio-8080-exec-3] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-08 18:05:59.154 [http-nio-8080-exec-10] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=1, pageSize=10)
+2026-07-08 18:06:12.683 [http-nio-8080-exec-2] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-08 18:06:12.697 [http-nio-8080-exec-4] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=1, pageSize=10)
+2026-07-08 18:06:17.256 [http-nio-8080-exec-5] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=1, pageSize=10)
+2026-07-08 18:06:17.252 [http-nio-8080-exec-6] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-08 18:06:22.393 [http-nio-8080-exec-7] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-08 18:06:22.395 [http-nio-8080-exec-8] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=1, pageSize=10)
+2026-07-08 18:06:23.847 [http-nio-8080-exec-1] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-08 18:06:23.858 [http-nio-8080-exec-9] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=1, pageSize=10)
+2026-07-08 18:06:25.947 [http-nio-8080-exec-3] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-08 18:06:25.950 [http-nio-8080-exec-10] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=1, pageSize=10)
+2026-07-08 18:06:33.976 [http-nio-8080-exec-4] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-08 18:06:33.981 [http-nio-8080-exec-2] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=1, pageSize=10)
+2026-07-08 18:07:21.528 [http-nio-8080-exec-6] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-08 18:07:21.578 [http-nio-8080-exec-5] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=1, pageSize=10)
+2026-07-08 18:07:23.946 [http-nio-8080-exec-7] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-08 18:07:23.966 [http-nio-8080-exec-8] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=1, pageSize=10)
+2026-07-08 18:07:25.835 [http-nio-8080-exec-1] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-08 18:07:25.840 [http-nio-8080-exec-9] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=1, pageSize=10)
+2026-07-08 18:07:35.013 [http-nio-8080-exec-3] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-08 18:07:35.034 [http-nio-8080-exec-10] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=1, pageSize=10)
+2026-07-08 18:14:57.309 [http-nio-8080-exec-4] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-08 18:14:57.566 [http-nio-8080-exec-2] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=1, pageSize=10)
+2026-07-08 18:16:48.682 [http-nio-8080-exec-6] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-08 18:16:48.726 [http-nio-8080-exec-5] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=1, pageSize=10)
+2026-07-08 18:17:58.211 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=52s264ms).
+2026-07-08 18:23:49.781 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=5m21s547ms).
+2026-07-08 18:33:57.395 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=10m7s615ms).
+2026-07-08 18:36:19.664 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m50s56ms).
+2026-07-08 18:59:25.976 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=23m6s315ms).
+2026-07-08 19:19:26.579 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=20m601ms).
+2026-07-08 19:34:24.656 [http-nio-8080-exec-8] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-08 19:34:24.680 [http-nio-8080-exec-7] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=1, pageSize=10)
+2026-07-08 19:56:02.903 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=20m29s560ms).
+2026-07-08 20:11:59.555 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m23s517ms).
+2026-07-08 20:24:28.644 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=11m59s78ms).
+2026-07-08 20:34:48.119 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m49s473ms).
+2026-07-08 20:45:05.489 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m47s344ms).
+2026-07-08 20:54:52.788 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m47s307ms).
+2026-07-08 21:05:09.884 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m47s81ms).
+2026-07-08 21:15:25.149 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m45s232ms).
+2026-07-08 21:25:11.875 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m46s726ms).
+2026-07-08 21:35:29.699 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m45s148ms).
+2026-07-08 21:45:46.898 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m47s180ms).
+2026-07-08 21:55:34.028 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m47s137ms).
+2026-07-08 22:05:53.910 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m46s998ms).
+2026-07-08 22:16:10.659 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m46s708ms).
+2026-07-08 22:16:39.408 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Retrograde clock change detected (housekeeper delta=28s745ms), soft-evicting connections from pool.
+2026-07-08 22:26:28.616 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m49s212ms).
+2026-07-08 22:36:43.855 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m45s231ms).
+2026-07-08 22:47:03.057 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m49s198ms).
+2026-07-08 22:53:49.002 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=6m45s945ms).
+2026-07-08 22:54:17.779 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Retrograde clock change detected (housekeeper delta=28s776ms), soft-evicting connections from pool.

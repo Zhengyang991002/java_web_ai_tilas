@@ -1,0 +1,966 @@
+2026-06-30 00:05:14.888 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m47s253ms).
+2026-06-30 00:15:32.301 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m47s216ms).
+2026-06-30 00:25:49.615 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m47s302ms).
+2026-06-30 00:36:06.814 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m47s193ms).
+2026-06-30 00:45:52.025 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m45s211ms).
+2026-06-30 00:56:11.280 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m49s245ms).
+2026-06-30 01:06:28.691 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m47s407ms).
+2026-06-30 01:07:28.248 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=59s557ms).
+2026-06-30 02:21:26.993 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Retrograde clock change detected (housekeeper delta=28s49ms), soft-evicting connections from pool.
+2026-06-30 02:31:46.436 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m49s436ms).
+2026-06-30 02:42:03.534 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m47s92ms).
+2026-06-30 02:52:20.979 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m47s415ms).
+2026-06-30 03:13:08.353 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m47s209ms).
+2026-06-30 03:23:25.720 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m47s290ms).
+2026-06-30 03:33:13.007 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m47s287ms).
+2026-06-30 03:43:26.914 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m43s376ms).
+2026-06-30 03:53:48.076 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m51s152ms).
+2026-06-30 04:04:05.314 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m47s241ms).
+2026-06-30 04:13:52.654 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m47s340ms).
+2026-06-30 04:24:09.650 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m46s994ms).
+2026-06-30 04:34:26.905 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m47s251ms).
+2026-06-30 04:44:14.119 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m47s215ms).
+2026-06-30 04:54:29.300 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m45s175ms).
+2026-06-30 05:04:46.645 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m47s342ms).
+2026-06-30 05:14:34.009 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m47s364ms).
+2026-06-30 05:24:53.931 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m47s355ms).
+2026-06-30 05:34:19.074 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=8m55s134ms).
+2026-06-30 05:44:07.014 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m47s940ms).
+2026-06-30 05:54:58.803 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m47s549ms).
+2026-06-30 06:04:45.896 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m47s93ms).
+2026-06-30 06:15:03.152 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m47s246ms).
+2026-06-30 06:25:18.326 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m45s161ms).
+2026-06-30 06:35:05.400 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m47s75ms).
+2026-06-30 06:45:22.696 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m47s284ms).
+2026-06-30 06:55:42.004 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m49s301ms).
+2026-06-30 07:05:59.195 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m47s178ms).
+2026-06-30 07:15:44.486 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m45s291ms).
+2026-06-30 07:25:59.758 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m45s305ms).
+2026-06-30 07:36:20.930 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m51s165ms).
+2026-06-30 07:46:07.337 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m46s409ms).
+2026-06-30 07:56:23.273 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m45s178ms).
+2026-06-30 08:06:38.637 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m45s347ms).
+2026-06-30 08:15:39.266 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m629ms).
+2026-06-30 08:16:07.414 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Retrograde clock change detected (housekeeper delta=28s148ms), soft-evicting connections from pool.
+2026-06-30 09:03:03.151 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=29m53s731ms).
+2026-06-30 09:04:32.588 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m29s438ms).
+2026-06-30 10:28:01.727 [SpringApplicationShutdownHook] INFO  org.springframework.boot.tomcat.GracefulShutdown-Commencing graceful shutdown. Waiting for active requests to complete
+2026-06-30 10:28:03.888 [tomcat-shutdown] INFO  org.springframework.boot.tomcat.GracefulShutdown-Graceful shutdown complete
+2026-06-30 10:28:04.011 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Shutdown initiated...
+2026-06-30 10:28:04.033 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Shutdown completed.
+2026-06-30 10:28:28.710 [main] INFO  com.zzy.TilasWebManagementApplication-Starting TilasWebManagementApplication using Java 17.0.18 with PID 11631 (/Users/zhangzhengyang/code/web-ai-project/web-ai-project02/tilas-web-management/target/classes started by zhangzhengyang in /Users/zhangzhengyang/code/web-ai-project/web-ai-project02)
+2026-06-30 10:28:28.719 [main] INFO  com.zzy.TilasWebManagementApplication-No active profile set, falling back to 1 default profile: "default"
+2026-06-30 10:28:32.369 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer-Tomcat initialized with port 8080 (http)
+2026-06-30 10:28:32.396 [main] INFO  org.apache.coyote.http11.Http11NioProtocol-Initializing ProtocolHandler ["http-nio-8080"]
+2026-06-30 10:28:32.402 [main] INFO  org.apache.catalina.core.StandardService-Starting service [Tomcat]
+2026-06-30 10:28:32.403 [main] INFO  org.apache.catalina.core.StandardEngine-Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-06-30 10:28:32.494 [main] INFO  o.s.b.w.c.servlet.WebApplicationContextInitializer-Root WebApplicationContext: initialization completed in 3634 ms
+2026-06-30 10:28:34.665 [main] INFO  org.apache.coyote.http11.Http11NioProtocol-Starting ProtocolHandler ["http-nio-8080"]
+2026-06-30 10:28:34.695 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer-Tomcat started on port 8080 (http) with context path '/'
+2026-06-30 10:28:37.185 [main] INFO  com.zzy.TilasWebManagementApplication-Started TilasWebManagementApplication in 17.937 seconds (process running for 22.85)
+2026-06-30 10:32:05.006 [SpringApplicationShutdownHook] INFO  org.springframework.boot.tomcat.GracefulShutdown-Commencing graceful shutdown. Waiting for active requests to complete
+2026-06-30 10:32:07.105 [tomcat-shutdown] INFO  org.springframework.boot.tomcat.GracefulShutdown-Graceful shutdown complete
+2026-06-30 10:32:14.921 [main] INFO  com.zzy.TilasWebManagementApplication-Starting TilasWebManagementApplication using Java 17.0.18 with PID 11709 (/Users/zhangzhengyang/code/web-ai-project/web-ai-project02/tilas-web-management/target/classes started by zhangzhengyang in /Users/zhangzhengyang/code/web-ai-project/web-ai-project02)
+2026-06-30 10:32:14.926 [main] INFO  com.zzy.TilasWebManagementApplication-No active profile set, falling back to 1 default profile: "default"
+2026-06-30 10:32:17.185 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer-Tomcat initialized with port 8080 (http)
+2026-06-30 10:32:17.201 [main] INFO  org.apache.coyote.http11.Http11NioProtocol-Initializing ProtocolHandler ["http-nio-8080"]
+2026-06-30 10:32:17.203 [main] INFO  org.apache.catalina.core.StandardService-Starting service [Tomcat]
+2026-06-30 10:32:17.204 [main] INFO  org.apache.catalina.core.StandardEngine-Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-06-30 10:32:17.288 [main] INFO  o.s.b.w.c.servlet.WebApplicationContextInitializer-Root WebApplicationContext: initialization completed in 2277 ms
+2026-06-30 10:32:18.594 [main] INFO  org.apache.coyote.http11.Http11NioProtocol-Starting ProtocolHandler ["http-nio-8080"]
+2026-06-30 10:32:18.617 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer-Tomcat started on port 8080 (http) with context path '/'
+2026-06-30 10:32:20.082 [main] INFO  com.zzy.TilasWebManagementApplication-Started TilasWebManagementApplication in 6.275 seconds (process running for 8.447)
+2026-06-30 10:32:38.324 [http-nio-8080-exec-1] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]-Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-30 10:32:38.326 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet-Initializing Servlet 'dispatcherServlet'
+2026-06-30 10:32:38.329 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet-Completed initialization in 3 ms
+2026-06-30 10:32:38.375 [http-nio-8080-exec-1] INFO  com.zzy.interceptor.TokenInterceptor-DemoFilter doFilter start
+2026-06-30 10:32:38.375 [http-nio-8080-exec-2] INFO  com.zzy.interceptor.TokenInterceptor-DemoFilter doFilter start
+2026-06-30 10:32:38.376 [http-nio-8080-exec-1] INFO  com.zzy.interceptor.TokenInterceptor-token exists!
+2026-06-30 10:32:38.376 [http-nio-8080-exec-2] INFO  com.zzy.interceptor.TokenInterceptor-token exists!
+2026-06-30 10:32:38.856 [http-nio-8080-exec-2] INFO  com.zzy.interceptor.TokenInterceptor-invalid token!
+2026-06-30 10:32:38.856 [http-nio-8080-exec-1] INFO  com.zzy.interceptor.TokenInterceptor-invalid token!
+2026-06-30 10:32:42.458 [http-nio-8080-exec-5] INFO  com.zzy.controller.LoginController-Start logging in account: sterling
+2026-06-30 10:32:42.527 [http-nio-8080-exec-5] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Starting...
+2026-06-30 10:32:43.254 [http-nio-8080-exec-5] INFO  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4234e520
+2026-06-30 10:32:43.258 [http-nio-8080-exec-5] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Start completed.
+2026-06-30 10:32:43.931 [http-nio-8080-exec-7] INFO  com.zzy.controller.LoginController-Start logging in account: sterling
+2026-06-30 10:32:49.911 [http-nio-8080-exec-9] INFO  com.zzy.interceptor.TokenInterceptor-DemoFilter doFilter start
+2026-06-30 10:32:49.913 [http-nio-8080-exec-9] INFO  com.zzy.interceptor.TokenInterceptor-token exists!
+2026-06-30 10:32:49.918 [http-nio-8080-exec-9] INFO  com.zzy.interceptor.TokenInterceptor-invalid token!
+2026-06-30 10:32:50.037 [http-nio-8080-exec-10] INFO  com.zzy.interceptor.TokenInterceptor-DemoFilter doFilter start
+2026-06-30 10:32:50.037 [http-nio-8080-exec-10] INFO  com.zzy.interceptor.TokenInterceptor-token exists!
+2026-06-30 10:32:50.038 [http-nio-8080-exec-10] INFO  com.zzy.interceptor.TokenInterceptor-invalid token!
+2026-06-30 10:32:51.539 [http-nio-8080-exec-4] INFO  com.zzy.controller.LoginController-Start logging in account: sterling
+2026-06-30 10:32:56.980 [http-nio-8080-exec-5] INFO  com.zzy.interceptor.TokenInterceptor-DemoFilter doFilter start
+2026-06-30 10:32:56.980 [http-nio-8080-exec-5] INFO  com.zzy.interceptor.TokenInterceptor-token exists!
+2026-06-30 10:32:56.981 [http-nio-8080-exec-5] INFO  com.zzy.interceptor.TokenInterceptor-invalid token!
+2026-06-30 10:33:04.805 [http-nio-8080-exec-6] INFO  com.zzy.controller.LoginController-Start logging in account: sterling
+2026-06-30 10:33:08.969 [http-nio-8080-exec-7] INFO  com.zzy.interceptor.TokenInterceptor-DemoFilter doFilter start
+2026-06-30 10:33:08.972 [http-nio-8080-exec-7] INFO  com.zzy.interceptor.TokenInterceptor-token exists!
+2026-06-30 10:33:08.984 [http-nio-8080-exec-7] INFO  com.zzy.interceptor.TokenInterceptor-invalid token!
+2026-06-30 10:37:39.452 [SpringApplicationShutdownHook] INFO  org.springframework.boot.tomcat.GracefulShutdown-Commencing graceful shutdown. Waiting for active requests to complete
+2026-06-30 10:37:41.521 [tomcat-shutdown] INFO  org.springframework.boot.tomcat.GracefulShutdown-Graceful shutdown complete
+2026-06-30 10:37:41.544 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Shutdown initiated...
+2026-06-30 10:37:41.568 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Shutdown completed.
+2026-06-30 10:37:48.699 [main] INFO  com.zzy.TilasWebManagementApplication-Starting TilasWebManagementApplication using Java 17.0.18 with PID 11917 (/Users/zhangzhengyang/code/web-ai-project/web-ai-project02/tilas-web-management/target/classes started by zhangzhengyang in /Users/zhangzhengyang/code/web-ai-project/web-ai-project02)
+2026-06-30 10:37:48.704 [main] INFO  com.zzy.TilasWebManagementApplication-No active profile set, falling back to 1 default profile: "default"
+2026-06-30 10:37:50.657 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer-Tomcat initialized with port 8080 (http)
+2026-06-30 10:37:50.677 [main] INFO  org.apache.coyote.http11.Http11NioProtocol-Initializing ProtocolHandler ["http-nio-8080"]
+2026-06-30 10:37:50.680 [main] INFO  org.apache.catalina.core.StandardService-Starting service [Tomcat]
+2026-06-30 10:37:50.680 [main] INFO  org.apache.catalina.core.StandardEngine-Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-06-30 10:37:50.751 [main] INFO  o.s.b.w.c.servlet.WebApplicationContextInitializer-Root WebApplicationContext: initialization completed in 1960 ms
+2026-06-30 10:37:52.032 [main] INFO  org.apache.coyote.http11.Http11NioProtocol-Starting ProtocolHandler ["http-nio-8080"]
+2026-06-30 10:37:52.066 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer-Tomcat started on port 8080 (http) with context path '/'
+2026-06-30 10:37:53.866 [main] INFO  com.zzy.TilasWebManagementApplication-Started TilasWebManagementApplication in 6.278 seconds (process running for 8.511)
+2026-06-30 10:38:06.818 [http-nio-8080-exec-1] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]-Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-30 10:38:06.821 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet-Initializing Servlet 'dispatcherServlet'
+2026-06-30 10:38:06.835 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet-Completed initialization in 13 ms
+2026-06-30 10:38:07.185 [http-nio-8080-exec-1] INFO  com.zzy.controller.LoginController-Start logging in account: sterling
+2026-06-30 10:38:07.229 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Starting...
+2026-06-30 10:38:08.057 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@63aca1bb
+2026-06-30 10:38:08.061 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Start completed.
+2026-06-30 10:38:12.288 [http-nio-8080-exec-3] INFO  com.zzy.interceptor.TokenInterceptor-DemoFilter doFilter start
+2026-06-30 10:38:12.290 [http-nio-8080-exec-3] INFO  com.zzy.interceptor.TokenInterceptor-token exists!
+2026-06-30 10:38:12.411 [http-nio-8080-exec-3] INFO  com.zzy.interceptor.TokenInterceptor-invalid token!
+2026-06-30 10:40:31.639 [SpringApplicationShutdownHook] INFO  org.springframework.boot.tomcat.GracefulShutdown-Commencing graceful shutdown. Waiting for active requests to complete
+2026-06-30 10:40:33.704 [tomcat-shutdown] INFO  org.springframework.boot.tomcat.GracefulShutdown-Graceful shutdown complete
+2026-06-30 10:40:33.744 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Shutdown initiated...
+2026-06-30 10:40:33.810 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Shutdown completed.
+2026-06-30 10:40:40.392 [main] INFO  com.zzy.TilasWebManagementApplication-Starting TilasWebManagementApplication using Java 17.0.18 with PID 12010 (/Users/zhangzhengyang/code/web-ai-project/web-ai-project02/tilas-web-management/target/classes started by zhangzhengyang in /Users/zhangzhengyang/code/web-ai-project/web-ai-project02)
+2026-06-30 10:40:40.400 [main] INFO  com.zzy.TilasWebManagementApplication-No active profile set, falling back to 1 default profile: "default"
+2026-06-30 10:40:42.252 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer-Tomcat initialized with port 8080 (http)
+2026-06-30 10:40:42.269 [main] INFO  org.apache.coyote.http11.Http11NioProtocol-Initializing ProtocolHandler ["http-nio-8080"]
+2026-06-30 10:40:42.272 [main] INFO  org.apache.catalina.core.StandardService-Starting service [Tomcat]
+2026-06-30 10:40:42.272 [main] INFO  org.apache.catalina.core.StandardEngine-Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-06-30 10:40:42.352 [main] INFO  o.s.b.w.c.servlet.WebApplicationContextInitializer-Root WebApplicationContext: initialization completed in 1853 ms
+2026-06-30 10:40:43.513 [main] INFO  org.apache.coyote.http11.Http11NioProtocol-Starting ProtocolHandler ["http-nio-8080"]
+2026-06-30 10:40:43.543 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer-Tomcat started on port 8080 (http) with context path '/'
+2026-06-30 10:40:45.209 [main] INFO  com.zzy.TilasWebManagementApplication-Started TilasWebManagementApplication in 5.691 seconds (process running for 7.951)
+2026-06-30 10:41:05.045 [http-nio-8080-exec-1] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]-Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-30 10:41:05.050 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet-Initializing Servlet 'dispatcherServlet'
+2026-06-30 10:41:05.062 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet-Completed initialization in 12 ms
+2026-06-30 10:41:05.383 [http-nio-8080-exec-1] INFO  com.zzy.controller.LoginController-Start logging in account: sterling
+2026-06-30 10:41:05.425 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Starting...
+2026-06-30 10:41:05.595 [http-nio-8080-exec-2] INFO  com.zzy.controller.LoginController-Start logging in account: sterling
+2026-06-30 10:41:06.202 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@70cb90b6
+2026-06-30 10:41:06.206 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Start completed.
+2026-06-30 10:41:10.065 [http-nio-8080-exec-6] INFO  com.zzy.interceptor.TokenInterceptor-DemoFilter doFilter start
+2026-06-30 10:41:10.066 [http-nio-8080-exec-5] INFO  com.zzy.interceptor.TokenInterceptor-DemoFilter doFilter start
+2026-06-30 10:41:10.066 [http-nio-8080-exec-5] INFO  com.zzy.interceptor.TokenInterceptor-token exists!
+2026-06-30 10:41:10.066 [http-nio-8080-exec-6] INFO  com.zzy.interceptor.TokenInterceptor-token exists!
+2026-06-30 10:41:10.167 [http-nio-8080-exec-5] INFO  com.zzy.interceptor.TokenInterceptor-Current operating employee ID is 2
+2026-06-30 10:41:10.171 [http-nio-8080-exec-5] INFO  com.zzy.interceptor.TokenInterceptor-token is valid!
+2026-06-30 10:41:10.173 [http-nio-8080-exec-6] INFO  com.zzy.interceptor.TokenInterceptor-Current operating employee ID is 2
+2026-06-30 10:41:10.174 [http-nio-8080-exec-6] INFO  com.zzy.interceptor.TokenInterceptor-token is valid!
+2026-06-30 10:41:10.193 [http-nio-8080-exec-6] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-06-30 10:41:10.239 [http-nio-8080-exec-5] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=1, pageSize=10)
+2026-06-30 10:41:10.266 [http-nio-8080-exec-6] INFO  com.zzy.interceptor.TokenInterceptor-postHandle...
+2026-06-30 10:41:10.267 [http-nio-8080-exec-6] INFO  com.zzy.interceptor.TokenInterceptor-afterCompletion...
+2026-06-30 10:41:10.744 [http-nio-8080-exec-5] INFO  com.zzy.interceptor.TokenInterceptor-postHandle...
+2026-06-30 10:41:10.744 [http-nio-8080-exec-5] INFO  com.zzy.interceptor.TokenInterceptor-afterCompletion...
+2026-06-30 10:42:08.742 [http-nio-8080-exec-8] INFO  com.zzy.interceptor.TokenInterceptor-DemoFilter doFilter start
+2026-06-30 10:42:08.745 [http-nio-8080-exec-8] INFO  com.zzy.interceptor.TokenInterceptor-token exists!
+2026-06-30 10:42:08.751 [http-nio-8080-exec-8] INFO  com.zzy.interceptor.TokenInterceptor-Current operating employee ID is 2
+2026-06-30 10:42:08.751 [http-nio-8080-exec-8] INFO  com.zzy.interceptor.TokenInterceptor-token is valid!
+2026-06-30 10:42:08.759 [http-nio-8080-exec-8] INFO  com.zzy.controller.UploadController-Uplaoding file: 1.png
+2026-06-30 10:42:09.831 [http-nio-8080-exec-8] INFO  com.zzy.controller.UploadController-upload url: https://zzy-java-web-ai.oss-cn-shenzhen.aliyuncs.com/2026/06/57eaaa81-9099-459d-9b5f-0b3e06ea42b6.png
+2026-06-30 10:42:09.843 [http-nio-8080-exec-8] INFO  com.zzy.interceptor.TokenInterceptor-postHandle...
+2026-06-30 10:42:09.848 [http-nio-8080-exec-8] INFO  com.zzy.interceptor.TokenInterceptor-afterCompletion...
+2026-06-30 10:42:11.291 [http-nio-8080-exec-10] INFO  com.zzy.interceptor.TokenInterceptor-DemoFilter doFilter start
+2026-06-30 10:42:11.291 [http-nio-8080-exec-10] INFO  com.zzy.interceptor.TokenInterceptor-token exists!
+2026-06-30 10:42:11.292 [http-nio-8080-exec-10] INFO  com.zzy.interceptor.TokenInterceptor-Current operating employee ID is 2
+2026-06-30 10:42:11.292 [http-nio-8080-exec-10] INFO  com.zzy.interceptor.TokenInterceptor-token is valid!
+2026-06-30 10:42:11.330 [http-nio-8080-exec-10] INFO  com.zzy.controller.EmpController-Start add emp: Emp(id=null, username=tony, password=null, name=托尼, gender=1, phone=12413243443, job=1, salary=3412142, image=https://zzy-java-web-ai.oss-cn-shenzhen.aliyuncs.com/2026/06/57eaaa81-9099-459d-9b5f-0b3e06ea42b6.png, entryDate=2026-06-08, deptId=3, createTime=null, updateTime=null, deptName=null, exprList=[EmpExpr(id=null, empId=null, begin=2026-06-13, end=2026-07-15, company=Stark , job=总裁)])
+2026-06-30 10:42:11.373 [http-nio-8080-exec-10] DEBUG o.s.jdbc.support.JdbcTransactionManager-Creating new transaction with name [com.zzy.service.impl.EmpServiceImpl.add]: PROPAGATION_REQUIRED,ISOLATION_DEFAULT,-java.lang.Exception
+2026-06-30 10:42:11.377 [http-nio-8080-exec-10] DEBUG o.s.jdbc.support.JdbcTransactionManager-Acquired Connection [HikariProxyConnection@1660177839 wrapping com.mysql.cj.jdbc.ConnectionImpl@70cb90b6] for JDBC transaction
+2026-06-30 10:42:11.381 [http-nio-8080-exec-10] DEBUG o.s.jdbc.support.JdbcTransactionManager-Switching JDBC Connection [HikariProxyConnection@1660177839 wrapping com.mysql.cj.jdbc.ConnectionImpl@70cb90b6] to manual commit
+2026-06-30 10:42:11.551 [http-nio-8080-exec-10] DEBUG o.s.jdbc.support.JdbcTransactionManager-Suspending current transaction, creating new transaction with name [com.zzy.service.impl.EmpLogServiceImpl.insertLog]
+2026-06-30 10:42:11.552 [http-nio-8080-exec-10] DEBUG o.s.jdbc.support.JdbcTransactionManager-Acquired Connection [HikariProxyConnection@517650712 wrapping com.mysql.cj.jdbc.ConnectionImpl@3a842f40] for JDBC transaction
+2026-06-30 10:42:11.553 [http-nio-8080-exec-10] DEBUG o.s.jdbc.support.JdbcTransactionManager-Switching JDBC Connection [HikariProxyConnection@517650712 wrapping com.mysql.cj.jdbc.ConnectionImpl@3a842f40] to manual commit
+2026-06-30 10:42:11.611 [http-nio-8080-exec-10] DEBUG o.s.jdbc.support.JdbcTransactionManager-Initiating transaction commit
+2026-06-30 10:42:11.612 [http-nio-8080-exec-10] DEBUG o.s.jdbc.support.JdbcTransactionManager-Committing JDBC transaction on Connection [HikariProxyConnection@517650712 wrapping com.mysql.cj.jdbc.ConnectionImpl@3a842f40]
+2026-06-30 10:42:11.681 [http-nio-8080-exec-10] DEBUG o.s.jdbc.support.JdbcTransactionManager-Releasing JDBC Connection [HikariProxyConnection@517650712 wrapping com.mysql.cj.jdbc.ConnectionImpl@3a842f40] after transaction
+2026-06-30 10:42:11.682 [http-nio-8080-exec-10] DEBUG o.s.jdbc.support.JdbcTransactionManager-Resuming suspended transaction after completion of inner transaction
+2026-06-30 10:42:11.683 [http-nio-8080-exec-10] DEBUG o.s.jdbc.support.JdbcTransactionManager-Initiating transaction commit
+2026-06-30 10:42:11.683 [http-nio-8080-exec-10] DEBUG o.s.jdbc.support.JdbcTransactionManager-Committing JDBC transaction on Connection [HikariProxyConnection@1660177839 wrapping com.mysql.cj.jdbc.ConnectionImpl@70cb90b6]
+2026-06-30 10:42:11.725 [http-nio-8080-exec-10] DEBUG o.s.jdbc.support.JdbcTransactionManager-Releasing JDBC Connection [HikariProxyConnection@1660177839 wrapping com.mysql.cj.jdbc.ConnectionImpl@70cb90b6] after transaction
+2026-06-30 10:42:12.135 [http-nio-8080-exec-10] INFO  com.zzy.interceptor.TokenInterceptor-postHandle...
+2026-06-30 10:42:12.135 [http-nio-8080-exec-10] INFO  com.zzy.interceptor.TokenInterceptor-afterCompletion...
+2026-06-30 10:42:12.149 [http-nio-8080-exec-2] INFO  com.zzy.interceptor.TokenInterceptor-DemoFilter doFilter start
+2026-06-30 10:42:12.149 [http-nio-8080-exec-2] INFO  com.zzy.interceptor.TokenInterceptor-token exists!
+2026-06-30 10:42:12.151 [http-nio-8080-exec-2] INFO  com.zzy.interceptor.TokenInterceptor-Current operating employee ID is 2
+2026-06-30 10:42:12.152 [http-nio-8080-exec-2] INFO  com.zzy.interceptor.TokenInterceptor-token is valid!
+2026-06-30 10:42:12.159 [http-nio-8080-exec-2] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=1, pageSize=10)
+2026-06-30 10:42:12.228 [http-nio-8080-exec-2] INFO  com.zzy.interceptor.TokenInterceptor-postHandle...
+2026-06-30 10:42:12.228 [http-nio-8080-exec-2] INFO  com.zzy.interceptor.TokenInterceptor-afterCompletion...
+2026-06-30 10:42:14.714 [http-nio-8080-exec-4] INFO  com.zzy.interceptor.TokenInterceptor-DemoFilter doFilter start
+2026-06-30 10:42:14.714 [http-nio-8080-exec-4] INFO  com.zzy.interceptor.TokenInterceptor-token exists!
+2026-06-30 10:42:14.715 [http-nio-8080-exec-4] INFO  com.zzy.interceptor.TokenInterceptor-Current operating employee ID is 2
+2026-06-30 10:42:14.715 [http-nio-8080-exec-4] INFO  com.zzy.interceptor.TokenInterceptor-token is valid!
+2026-06-30 10:42:14.720 [http-nio-8080-exec-4] INFO  com.zzy.controller.EmpController-Start find emp by id: 70
+2026-06-30 10:42:14.743 [http-nio-8080-exec-4] INFO  com.zzy.interceptor.TokenInterceptor-postHandle...
+2026-06-30 10:42:14.743 [http-nio-8080-exec-4] INFO  com.zzy.interceptor.TokenInterceptor-afterCompletion...
+2026-06-30 10:42:21.604 [http-nio-8080-exec-7] INFO  com.zzy.interceptor.TokenInterceptor-DemoFilter doFilter start
+2026-06-30 10:42:21.604 [http-nio-8080-exec-7] INFO  com.zzy.interceptor.TokenInterceptor-token exists!
+2026-06-30 10:42:21.605 [http-nio-8080-exec-7] INFO  com.zzy.interceptor.TokenInterceptor-Current operating employee ID is 2
+2026-06-30 10:42:21.606 [http-nio-8080-exec-7] INFO  com.zzy.interceptor.TokenInterceptor-token is valid!
+2026-06-30 10:42:21.609 [http-nio-8080-exec-7] INFO  com.zzy.controller.EmpController-Start update emp: Emp(id=70, username=tony, password=123456, name=托尼斯塔克, gender=1, phone=12413243443, job=1, salary=3412142, image=https://zzy-java-web-ai.oss-cn-shenzhen.aliyuncs.com/2026/06/57eaaa81-9099-459d-9b5f-0b3e06ea42b6.png, entryDate=2026-06-08, deptId=3, createTime=2026-06-30T10:42:11, updateTime=2026-06-30T10:42:11, deptName=null, exprList=[EmpExpr(id=49, empId=70, begin=2026-06-13, end=2026-07-15, company=Stark , job=总裁)])
+2026-06-30 10:42:21.609 [http-nio-8080-exec-7] DEBUG o.s.jdbc.support.JdbcTransactionManager-Creating new transaction with name [com.zzy.service.impl.EmpServiceImpl.updateById]: PROPAGATION_REQUIRED,ISOLATION_DEFAULT,-java.lang.Exception
+2026-06-30 10:42:21.610 [http-nio-8080-exec-7] DEBUG o.s.jdbc.support.JdbcTransactionManager-Acquired Connection [HikariProxyConnection@976236898 wrapping com.mysql.cj.jdbc.ConnectionImpl@70cb90b6] for JDBC transaction
+2026-06-30 10:42:21.610 [http-nio-8080-exec-7] DEBUG o.s.jdbc.support.JdbcTransactionManager-Switching JDBC Connection [HikariProxyConnection@976236898 wrapping com.mysql.cj.jdbc.ConnectionImpl@70cb90b6] to manual commit
+2026-06-30 10:42:21.655 [http-nio-8080-exec-7] DEBUG o.s.jdbc.support.JdbcTransactionManager-Initiating transaction commit
+2026-06-30 10:42:21.656 [http-nio-8080-exec-7] DEBUG o.s.jdbc.support.JdbcTransactionManager-Committing JDBC transaction on Connection [HikariProxyConnection@976236898 wrapping com.mysql.cj.jdbc.ConnectionImpl@70cb90b6]
+2026-06-30 10:42:21.680 [http-nio-8080-exec-7] DEBUG o.s.jdbc.support.JdbcTransactionManager-Releasing JDBC Connection [HikariProxyConnection@976236898 wrapping com.mysql.cj.jdbc.ConnectionImpl@70cb90b6] after transaction
+2026-06-30 10:42:21.690 [http-nio-8080-exec-7] INFO  com.zzy.interceptor.TokenInterceptor-postHandle...
+2026-06-30 10:42:21.690 [http-nio-8080-exec-7] INFO  com.zzy.interceptor.TokenInterceptor-afterCompletion...
+2026-06-30 10:42:21.703 [http-nio-8080-exec-5] INFO  com.zzy.interceptor.TokenInterceptor-DemoFilter doFilter start
+2026-06-30 10:42:21.704 [http-nio-8080-exec-5] INFO  com.zzy.interceptor.TokenInterceptor-token exists!
+2026-06-30 10:42:21.704 [http-nio-8080-exec-5] INFO  com.zzy.interceptor.TokenInterceptor-Current operating employee ID is 2
+2026-06-30 10:42:21.705 [http-nio-8080-exec-5] INFO  com.zzy.interceptor.TokenInterceptor-token is valid!
+2026-06-30 10:42:21.706 [http-nio-8080-exec-5] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=1, pageSize=10)
+2026-06-30 10:42:21.733 [http-nio-8080-exec-5] INFO  com.zzy.interceptor.TokenInterceptor-postHandle...
+2026-06-30 10:42:21.733 [http-nio-8080-exec-5] INFO  com.zzy.interceptor.TokenInterceptor-afterCompletion...
+2026-06-30 10:42:25.705 [http-nio-8080-exec-9] INFO  com.zzy.interceptor.TokenInterceptor-DemoFilter doFilter start
+2026-06-30 10:42:25.705 [http-nio-8080-exec-9] INFO  com.zzy.interceptor.TokenInterceptor-token exists!
+2026-06-30 10:42:25.706 [http-nio-8080-exec-9] INFO  com.zzy.interceptor.TokenInterceptor-Current operating employee ID is 2
+2026-06-30 10:42:25.706 [http-nio-8080-exec-9] INFO  com.zzy.interceptor.TokenInterceptor-token is valid!
+2026-06-30 10:42:25.709 [http-nio-8080-exec-9] INFO  com.zzy.controller.EmpController-Start delete emps: [70]
+2026-06-30 10:42:25.709 [http-nio-8080-exec-9] DEBUG o.s.jdbc.support.JdbcTransactionManager-Creating new transaction with name [com.zzy.service.impl.EmpServiceImpl.delete]: PROPAGATION_REQUIRED,ISOLATION_DEFAULT,-java.lang.Exception
+2026-06-30 10:42:25.710 [http-nio-8080-exec-9] DEBUG o.s.jdbc.support.JdbcTransactionManager-Acquired Connection [HikariProxyConnection@525117569 wrapping com.mysql.cj.jdbc.ConnectionImpl@70cb90b6] for JDBC transaction
+2026-06-30 10:42:25.710 [http-nio-8080-exec-9] DEBUG o.s.jdbc.support.JdbcTransactionManager-Switching JDBC Connection [HikariProxyConnection@525117569 wrapping com.mysql.cj.jdbc.ConnectionImpl@70cb90b6] to manual commit
+2026-06-30 10:42:25.793 [http-nio-8080-exec-9] DEBUG o.s.jdbc.support.JdbcTransactionManager-Initiating transaction commit
+2026-06-30 10:42:25.794 [http-nio-8080-exec-9] DEBUG o.s.jdbc.support.JdbcTransactionManager-Committing JDBC transaction on Connection [HikariProxyConnection@525117569 wrapping com.mysql.cj.jdbc.ConnectionImpl@70cb90b6]
+2026-06-30 10:42:25.982 [http-nio-8080-exec-9] DEBUG o.s.jdbc.support.JdbcTransactionManager-Releasing JDBC Connection [HikariProxyConnection@525117569 wrapping com.mysql.cj.jdbc.ConnectionImpl@70cb90b6] after transaction
+2026-06-30 10:42:25.987 [http-nio-8080-exec-9] INFO  com.zzy.interceptor.TokenInterceptor-postHandle...
+2026-06-30 10:42:25.987 [http-nio-8080-exec-9] INFO  com.zzy.interceptor.TokenInterceptor-afterCompletion...
+2026-06-30 10:42:25.995 [http-nio-8080-exec-10] INFO  com.zzy.interceptor.TokenInterceptor-DemoFilter doFilter start
+2026-06-30 10:42:25.995 [http-nio-8080-exec-10] INFO  com.zzy.interceptor.TokenInterceptor-token exists!
+2026-06-30 10:42:25.996 [http-nio-8080-exec-10] INFO  com.zzy.interceptor.TokenInterceptor-Current operating employee ID is 2
+2026-06-30 10:42:25.996 [http-nio-8080-exec-10] INFO  com.zzy.interceptor.TokenInterceptor-token is valid!
+2026-06-30 10:42:25.997 [http-nio-8080-exec-10] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=1, pageSize=10)
+2026-06-30 10:42:26.011 [http-nio-8080-exec-10] INFO  com.zzy.interceptor.TokenInterceptor-postHandle...
+2026-06-30 10:42:26.011 [http-nio-8080-exec-10] INFO  com.zzy.interceptor.TokenInterceptor-afterCompletion...
+2026-06-30 11:02:02.140 [SpringApplicationShutdownHook] INFO  org.springframework.boot.tomcat.GracefulShutdown-Commencing graceful shutdown. Waiting for active requests to complete
+2026-06-30 11:02:04.296 [tomcat-shutdown] INFO  org.springframework.boot.tomcat.GracefulShutdown-Graceful shutdown complete
+2026-06-30 11:02:04.496 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Shutdown initiated...
+2026-06-30 11:02:04.572 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Shutdown completed.
+2026-06-30 11:38:38.013 [main] INFO  com.zzy.TilasWebManagementApplication-Starting TilasWebManagementApplication using Java 17.0.18 with PID 13748 (/Users/zhangzhengyang/code/web-ai-project/web-ai-project02/tilas-web-management/target/classes started by zhangzhengyang in /Users/zhangzhengyang/code/web-ai-project/web-ai-project02)
+2026-06-30 11:38:38.020 [main] INFO  com.zzy.TilasWebManagementApplication-No active profile set, falling back to 1 default profile: "default"
+2026-06-30 11:38:40.339 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer-Tomcat initialized with port 8080 (http)
+2026-06-30 11:38:40.356 [main] INFO  org.apache.coyote.http11.Http11NioProtocol-Initializing ProtocolHandler ["http-nio-8080"]
+2026-06-30 11:38:40.359 [main] INFO  org.apache.catalina.core.StandardService-Starting service [Tomcat]
+2026-06-30 11:38:40.360 [main] INFO  org.apache.catalina.core.StandardEngine-Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-06-30 11:38:40.451 [main] INFO  o.s.b.w.c.servlet.WebApplicationContextInitializer-Root WebApplicationContext: initialization completed in 2343 ms
+2026-06-30 11:38:41.902 [main] INFO  org.apache.coyote.http11.Http11NioProtocol-Starting ProtocolHandler ["http-nio-8080"]
+2026-06-30 11:38:41.937 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer-Tomcat started on port 8080 (http) with context path '/'
+2026-06-30 11:38:43.696 [main] INFO  com.zzy.TilasWebManagementApplication-Started TilasWebManagementApplication in 7.032 seconds (process running for 12.764)
+2026-06-30 11:39:19.983 [http-nio-8080-exec-1] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]-Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-30 11:39:19.993 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet-Initializing Servlet 'dispatcherServlet'
+2026-06-30 11:39:20.014 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet-Completed initialization in 19 ms
+2026-06-30 11:39:20.142 [http-nio-8080-exec-1] INFO  com.zzy.interceptor.TokenInterceptor-DemoFilter doFilter start
+2026-06-30 11:39:20.143 [http-nio-8080-exec-1] INFO  com.zzy.interceptor.TokenInterceptor-token exists!
+2026-06-30 11:39:21.011 [http-nio-8080-exec-1] ERROR com.zzy.interceptor.TokenInterceptor-Token解析或处理失败: 
+io.jsonwebtoken.security.SignatureException: JWT signature does not match locally computed signature. JWT validity cannot be asserted and should not be trusted.
+	at io.jsonwebtoken.impl.DefaultJwtParser.verifySignature(DefaultJwtParser.java:340)
+	at io.jsonwebtoken.impl.DefaultJwtParser.parse(DefaultJwtParser.java:576)
+	at io.jsonwebtoken.impl.DefaultJwtParser.parse(DefaultJwtParser.java:364)
+	at io.jsonwebtoken.impl.DefaultJwtParser.parse(DefaultJwtParser.java:94)
+	at io.jsonwebtoken.impl.io.AbstractParser.parse(AbstractParser.java:36)
+	at io.jsonwebtoken.impl.io.AbstractParser.parse(AbstractParser.java:29)
+	at io.jsonwebtoken.impl.DefaultJwtParser.parseSignedClaims(DefaultJwtParser.java:827)
+	at com.zzy.utils.JwtUtils.parseJwt(JwtUtils.java:50)
+	at com.zzy.interceptor.TokenInterceptor.preHandle(TokenInterceptor.java:41)
+	at org.springframework.web.servlet.HandlerExecutionChain.applyPreHandle(HandlerExecutionChain.java:145)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:957)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1000)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:892)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:622)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1801)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+2026-06-30 11:39:21.016 [http-nio-8080-exec-1] INFO  com.zzy.interceptor.TokenInterceptor-invalid token!
+2026-06-30 11:40:33.557 [http-nio-8080-exec-5] INFO  com.zzy.controller.LoginController-Start logging in account: sterling
+2026-06-30 11:40:33.742 [http-nio-8080-exec-5] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Starting...
+2026-06-30 11:40:35.675 [http-nio-8080-exec-5] INFO  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@425bf037
+2026-06-30 11:40:35.685 [http-nio-8080-exec-5] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Start completed.
+2026-06-30 11:40:52.974 [http-nio-8080-exec-6] INFO  com.zzy.interceptor.TokenInterceptor-DemoFilter doFilter start
+2026-06-30 11:40:52.975 [http-nio-8080-exec-6] INFO  com.zzy.interceptor.TokenInterceptor-token exists!
+2026-06-30 11:40:52.997 [http-nio-8080-exec-6] INFO  com.zzy.interceptor.TokenInterceptor-Current operating employee ID is 2
+2026-06-30 11:40:52.998 [http-nio-8080-exec-6] INFO  com.zzy.interceptor.TokenInterceptor-token is valid!
+2026-06-30 11:40:53.015 [http-nio-8080-exec-6] INFO  com.zzy.controller.LogController-Start log pagination query with page=1, pageSize=10
+2026-06-30 11:40:54.046 [http-nio-8080-exec-6] ERROR com.zzy.exception.GlobalExceptionHandler-Exception caught in GlobalExceptionHandler: 
+org.springframework.jdbc.BadSqlGrammarException: 
+### Error querying database.  Cause: java.sql.SQLSyntaxErrorException: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'LIMIT 10' at line 2
+### The error may exist in com/zzy/mapper/LogMapper.java (best guess)
+### The error may involve defaultParameterMap
+### The error occurred while setting parameters
+### SQL: select o.*, e.name operate_emp_name from operate_log o left join emp e on o.operate_emp_id = e.id;  LIMIT ?
+### Cause: java.sql.SQLSyntaxErrorException: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'LIMIT 10' at line 2
+; bad SQL grammar []
+	at org.springframework.jdbc.support.SQLErrorCodeSQLExceptionTranslator.doTranslate(SQLErrorCodeSQLExceptionTranslator.java:244)
+	at org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:102)
+	at org.mybatis.spring.MyBatisExceptionTranslator.translateExceptionIfPossible(MyBatisExceptionTranslator.java:95)
+	at org.mybatis.spring.SqlSessionTemplate$SqlSessionInterceptor.invoke(SqlSessionTemplate.java:362)
+	at jdk.proxy2/jdk.proxy2.$Proxy71.selectList(Unknown Source)
+	at org.mybatis.spring.SqlSessionTemplate.selectList(SqlSessionTemplate.java:209)
+	at org.apache.ibatis.binding.MapperMethod.executeForMany(MapperMethod.java:147)
+	at org.apache.ibatis.binding.MapperMethod.execute(MapperMethod.java:80)
+	at org.apache.ibatis.binding.MapperProxy$PlainMethodInvoker.invoke(MapperProxy.java:141)
+	at org.apache.ibatis.binding.MapperProxy.invoke(MapperProxy.java:86)
+	at jdk.proxy2/jdk.proxy2.$Proxy89.findAll(Unknown Source)
+	at com.zzy.service.impl.LogServiceImpl.findAll(LogServiceImpl.java:23)
+	at com.zzy.controller.LogController.findLog(LogController.java:26)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:252)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:184)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1000)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:892)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:622)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1801)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: java.sql.SQLSyntaxErrorException: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'LIMIT 10' at line 2
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:112)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:114)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:988)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.execute(ClientPreparedStatement.java:383)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.execute(ProxyPreparedStatement.java:44)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.execute(HikariProxyPreparedStatement.java)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.apache.ibatis.logging.jdbc.PreparedStatementLogger.invoke(PreparedStatementLogger.java:58)
+	at jdk.proxy3/jdk.proxy3.$Proxy102.execute(Unknown Source)
+	at org.apache.ibatis.executor.statement.PreparedStatementHandler.query(PreparedStatementHandler.java:65)
+	at org.apache.ibatis.executor.statement.RoutingStatementHandler.query(RoutingStatementHandler.java:80)
+	at org.apache.ibatis.executor.SimpleExecutor.doQuery(SimpleExecutor.java:65)
+	at org.apache.ibatis.executor.BaseExecutor.queryFromDatabase(BaseExecutor.java:336)
+	at org.apache.ibatis.executor.BaseExecutor.query(BaseExecutor.java:158)
+	at org.apache.ibatis.executor.CachingExecutor.query(CachingExecutor.java:110)
+	at com.github.pagehelper.util.ExecutorUtil.pageQuery(ExecutorUtil.java:215)
+	at com.github.pagehelper.PageInterceptor.intercept(PageInterceptor.java:162)
+	at org.apache.ibatis.plugin.Plugin.invoke(Plugin.java:59)
+	at jdk.proxy2/jdk.proxy2.$Proxy100.query(Unknown Source)
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.selectList(DefaultSqlSession.java:154)
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.selectList(DefaultSqlSession.java:147)
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.selectList(DefaultSqlSession.java:142)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.mybatis.spring.SqlSessionTemplate$SqlSessionInterceptor.invoke(SqlSessionTemplate.java:348)
+	... 54 common frames omitted
+2026-06-30 11:40:54.051 [http-nio-8080-exec-6] INFO  com.zzy.interceptor.TokenInterceptor-afterCompletion...
+2026-06-30 11:41:07.519 [http-nio-8080-exec-7] INFO  com.zzy.interceptor.TokenInterceptor-DemoFilter doFilter start
+2026-06-30 11:41:07.525 [http-nio-8080-exec-7] INFO  com.zzy.interceptor.TokenInterceptor-token exists!
+2026-06-30 11:41:07.534 [http-nio-8080-exec-7] INFO  com.zzy.interceptor.TokenInterceptor-Current operating employee ID is 2
+2026-06-30 11:41:07.534 [http-nio-8080-exec-7] INFO  com.zzy.interceptor.TokenInterceptor-token is valid!
+2026-06-30 11:41:07.540 [http-nio-8080-exec-7] INFO  com.zzy.controller.LogController-Start log pagination query with page=1, pageSize=10
+2026-06-30 11:41:07.678 [http-nio-8080-exec-7] ERROR com.zzy.exception.GlobalExceptionHandler-Exception caught in GlobalExceptionHandler: 
+org.springframework.jdbc.BadSqlGrammarException: 
+### Error querying database.  Cause: java.sql.SQLSyntaxErrorException: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'LIMIT 10' at line 2
+### The error may exist in com/zzy/mapper/LogMapper.java (best guess)
+### The error may involve defaultParameterMap
+### The error occurred while setting parameters
+### SQL: select o.*, e.name operate_emp_name from operate_log o left join emp e on o.operate_emp_id = e.id;  LIMIT ?
+### Cause: java.sql.SQLSyntaxErrorException: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'LIMIT 10' at line 2
+; bad SQL grammar []
+	at org.springframework.jdbc.support.SQLErrorCodeSQLExceptionTranslator.doTranslate(SQLErrorCodeSQLExceptionTranslator.java:244)
+	at org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:102)
+	at org.mybatis.spring.MyBatisExceptionTranslator.translateExceptionIfPossible(MyBatisExceptionTranslator.java:95)
+	at org.mybatis.spring.SqlSessionTemplate$SqlSessionInterceptor.invoke(SqlSessionTemplate.java:362)
+	at jdk.proxy2/jdk.proxy2.$Proxy71.selectList(Unknown Source)
+	at org.mybatis.spring.SqlSessionTemplate.selectList(SqlSessionTemplate.java:209)
+	at org.apache.ibatis.binding.MapperMethod.executeForMany(MapperMethod.java:147)
+	at org.apache.ibatis.binding.MapperMethod.execute(MapperMethod.java:80)
+	at org.apache.ibatis.binding.MapperProxy$PlainMethodInvoker.invoke(MapperProxy.java:141)
+	at org.apache.ibatis.binding.MapperProxy.invoke(MapperProxy.java:86)
+	at jdk.proxy2/jdk.proxy2.$Proxy89.findAll(Unknown Source)
+	at com.zzy.service.impl.LogServiceImpl.findAll(LogServiceImpl.java:23)
+	at com.zzy.controller.LogController.findLog(LogController.java:26)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:252)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:184)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1000)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:892)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:622)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1801)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: java.sql.SQLSyntaxErrorException: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'LIMIT 10' at line 2
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:112)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:114)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:988)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.execute(ClientPreparedStatement.java:383)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.execute(ProxyPreparedStatement.java:44)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.execute(HikariProxyPreparedStatement.java)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.apache.ibatis.logging.jdbc.PreparedStatementLogger.invoke(PreparedStatementLogger.java:58)
+	at jdk.proxy3/jdk.proxy3.$Proxy102.execute(Unknown Source)
+	at org.apache.ibatis.executor.statement.PreparedStatementHandler.query(PreparedStatementHandler.java:65)
+	at org.apache.ibatis.executor.statement.RoutingStatementHandler.query(RoutingStatementHandler.java:80)
+	at org.apache.ibatis.executor.SimpleExecutor.doQuery(SimpleExecutor.java:65)
+	at org.apache.ibatis.executor.BaseExecutor.queryFromDatabase(BaseExecutor.java:336)
+	at org.apache.ibatis.executor.BaseExecutor.query(BaseExecutor.java:158)
+	at org.apache.ibatis.executor.CachingExecutor.query(CachingExecutor.java:110)
+	at com.github.pagehelper.util.ExecutorUtil.pageQuery(ExecutorUtil.java:215)
+	at com.github.pagehelper.PageInterceptor.intercept(PageInterceptor.java:162)
+	at org.apache.ibatis.plugin.Plugin.invoke(Plugin.java:59)
+	at jdk.proxy2/jdk.proxy2.$Proxy100.query(Unknown Source)
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.selectList(DefaultSqlSession.java:154)
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.selectList(DefaultSqlSession.java:147)
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.selectList(DefaultSqlSession.java:142)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.mybatis.spring.SqlSessionTemplate$SqlSessionInterceptor.invoke(SqlSessionTemplate.java:348)
+	... 54 common frames omitted
+2026-06-30 11:41:07.702 [http-nio-8080-exec-7] INFO  com.zzy.interceptor.TokenInterceptor-afterCompletion...
+2026-06-30 11:41:38.086 [SpringApplicationShutdownHook] INFO  org.springframework.boot.tomcat.GracefulShutdown-Commencing graceful shutdown. Waiting for active requests to complete
+2026-06-30 11:41:40.135 [tomcat-shutdown] INFO  org.springframework.boot.tomcat.GracefulShutdown-Graceful shutdown complete
+2026-06-30 11:41:40.150 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Shutdown initiated...
+2026-06-30 11:41:40.161 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Shutdown completed.
+2026-06-30 11:41:48.128 [main] INFO  com.zzy.TilasWebManagementApplication-Starting TilasWebManagementApplication using Java 17.0.18 with PID 13929 (/Users/zhangzhengyang/code/web-ai-project/web-ai-project02/tilas-web-management/target/classes started by zhangzhengyang in /Users/zhangzhengyang/code/web-ai-project/web-ai-project02)
+2026-06-30 11:41:48.137 [main] INFO  com.zzy.TilasWebManagementApplication-No active profile set, falling back to 1 default profile: "default"
+2026-06-30 11:41:50.404 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer-Tomcat initialized with port 8080 (http)
+2026-06-30 11:41:50.427 [main] INFO  org.apache.coyote.http11.Http11NioProtocol-Initializing ProtocolHandler ["http-nio-8080"]
+2026-06-30 11:41:50.431 [main] INFO  org.apache.catalina.core.StandardService-Starting service [Tomcat]
+2026-06-30 11:41:50.431 [main] INFO  org.apache.catalina.core.StandardEngine-Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-06-30 11:41:50.515 [main] INFO  o.s.b.w.c.servlet.WebApplicationContextInitializer-Root WebApplicationContext: initialization completed in 2288 ms
+2026-06-30 11:41:51.883 [main] INFO  org.apache.coyote.http11.Http11NioProtocol-Starting ProtocolHandler ["http-nio-8080"]
+2026-06-30 11:41:51.913 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer-Tomcat started on port 8080 (http) with context path '/'
+2026-06-30 11:41:53.346 [main] INFO  com.zzy.TilasWebManagementApplication-Started TilasWebManagementApplication in 6.478 seconds (process running for 9.141)
+2026-06-30 11:42:10.662 [http-nio-8080-exec-2] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]-Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-30 11:42:10.668 [http-nio-8080-exec-2] INFO  org.springframework.web.servlet.DispatcherServlet-Initializing Servlet 'dispatcherServlet'
+2026-06-30 11:42:10.700 [http-nio-8080-exec-2] INFO  org.springframework.web.servlet.DispatcherServlet-Completed initialization in 18 ms
+2026-06-30 11:42:10.832 [http-nio-8080-exec-2] INFO  com.zzy.interceptor.TokenInterceptor-DemoFilter doFilter start
+2026-06-30 11:42:10.832 [http-nio-8080-exec-2] INFO  com.zzy.interceptor.TokenInterceptor-token exists!
+2026-06-30 11:42:12.951 [http-nio-8080-exec-2] INFO  com.zzy.interceptor.TokenInterceptor-Current operating employee ID is 2
+2026-06-30 11:42:12.951 [http-nio-8080-exec-2] INFO  com.zzy.interceptor.TokenInterceptor-token is valid!
+2026-06-30 11:42:13.268 [http-nio-8080-exec-2] INFO  com.zzy.controller.LogController-Start log pagination query with page=1, pageSize=10
+2026-06-30 11:42:14.116 [http-nio-8080-exec-2] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Starting...
+2026-06-30 11:42:16.816 [http-nio-8080-exec-2] INFO  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@72e7e79c
+2026-06-30 11:42:16.819 [http-nio-8080-exec-2] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Start completed.
+2026-06-30 11:42:17.510 [http-nio-8080-exec-2] ERROR com.zzy.exception.GlobalExceptionHandler-Exception caught in GlobalExceptionHandler: 
+java.lang.ClassCastException: class com.github.pagehelper.Page cannot be cast to class com.zzy.pojo.PageResult (com.github.pagehelper.Page and com.zzy.pojo.PageResult are in unnamed module of loader 'app')
+	at com.zzy.service.impl.LogServiceImpl.findAll(LogServiceImpl.java:24)
+	at com.zzy.controller.LogController.findLog(LogController.java:26)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:252)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:184)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1000)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:892)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:622)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1801)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+2026-06-30 11:42:18.516 [http-nio-8080-exec-2] INFO  com.zzy.interceptor.TokenInterceptor-afterCompletion...
+2026-06-30 11:47:25.989 [SpringApplicationShutdownHook] INFO  org.springframework.boot.tomcat.GracefulShutdown-Commencing graceful shutdown. Waiting for active requests to complete
+2026-06-30 11:47:28.052 [tomcat-shutdown] INFO  org.springframework.boot.tomcat.GracefulShutdown-Graceful shutdown complete
+2026-06-30 11:47:28.126 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Shutdown initiated...
+2026-06-30 11:47:28.160 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Shutdown completed.
+2026-06-30 11:47:35.610 [main] INFO  com.zzy.TilasWebManagementApplication-Starting TilasWebManagementApplication using Java 17.0.18 with PID 14178 (/Users/zhangzhengyang/code/web-ai-project/web-ai-project02/tilas-web-management/target/classes started by zhangzhengyang in /Users/zhangzhengyang/code/web-ai-project/web-ai-project02)
+2026-06-30 11:47:35.616 [main] INFO  com.zzy.TilasWebManagementApplication-No active profile set, falling back to 1 default profile: "default"
+2026-06-30 11:47:37.421 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer-Tomcat initialized with port 8080 (http)
+2026-06-30 11:47:37.437 [main] INFO  org.apache.coyote.http11.Http11NioProtocol-Initializing ProtocolHandler ["http-nio-8080"]
+2026-06-30 11:47:37.439 [main] INFO  org.apache.catalina.core.StandardService-Starting service [Tomcat]
+2026-06-30 11:47:37.440 [main] INFO  org.apache.catalina.core.StandardEngine-Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-06-30 11:47:37.511 [main] INFO  o.s.b.w.c.servlet.WebApplicationContextInitializer-Root WebApplicationContext: initialization completed in 1803 ms
+2026-06-30 11:47:39.335 [main] INFO  org.apache.coyote.http11.Http11NioProtocol-Starting ProtocolHandler ["http-nio-8080"]
+2026-06-30 11:47:39.387 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer-Tomcat started on port 8080 (http) with context path '/'
+2026-06-30 11:47:40.774 [main] INFO  com.zzy.TilasWebManagementApplication-Started TilasWebManagementApplication in 6.176 seconds (process running for 8.532)
+2026-06-30 11:48:19.915 [http-nio-8080-exec-2] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]-Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-30 11:48:19.923 [http-nio-8080-exec-2] INFO  org.springframework.web.servlet.DispatcherServlet-Initializing Servlet 'dispatcherServlet'
+2026-06-30 11:48:19.988 [http-nio-8080-exec-2] INFO  org.springframework.web.servlet.DispatcherServlet-Completed initialization in 63 ms
+2026-06-30 11:48:20.258 [http-nio-8080-exec-2] INFO  com.zzy.interceptor.TokenInterceptor-DemoFilter doFilter start
+2026-06-30 11:48:20.258 [http-nio-8080-exec-2] INFO  com.zzy.interceptor.TokenInterceptor-token exists!
+2026-06-30 11:48:21.258 [http-nio-8080-exec-2] INFO  com.zzy.interceptor.TokenInterceptor-Current operating employee ID is 2
+2026-06-30 11:48:21.258 [http-nio-8080-exec-2] INFO  com.zzy.interceptor.TokenInterceptor-token is valid!
+2026-06-30 11:48:21.375 [http-nio-8080-exec-2] INFO  com.zzy.controller.LogController-Start log pagination query with page=1, pageSize=10
+2026-06-30 11:48:21.891 [http-nio-8080-exec-2] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Starting...
+2026-06-30 11:48:24.374 [http-nio-8080-exec-2] INFO  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@3c7a4c76
+2026-06-30 11:48:24.388 [http-nio-8080-exec-2] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Start completed.
+2026-06-30 11:48:25.556 [http-nio-8080-exec-2] INFO  com.zzy.interceptor.TokenInterceptor-postHandle...
+2026-06-30 11:48:25.557 [http-nio-8080-exec-2] INFO  com.zzy.interceptor.TokenInterceptor-afterCompletion...
+2026-06-30 11:49:34.976 [http-nio-8080-exec-4] INFO  com.zzy.interceptor.TokenInterceptor-DemoFilter doFilter start
+2026-06-30 11:49:34.980 [http-nio-8080-exec-4] INFO  com.zzy.interceptor.TokenInterceptor-token exists!
+2026-06-30 11:49:35.003 [http-nio-8080-exec-4] INFO  com.zzy.interceptor.TokenInterceptor-Current operating employee ID is 2
+2026-06-30 11:49:35.003 [http-nio-8080-exec-4] INFO  com.zzy.interceptor.TokenInterceptor-token is valid!
+2026-06-30 11:49:35.007 [http-nio-8080-exec-4] INFO  com.zzy.controller.LogController-Start log pagination query with page=1, pageSize=15
+2026-06-30 11:49:35.061 [http-nio-8080-exec-4] INFO  com.zzy.interceptor.TokenInterceptor-postHandle...
+2026-06-30 11:49:35.062 [http-nio-8080-exec-4] INFO  com.zzy.interceptor.TokenInterceptor-afterCompletion...
+2026-06-30 11:49:41.554 [http-nio-8080-exec-6] INFO  com.zzy.interceptor.TokenInterceptor-DemoFilter doFilter start
+2026-06-30 11:49:41.555 [http-nio-8080-exec-6] INFO  com.zzy.interceptor.TokenInterceptor-token exists!
+2026-06-30 11:49:41.555 [http-nio-8080-exec-6] INFO  com.zzy.interceptor.TokenInterceptor-Current operating employee ID is 2
+2026-06-30 11:49:41.556 [http-nio-8080-exec-6] INFO  com.zzy.interceptor.TokenInterceptor-token is valid!
+2026-06-30 11:49:41.556 [http-nio-8080-exec-6] INFO  com.zzy.controller.LogController-Start log pagination query with page=1, pageSize=10
+2026-06-30 11:49:41.572 [http-nio-8080-exec-6] INFO  com.zzy.interceptor.TokenInterceptor-postHandle...
+2026-06-30 11:49:41.572 [http-nio-8080-exec-6] INFO  com.zzy.interceptor.TokenInterceptor-afterCompletion...
+2026-06-30 11:49:44.921 [http-nio-8080-exec-7] INFO  com.zzy.interceptor.TokenInterceptor-DemoFilter doFilter start
+2026-06-30 11:49:44.921 [http-nio-8080-exec-7] INFO  com.zzy.interceptor.TokenInterceptor-token exists!
+2026-06-30 11:49:44.923 [http-nio-8080-exec-7] INFO  com.zzy.interceptor.TokenInterceptor-Current operating employee ID is 2
+2026-06-30 11:49:44.923 [http-nio-8080-exec-7] INFO  com.zzy.interceptor.TokenInterceptor-token is valid!
+2026-06-30 11:49:44.924 [http-nio-8080-exec-7] INFO  com.zzy.controller.LogController-Start log pagination query with page=1, pageSize=20
+2026-06-30 11:49:44.940 [http-nio-8080-exec-7] INFO  com.zzy.interceptor.TokenInterceptor-postHandle...
+2026-06-30 11:49:44.940 [http-nio-8080-exec-7] INFO  com.zzy.interceptor.TokenInterceptor-afterCompletion...
+2026-06-30 11:49:46.662 [http-nio-8080-exec-9] INFO  com.zzy.interceptor.TokenInterceptor-DemoFilter doFilter start
+2026-06-30 11:49:46.662 [http-nio-8080-exec-9] INFO  com.zzy.interceptor.TokenInterceptor-token exists!
+2026-06-30 11:49:46.664 [http-nio-8080-exec-9] INFO  com.zzy.interceptor.TokenInterceptor-Current operating employee ID is 2
+2026-06-30 11:49:46.664 [http-nio-8080-exec-9] INFO  com.zzy.interceptor.TokenInterceptor-token is valid!
+2026-06-30 11:49:46.666 [http-nio-8080-exec-9] INFO  com.zzy.controller.LogController-Start log pagination query with page=1, pageSize=10
+2026-06-30 11:49:46.681 [http-nio-8080-exec-9] INFO  com.zzy.interceptor.TokenInterceptor-postHandle...
+2026-06-30 11:49:46.681 [http-nio-8080-exec-9] INFO  com.zzy.interceptor.TokenInterceptor-afterCompletion...
+2026-06-30 11:49:49.464 [http-nio-8080-exec-1] INFO  com.zzy.interceptor.TokenInterceptor-DemoFilter doFilter start
+2026-06-30 11:49:49.468 [http-nio-8080-exec-1] INFO  com.zzy.interceptor.TokenInterceptor-token exists!
+2026-06-30 11:49:49.471 [http-nio-8080-exec-1] INFO  com.zzy.interceptor.TokenInterceptor-Current operating employee ID is 2
+2026-06-30 11:49:49.472 [http-nio-8080-exec-1] INFO  com.zzy.interceptor.TokenInterceptor-token is valid!
+2026-06-30 11:49:49.505 [http-nio-8080-exec-1] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-06-30 11:49:49.545 [http-nio-8080-exec-1] INFO  com.zzy.interceptor.TokenInterceptor-postHandle...
+2026-06-30 11:49:49.546 [http-nio-8080-exec-1] INFO  com.zzy.interceptor.TokenInterceptor-afterCompletion...
+2026-06-30 11:50:00.901 [http-nio-8080-exec-2] INFO  com.zzy.controller.LoginController-Start logging in account: vinicius
+2026-06-30 11:50:09.070 [http-nio-8080-exec-3] INFO  com.zzy.interceptor.TokenInterceptor-DemoFilter doFilter start
+2026-06-30 11:50:09.071 [http-nio-8080-exec-3] INFO  com.zzy.interceptor.TokenInterceptor-token exists!
+2026-06-30 11:50:09.072 [http-nio-8080-exec-3] INFO  com.zzy.interceptor.TokenInterceptor-Current operating employee ID is 68
+2026-06-30 11:50:09.072 [http-nio-8080-exec-3] INFO  com.zzy.interceptor.TokenInterceptor-token is valid!
+2026-06-30 11:50:09.072 [http-nio-8080-exec-3] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-06-30 11:50:09.082 [http-nio-8080-exec-3] INFO  com.zzy.interceptor.TokenInterceptor-postHandle...
+2026-06-30 11:50:09.082 [http-nio-8080-exec-3] INFO  com.zzy.interceptor.TokenInterceptor-afterCompletion...
+2026-06-30 11:50:16.049 [http-nio-8080-exec-5] INFO  com.zzy.interceptor.TokenInterceptor-DemoFilter doFilter start
+2026-06-30 11:50:16.050 [http-nio-8080-exec-5] INFO  com.zzy.interceptor.TokenInterceptor-token exists!
+2026-06-30 11:50:16.052 [http-nio-8080-exec-5] INFO  com.zzy.interceptor.TokenInterceptor-Current operating employee ID is 68
+2026-06-30 11:50:16.052 [http-nio-8080-exec-5] INFO  com.zzy.interceptor.TokenInterceptor-token is valid!
+2026-06-30 11:50:16.103 [http-nio-8080-exec-5] INFO  com.zzy.controller.DeptController-Saving dept with name: 战争部
+2026-06-30 11:50:16.671 [http-nio-8080-exec-5] INFO  com.zzy.interceptor.TokenInterceptor-postHandle...
+2026-06-30 11:50:16.671 [http-nio-8080-exec-5] INFO  com.zzy.interceptor.TokenInterceptor-afterCompletion...
+2026-06-30 11:50:16.738 [http-nio-8080-exec-6] INFO  com.zzy.interceptor.TokenInterceptor-DemoFilter doFilter start
+2026-06-30 11:50:16.738 [http-nio-8080-exec-6] INFO  com.zzy.interceptor.TokenInterceptor-token exists!
+2026-06-30 11:50:16.745 [http-nio-8080-exec-6] INFO  com.zzy.interceptor.TokenInterceptor-Current operating employee ID is 68
+2026-06-30 11:50:16.748 [http-nio-8080-exec-6] INFO  com.zzy.interceptor.TokenInterceptor-token is valid!
+2026-06-30 11:50:16.748 [http-nio-8080-exec-6] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-06-30 11:50:16.898 [http-nio-8080-exec-6] INFO  com.zzy.interceptor.TokenInterceptor-postHandle...
+2026-06-30 11:50:16.898 [http-nio-8080-exec-6] INFO  com.zzy.interceptor.TokenInterceptor-afterCompletion...
+2026-06-30 11:50:24.278 [http-nio-8080-exec-8] INFO  com.zzy.interceptor.TokenInterceptor-DemoFilter doFilter start
+2026-06-30 11:50:24.279 [http-nio-8080-exec-8] INFO  com.zzy.interceptor.TokenInterceptor-token exists!
+2026-06-30 11:50:24.280 [http-nio-8080-exec-8] INFO  com.zzy.interceptor.TokenInterceptor-Current operating employee ID is 68
+2026-06-30 11:50:24.280 [http-nio-8080-exec-8] INFO  com.zzy.interceptor.TokenInterceptor-token is valid!
+2026-06-30 11:50:24.281 [http-nio-8080-exec-8] INFO  com.zzy.controller.DeptController-Saving dept with name: 财政部
+2026-06-30 11:50:24.323 [http-nio-8080-exec-8] INFO  com.zzy.interceptor.TokenInterceptor-postHandle...
+2026-06-30 11:50:24.323 [http-nio-8080-exec-8] INFO  com.zzy.interceptor.TokenInterceptor-afterCompletion...
+2026-06-30 11:50:24.421 [http-nio-8080-exec-9] INFO  com.zzy.interceptor.TokenInterceptor-DemoFilter doFilter start
+2026-06-30 11:50:24.421 [http-nio-8080-exec-9] INFO  com.zzy.interceptor.TokenInterceptor-token exists!
+2026-06-30 11:50:24.422 [http-nio-8080-exec-9] INFO  com.zzy.interceptor.TokenInterceptor-Current operating employee ID is 68
+2026-06-30 11:50:24.422 [http-nio-8080-exec-9] INFO  com.zzy.interceptor.TokenInterceptor-token is valid!
+2026-06-30 11:50:24.422 [http-nio-8080-exec-9] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-06-30 11:50:24.429 [http-nio-8080-exec-9] INFO  com.zzy.interceptor.TokenInterceptor-postHandle...
+2026-06-30 11:50:24.429 [http-nio-8080-exec-9] INFO  com.zzy.interceptor.TokenInterceptor-afterCompletion...
+2026-06-30 11:50:30.055 [http-nio-8080-exec-1] INFO  com.zzy.interceptor.TokenInterceptor-DemoFilter doFilter start
+2026-06-30 11:50:30.055 [http-nio-8080-exec-1] INFO  com.zzy.interceptor.TokenInterceptor-token exists!
+2026-06-30 11:50:30.056 [http-nio-8080-exec-1] INFO  com.zzy.interceptor.TokenInterceptor-Current operating employee ID is 68
+2026-06-30 11:50:30.056 [http-nio-8080-exec-1] INFO  com.zzy.interceptor.TokenInterceptor-token is valid!
+2026-06-30 11:50:30.057 [http-nio-8080-exec-1] INFO  com.zzy.controller.DeptController-Saving dept with name: 体育部
+2026-06-30 11:50:30.070 [http-nio-8080-exec-1] INFO  com.zzy.interceptor.TokenInterceptor-postHandle...
+2026-06-30 11:50:30.071 [http-nio-8080-exec-1] INFO  com.zzy.interceptor.TokenInterceptor-afterCompletion...
+2026-06-30 11:50:30.082 [http-nio-8080-exec-2] INFO  com.zzy.interceptor.TokenInterceptor-DemoFilter doFilter start
+2026-06-30 11:50:30.082 [http-nio-8080-exec-2] INFO  com.zzy.interceptor.TokenInterceptor-token exists!
+2026-06-30 11:50:30.085 [http-nio-8080-exec-2] INFO  com.zzy.interceptor.TokenInterceptor-Current operating employee ID is 68
+2026-06-30 11:50:30.085 [http-nio-8080-exec-2] INFO  com.zzy.interceptor.TokenInterceptor-token is valid!
+2026-06-30 11:50:30.086 [http-nio-8080-exec-2] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-06-30 11:50:30.119 [http-nio-8080-exec-2] INFO  com.zzy.interceptor.TokenInterceptor-postHandle...
+2026-06-30 11:50:30.119 [http-nio-8080-exec-2] INFO  com.zzy.interceptor.TokenInterceptor-afterCompletion...
+2026-06-30 11:50:35.602 [http-nio-8080-exec-3] INFO  com.zzy.interceptor.TokenInterceptor-DemoFilter doFilter start
+2026-06-30 11:50:35.602 [http-nio-8080-exec-3] INFO  com.zzy.interceptor.TokenInterceptor-token exists!
+2026-06-30 11:50:35.608 [http-nio-8080-exec-3] INFO  com.zzy.interceptor.TokenInterceptor-Current operating employee ID is 68
+2026-06-30 11:50:35.608 [http-nio-8080-exec-3] INFO  com.zzy.interceptor.TokenInterceptor-token is valid!
+2026-06-30 11:50:35.615 [http-nio-8080-exec-3] INFO  com.zzy.controller.DeptController-Getting dept with id: 12
+2026-06-30 11:50:35.632 [http-nio-8080-exec-3] INFO  com.zzy.interceptor.TokenInterceptor-postHandle...
+2026-06-30 11:50:35.634 [http-nio-8080-exec-3] INFO  com.zzy.interceptor.TokenInterceptor-afterCompletion...
+2026-06-30 11:50:50.245 [http-nio-8080-exec-5] INFO  com.zzy.interceptor.TokenInterceptor-DemoFilter doFilter start
+2026-06-30 11:50:50.245 [http-nio-8080-exec-5] INFO  com.zzy.interceptor.TokenInterceptor-token exists!
+2026-06-30 11:50:50.246 [http-nio-8080-exec-5] INFO  com.zzy.interceptor.TokenInterceptor-Current operating employee ID is 68
+2026-06-30 11:50:50.246 [http-nio-8080-exec-5] INFO  com.zzy.interceptor.TokenInterceptor-token is valid!
+2026-06-30 11:50:50.257 [http-nio-8080-exec-5] INFO  com.zzy.controller.DeptController-Updating dept: Dept(id=12, name=中央统计局, createTime=2026-06-30T11:50:30, updateTime=2026-06-30T11:50:30)
+2026-06-30 11:50:50.279 [http-nio-8080-exec-5] INFO  com.zzy.interceptor.TokenInterceptor-postHandle...
+2026-06-30 11:50:50.279 [http-nio-8080-exec-5] INFO  com.zzy.interceptor.TokenInterceptor-afterCompletion...
+2026-06-30 11:50:50.329 [http-nio-8080-exec-7] INFO  com.zzy.interceptor.TokenInterceptor-DemoFilter doFilter start
+2026-06-30 11:50:50.330 [http-nio-8080-exec-7] INFO  com.zzy.interceptor.TokenInterceptor-token exists!
+2026-06-30 11:50:50.331 [http-nio-8080-exec-7] INFO  com.zzy.interceptor.TokenInterceptor-Current operating employee ID is 68
+2026-06-30 11:50:50.331 [http-nio-8080-exec-7] INFO  com.zzy.interceptor.TokenInterceptor-token is valid!
+2026-06-30 11:50:50.332 [http-nio-8080-exec-7] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-06-30 11:50:50.342 [http-nio-8080-exec-7] INFO  com.zzy.interceptor.TokenInterceptor-postHandle...
+2026-06-30 11:50:50.342 [http-nio-8080-exec-7] INFO  com.zzy.interceptor.TokenInterceptor-afterCompletion...
+2026-06-30 11:50:52.299 [http-nio-8080-exec-9] INFO  com.zzy.interceptor.TokenInterceptor-DemoFilter doFilter start
+2026-06-30 11:50:52.299 [http-nio-8080-exec-9] INFO  com.zzy.interceptor.TokenInterceptor-token exists!
+2026-06-30 11:50:52.300 [http-nio-8080-exec-9] INFO  com.zzy.interceptor.TokenInterceptor-Current operating employee ID is 68
+2026-06-30 11:50:52.301 [http-nio-8080-exec-9] INFO  com.zzy.interceptor.TokenInterceptor-token is valid!
+2026-06-30 11:50:52.317 [http-nio-8080-exec-9] INFO  com.zzy.controller.DeptController-Deleting dept with ID 12: 
+2026-06-30 11:50:52.339 [http-nio-8080-exec-9] INFO  com.zzy.interceptor.TokenInterceptor-postHandle...
+2026-06-30 11:50:52.339 [http-nio-8080-exec-9] INFO  com.zzy.interceptor.TokenInterceptor-afterCompletion...
+2026-06-30 11:50:52.427 [http-nio-8080-exec-10] INFO  com.zzy.interceptor.TokenInterceptor-DemoFilter doFilter start
+2026-06-30 11:50:52.427 [http-nio-8080-exec-10] INFO  com.zzy.interceptor.TokenInterceptor-token exists!
+2026-06-30 11:50:52.428 [http-nio-8080-exec-10] INFO  com.zzy.interceptor.TokenInterceptor-Current operating employee ID is 68
+2026-06-30 11:50:52.428 [http-nio-8080-exec-10] INFO  com.zzy.interceptor.TokenInterceptor-token is valid!
+2026-06-30 11:50:52.428 [http-nio-8080-exec-10] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-06-30 11:50:52.435 [http-nio-8080-exec-10] INFO  com.zzy.interceptor.TokenInterceptor-postHandle...
+2026-06-30 11:50:52.435 [http-nio-8080-exec-10] INFO  com.zzy.interceptor.TokenInterceptor-afterCompletion...
+2026-06-30 11:50:55.972 [http-nio-8080-exec-1] INFO  com.zzy.interceptor.TokenInterceptor-DemoFilter doFilter start
+2026-06-30 11:50:55.972 [http-nio-8080-exec-1] INFO  com.zzy.interceptor.TokenInterceptor-token exists!
+2026-06-30 11:50:55.973 [http-nio-8080-exec-2] INFO  com.zzy.interceptor.TokenInterceptor-DemoFilter doFilter start
+2026-06-30 11:50:55.973 [http-nio-8080-exec-2] INFO  com.zzy.interceptor.TokenInterceptor-token exists!
+2026-06-30 11:50:55.973 [http-nio-8080-exec-1] INFO  com.zzy.interceptor.TokenInterceptor-Current operating employee ID is 68
+2026-06-30 11:50:55.973 [http-nio-8080-exec-2] INFO  com.zzy.interceptor.TokenInterceptor-Current operating employee ID is 68
+2026-06-30 11:50:55.974 [http-nio-8080-exec-2] INFO  com.zzy.interceptor.TokenInterceptor-token is valid!
+2026-06-30 11:50:55.974 [http-nio-8080-exec-1] INFO  com.zzy.interceptor.TokenInterceptor-token is valid!
+2026-06-30 11:50:55.976 [http-nio-8080-exec-2] INFO  com.zzy.controller.EmpController-Start find all emps
+2026-06-30 11:50:55.991 [http-nio-8080-exec-2] INFO  com.zzy.interceptor.TokenInterceptor-postHandle...
+2026-06-30 11:50:55.991 [http-nio-8080-exec-2] INFO  com.zzy.interceptor.TokenInterceptor-afterCompletion...
+2026-06-30 11:50:56.011 [http-nio-8080-exec-1] INFO  com.zzy.controller.ClazzController-Pagination inquiry with parameters: ClazzQueryParam(name=, begin=null, end=null, page=1, pageSize=10) 
+2026-06-30 11:50:56.235 [http-nio-8080-exec-1] INFO  com.zzy.interceptor.TokenInterceptor-postHandle...
+2026-06-30 11:50:56.235 [http-nio-8080-exec-1] INFO  com.zzy.interceptor.TokenInterceptor-afterCompletion...
+2026-06-30 11:51:20.673 [http-nio-8080-exec-5] INFO  com.zzy.interceptor.TokenInterceptor-DemoFilter doFilter start
+2026-06-30 11:51:20.673 [http-nio-8080-exec-5] INFO  com.zzy.interceptor.TokenInterceptor-token exists!
+2026-06-30 11:51:20.674 [http-nio-8080-exec-5] INFO  com.zzy.interceptor.TokenInterceptor-Current operating employee ID is 68
+2026-06-30 11:51:20.675 [http-nio-8080-exec-5] INFO  com.zzy.interceptor.TokenInterceptor-token is valid!
+2026-06-30 11:51:20.687 [http-nio-8080-exec-5] INFO  com.zzy.controller.ClazzController-Save class: Clazz(id=null, name=超级AI, room=213, beginDate=2026-06-10, endDate=2026-08-21, masterId=10, subject=6, createTime=null, updateTime=null, masterName=null, status=null)
+2026-06-30 11:51:20.731 [http-nio-8080-exec-5] INFO  com.zzy.interceptor.TokenInterceptor-postHandle...
+2026-06-30 11:51:20.731 [http-nio-8080-exec-5] INFO  com.zzy.interceptor.TokenInterceptor-afterCompletion...
+2026-06-30 11:51:20.775 [http-nio-8080-exec-6] INFO  com.zzy.interceptor.TokenInterceptor-DemoFilter doFilter start
+2026-06-30 11:51:20.775 [http-nio-8080-exec-6] INFO  com.zzy.interceptor.TokenInterceptor-token exists!
+2026-06-30 11:51:20.777 [http-nio-8080-exec-6] INFO  com.zzy.interceptor.TokenInterceptor-Current operating employee ID is 68
+2026-06-30 11:51:20.777 [http-nio-8080-exec-6] INFO  com.zzy.interceptor.TokenInterceptor-token is valid!
+2026-06-30 11:51:20.779 [http-nio-8080-exec-6] INFO  com.zzy.controller.ClazzController-Pagination inquiry with parameters: ClazzQueryParam(name=, begin=null, end=null, page=1, pageSize=10) 
+2026-06-30 11:51:20.959 [http-nio-8080-exec-6] INFO  com.zzy.interceptor.TokenInterceptor-postHandle...
+2026-06-30 11:51:20.966 [http-nio-8080-exec-6] INFO  com.zzy.interceptor.TokenInterceptor-afterCompletion...
+2026-06-30 11:51:22.781 [http-nio-8080-exec-7] INFO  com.zzy.interceptor.TokenInterceptor-DemoFilter doFilter start
+2026-06-30 11:51:22.782 [http-nio-8080-exec-7] INFO  com.zzy.interceptor.TokenInterceptor-token exists!
+2026-06-30 11:51:22.783 [http-nio-8080-exec-7] INFO  com.zzy.interceptor.TokenInterceptor-Current operating employee ID is 68
+2026-06-30 11:51:22.783 [http-nio-8080-exec-7] INFO  com.zzy.interceptor.TokenInterceptor-token is valid!
+2026-06-30 11:51:22.784 [http-nio-8080-exec-7] INFO  com.zzy.controller.ClazzController-Find class with id: 13
+2026-06-30 11:51:22.795 [http-nio-8080-exec-7] INFO  com.zzy.interceptor.TokenInterceptor-postHandle...
+2026-06-30 11:51:22.795 [http-nio-8080-exec-7] INFO  com.zzy.interceptor.TokenInterceptor-afterCompletion...
+2026-06-30 11:51:27.060 [http-nio-8080-exec-9] INFO  com.zzy.interceptor.TokenInterceptor-DemoFilter doFilter start
+2026-06-30 11:51:27.060 [http-nio-8080-exec-9] INFO  com.zzy.interceptor.TokenInterceptor-token exists!
+2026-06-30 11:51:27.061 [http-nio-8080-exec-9] INFO  com.zzy.interceptor.TokenInterceptor-Current operating employee ID is 68
+2026-06-30 11:51:27.062 [http-nio-8080-exec-9] INFO  com.zzy.interceptor.TokenInterceptor-token is valid!
+2026-06-30 11:51:27.064 [http-nio-8080-exec-9] INFO  com.zzy.controller.ClazzController-Update class with id: 13
+2026-06-30 11:51:27.095 [http-nio-8080-exec-9] INFO  com.zzy.interceptor.TokenInterceptor-postHandle...
+2026-06-30 11:51:27.095 [http-nio-8080-exec-9] INFO  com.zzy.interceptor.TokenInterceptor-afterCompletion...
+2026-06-30 11:51:27.108 [http-nio-8080-exec-2] INFO  com.zzy.interceptor.TokenInterceptor-DemoFilter doFilter start
+2026-06-30 11:51:27.114 [http-nio-8080-exec-2] INFO  com.zzy.interceptor.TokenInterceptor-token exists!
+2026-06-30 11:51:27.114 [http-nio-8080-exec-2] INFO  com.zzy.interceptor.TokenInterceptor-Current operating employee ID is 68
+2026-06-30 11:51:27.115 [http-nio-8080-exec-2] INFO  com.zzy.interceptor.TokenInterceptor-token is valid!
+2026-06-30 11:51:27.116 [http-nio-8080-exec-2] INFO  com.zzy.controller.ClazzController-Pagination inquiry with parameters: ClazzQueryParam(name=, begin=null, end=null, page=1, pageSize=10) 
+2026-06-30 11:51:27.186 [http-nio-8080-exec-2] INFO  com.zzy.interceptor.TokenInterceptor-postHandle...
+2026-06-30 11:51:27.186 [http-nio-8080-exec-2] INFO  com.zzy.interceptor.TokenInterceptor-afterCompletion...
+2026-06-30 11:51:29.371 [http-nio-8080-exec-1] INFO  com.zzy.interceptor.TokenInterceptor-DemoFilter doFilter start
+2026-06-30 11:51:29.371 [http-nio-8080-exec-1] INFO  com.zzy.interceptor.TokenInterceptor-token exists!
+2026-06-30 11:51:29.374 [http-nio-8080-exec-1] INFO  com.zzy.interceptor.TokenInterceptor-Current operating employee ID is 68
+2026-06-30 11:51:29.374 [http-nio-8080-exec-1] INFO  com.zzy.interceptor.TokenInterceptor-token is valid!
+2026-06-30 11:51:29.375 [http-nio-8080-exec-1] INFO  com.zzy.controller.ClazzController-Delete class with id: 13
+2026-06-30 11:51:29.428 [http-nio-8080-exec-1] INFO  com.zzy.interceptor.TokenInterceptor-postHandle...
+2026-06-30 11:51:29.428 [http-nio-8080-exec-1] INFO  com.zzy.interceptor.TokenInterceptor-afterCompletion...
+2026-06-30 11:51:29.444 [http-nio-8080-exec-4] INFO  com.zzy.interceptor.TokenInterceptor-DemoFilter doFilter start
+2026-06-30 11:51:29.445 [http-nio-8080-exec-4] INFO  com.zzy.interceptor.TokenInterceptor-token exists!
+2026-06-30 11:51:29.445 [http-nio-8080-exec-4] INFO  com.zzy.interceptor.TokenInterceptor-Current operating employee ID is 68
+2026-06-30 11:51:29.445 [http-nio-8080-exec-4] INFO  com.zzy.interceptor.TokenInterceptor-token is valid!
+2026-06-30 11:51:29.446 [http-nio-8080-exec-4] INFO  com.zzy.controller.ClazzController-Pagination inquiry with parameters: ClazzQueryParam(name=, begin=null, end=null, page=1, pageSize=10) 
+2026-06-30 11:51:29.486 [http-nio-8080-exec-4] INFO  com.zzy.interceptor.TokenInterceptor-postHandle...
+2026-06-30 11:51:29.486 [http-nio-8080-exec-4] INFO  com.zzy.interceptor.TokenInterceptor-afterCompletion...
+2026-06-30 11:51:30.706 [http-nio-8080-exec-5] INFO  com.zzy.interceptor.TokenInterceptor-DemoFilter doFilter start
+2026-06-30 11:51:30.706 [http-nio-8080-exec-5] INFO  com.zzy.interceptor.TokenInterceptor-token exists!
+2026-06-30 11:51:30.708 [http-nio-8080-exec-5] INFO  com.zzy.interceptor.TokenInterceptor-Current operating employee ID is 68
+2026-06-30 11:51:30.708 [http-nio-8080-exec-5] INFO  com.zzy.interceptor.TokenInterceptor-token is valid!
+2026-06-30 11:51:30.708 [http-nio-8080-exec-5] INFO  com.zzy.controller.ClazzController-Find all clazz: 
+2026-06-30 11:51:30.756 [http-nio-8080-exec-6] INFO  com.zzy.interceptor.TokenInterceptor-DemoFilter doFilter start
+2026-06-30 11:51:30.756 [http-nio-8080-exec-6] INFO  com.zzy.interceptor.TokenInterceptor-token exists!
+2026-06-30 11:51:30.757 [http-nio-8080-exec-6] INFO  com.zzy.interceptor.TokenInterceptor-Current operating employee ID is 68
+2026-06-30 11:51:30.758 [http-nio-8080-exec-6] INFO  com.zzy.interceptor.TokenInterceptor-token is valid!
+2026-06-30 11:51:30.765 [http-nio-8080-exec-5] INFO  com.zzy.interceptor.TokenInterceptor-postHandle...
+2026-06-30 11:51:30.765 [http-nio-8080-exec-5] INFO  com.zzy.interceptor.TokenInterceptor-afterCompletion...
+2026-06-30 11:51:30.765 [http-nio-8080-exec-6] INFO  com.zzy.controller.StudentController-Start pagination inquiry with parameters: StudentQueryParam(name=, degree=null, clazzId=null, page=1, pageSize=10)
+2026-06-30 11:51:30.805 [http-nio-8080-exec-6] INFO  com.zzy.interceptor.TokenInterceptor-postHandle...
+2026-06-30 11:51:30.805 [http-nio-8080-exec-6] INFO  com.zzy.interceptor.TokenInterceptor-afterCompletion...
+2026-06-30 11:52:38.364 [http-nio-8080-exec-9] INFO  com.zzy.interceptor.TokenInterceptor-DemoFilter doFilter start
+2026-06-30 11:52:38.367 [http-nio-8080-exec-9] INFO  com.zzy.interceptor.TokenInterceptor-token exists!
+2026-06-30 11:52:38.370 [http-nio-8080-exec-9] INFO  com.zzy.interceptor.TokenInterceptor-Current operating employee ID is 68
+2026-06-30 11:52:38.371 [http-nio-8080-exec-9] INFO  com.zzy.interceptor.TokenInterceptor-token is valid!
+2026-06-30 11:52:38.397 [http-nio-8080-exec-9] INFO  com.zzy.controller.StudentController-Start adding student: Student(id=null, name=布鲁诺, no=1234432431, gender=1, phone=13423443342, idCard=344212432222222222, isCollege=1, address=老特拉福德, degree=3, graduationDate=2026-06-17, clazzId=2, violationCount=null, violationScore=null, createTime=null, updateTime=null, clazzName=null)
+2026-06-30 11:52:38.471 [http-nio-8080-exec-9] INFO  com.zzy.interceptor.TokenInterceptor-postHandle...
+2026-06-30 11:52:38.471 [http-nio-8080-exec-9] INFO  com.zzy.interceptor.TokenInterceptor-afterCompletion...
+2026-06-30 11:52:38.535 [http-nio-8080-exec-10] INFO  com.zzy.interceptor.TokenInterceptor-DemoFilter doFilter start
+2026-06-30 11:52:38.535 [http-nio-8080-exec-10] INFO  com.zzy.interceptor.TokenInterceptor-token exists!
+2026-06-30 11:52:38.536 [http-nio-8080-exec-10] INFO  com.zzy.interceptor.TokenInterceptor-Current operating employee ID is 68
+2026-06-30 11:52:38.536 [http-nio-8080-exec-10] INFO  com.zzy.interceptor.TokenInterceptor-token is valid!
+2026-06-30 11:52:38.556 [http-nio-8080-exec-10] INFO  com.zzy.controller.StudentController-Start pagination inquiry with parameters: StudentQueryParam(name=, degree=null, clazzId=null, page=1, pageSize=10)
+2026-06-30 11:52:38.867 [http-nio-8080-exec-10] INFO  com.zzy.interceptor.TokenInterceptor-postHandle...
+2026-06-30 11:52:38.867 [http-nio-8080-exec-10] INFO  com.zzy.interceptor.TokenInterceptor-afterCompletion...
+2026-06-30 11:52:41.018 [http-nio-8080-exec-3] INFO  com.zzy.interceptor.TokenInterceptor-DemoFilter doFilter start
+2026-06-30 11:52:41.018 [http-nio-8080-exec-3] INFO  com.zzy.interceptor.TokenInterceptor-token exists!
+2026-06-30 11:52:41.020 [http-nio-8080-exec-3] INFO  com.zzy.interceptor.TokenInterceptor-Current operating employee ID is 68
+2026-06-30 11:52:41.020 [http-nio-8080-exec-3] INFO  com.zzy.interceptor.TokenInterceptor-token is valid!
+2026-06-30 11:52:41.026 [http-nio-8080-exec-3] INFO  com.zzy.controller.StudentController-Start finding student by id: 22
+2026-06-30 11:52:41.036 [http-nio-8080-exec-3] INFO  com.zzy.interceptor.TokenInterceptor-postHandle...
+2026-06-30 11:52:41.037 [http-nio-8080-exec-3] INFO  com.zzy.interceptor.TokenInterceptor-afterCompletion...
+2026-06-30 11:52:45.631 [http-nio-8080-exec-4] INFO  com.zzy.interceptor.TokenInterceptor-DemoFilter doFilter start
+2026-06-30 11:52:45.631 [http-nio-8080-exec-4] INFO  com.zzy.interceptor.TokenInterceptor-token exists!
+2026-06-30 11:52:45.633 [http-nio-8080-exec-4] INFO  com.zzy.interceptor.TokenInterceptor-Current operating employee ID is 68
+2026-06-30 11:52:45.633 [http-nio-8080-exec-4] INFO  com.zzy.interceptor.TokenInterceptor-token is valid!
+2026-06-30 11:52:45.638 [http-nio-8080-exec-4] INFO  com.zzy.controller.StudentController-Start updating student by id: Student(id=22, name=布鲁诺, no=1234432431, gender=1, phone=13423443342, idCard=344212432222222222, isCollege=1, address=老特拉福德, degree=2, graduationDate=2026-06-17, clazzId=2, violationCount=0, violationScore=0, createTime=2026-06-30T11:52:38, updateTime=2026-06-30T11:52:38, clazzName=null)
+2026-06-30 11:52:45.678 [http-nio-8080-exec-4] INFO  com.zzy.interceptor.TokenInterceptor-postHandle...
+2026-06-30 11:52:45.679 [http-nio-8080-exec-4] INFO  com.zzy.interceptor.TokenInterceptor-afterCompletion...
+2026-06-30 11:52:45.692 [http-nio-8080-exec-5] INFO  com.zzy.interceptor.TokenInterceptor-DemoFilter doFilter start
+2026-06-30 11:52:45.692 [http-nio-8080-exec-5] INFO  com.zzy.interceptor.TokenInterceptor-token exists!
+2026-06-30 11:52:45.694 [http-nio-8080-exec-5] INFO  com.zzy.interceptor.TokenInterceptor-Current operating employee ID is 68
+2026-06-30 11:52:45.694 [http-nio-8080-exec-5] INFO  com.zzy.interceptor.TokenInterceptor-token is valid!
+2026-06-30 11:52:45.696 [http-nio-8080-exec-5] INFO  com.zzy.controller.StudentController-Start pagination inquiry with parameters: StudentQueryParam(name=, degree=null, clazzId=null, page=1, pageSize=10)
+2026-06-30 11:52:45.774 [http-nio-8080-exec-5] INFO  com.zzy.interceptor.TokenInterceptor-postHandle...
+2026-06-30 11:52:45.784 [http-nio-8080-exec-5] INFO  com.zzy.interceptor.TokenInterceptor-afterCompletion...
+2026-06-30 11:52:49.295 [http-nio-8080-exec-6] INFO  com.zzy.interceptor.TokenInterceptor-DemoFilter doFilter start
+2026-06-30 11:52:49.295 [http-nio-8080-exec-6] INFO  com.zzy.interceptor.TokenInterceptor-token exists!
+2026-06-30 11:52:49.296 [http-nio-8080-exec-6] INFO  com.zzy.interceptor.TokenInterceptor-Current operating employee ID is 68
+2026-06-30 11:52:49.296 [http-nio-8080-exec-6] INFO  com.zzy.interceptor.TokenInterceptor-token is valid!
+2026-06-30 11:52:49.297 [http-nio-8080-exec-6] INFO  com.zzy.controller.StudentController-Start updating student by id: 22, score: 4
+2026-06-30 11:52:49.367 [http-nio-8080-exec-6] INFO  com.zzy.interceptor.TokenInterceptor-postHandle...
+2026-06-30 11:52:49.368 [http-nio-8080-exec-6] INFO  com.zzy.interceptor.TokenInterceptor-afterCompletion...
+2026-06-30 11:52:49.475 [http-nio-8080-exec-8] INFO  com.zzy.interceptor.TokenInterceptor-DemoFilter doFilter start
+2026-06-30 11:52:49.475 [http-nio-8080-exec-8] INFO  com.zzy.interceptor.TokenInterceptor-token exists!
+2026-06-30 11:52:49.481 [http-nio-8080-exec-8] INFO  com.zzy.interceptor.TokenInterceptor-Current operating employee ID is 68
+2026-06-30 11:52:49.481 [http-nio-8080-exec-8] INFO  com.zzy.interceptor.TokenInterceptor-token is valid!
+2026-06-30 11:52:49.483 [http-nio-8080-exec-8] INFO  com.zzy.controller.StudentController-Start pagination inquiry with parameters: StudentQueryParam(name=, degree=null, clazzId=null, page=1, pageSize=10)
+2026-06-30 11:52:49.632 [http-nio-8080-exec-8] INFO  com.zzy.interceptor.TokenInterceptor-postHandle...
+2026-06-30 11:52:49.633 [http-nio-8080-exec-8] INFO  com.zzy.interceptor.TokenInterceptor-afterCompletion...
+2026-06-30 11:52:51.840 [http-nio-8080-exec-10] INFO  com.zzy.interceptor.TokenInterceptor-DemoFilter doFilter start
+2026-06-30 11:52:51.840 [http-nio-8080-exec-10] INFO  com.zzy.interceptor.TokenInterceptor-token exists!
+2026-06-30 11:52:51.842 [http-nio-8080-exec-10] INFO  com.zzy.interceptor.TokenInterceptor-Current operating employee ID is 68
+2026-06-30 11:52:51.842 [http-nio-8080-exec-10] INFO  com.zzy.interceptor.TokenInterceptor-token is valid!
+2026-06-30 11:52:51.905 [http-nio-8080-exec-10] INFO  com.zzy.controller.StudentController-Start deleting student by id: [22]
+2026-06-30 11:52:51.971 [http-nio-8080-exec-10] INFO  com.zzy.interceptor.TokenInterceptor-postHandle...
+2026-06-30 11:52:51.972 [http-nio-8080-exec-10] INFO  com.zzy.interceptor.TokenInterceptor-afterCompletion...
+2026-06-30 11:52:51.993 [http-nio-8080-exec-2] INFO  com.zzy.interceptor.TokenInterceptor-DemoFilter doFilter start
+2026-06-30 11:52:51.993 [http-nio-8080-exec-2] INFO  com.zzy.interceptor.TokenInterceptor-token exists!
+2026-06-30 11:52:51.996 [http-nio-8080-exec-2] INFO  com.zzy.interceptor.TokenInterceptor-Current operating employee ID is 68
+2026-06-30 11:52:51.997 [http-nio-8080-exec-2] INFO  com.zzy.interceptor.TokenInterceptor-token is valid!
+2026-06-30 11:52:51.999 [http-nio-8080-exec-2] INFO  com.zzy.controller.StudentController-Start pagination inquiry with parameters: StudentQueryParam(name=, degree=null, clazzId=null, page=1, pageSize=10)
+2026-06-30 11:52:52.023 [http-nio-8080-exec-2] INFO  com.zzy.interceptor.TokenInterceptor-postHandle...
+2026-06-30 11:52:52.023 [http-nio-8080-exec-2] INFO  com.zzy.interceptor.TokenInterceptor-afterCompletion...
+2026-06-30 11:52:55.609 [http-nio-8080-exec-1] INFO  com.zzy.interceptor.TokenInterceptor-DemoFilter doFilter start
+2026-06-30 11:52:55.611 [http-nio-8080-exec-1] INFO  com.zzy.interceptor.TokenInterceptor-token exists!
+2026-06-30 11:52:55.616 [http-nio-8080-exec-1] INFO  com.zzy.interceptor.TokenInterceptor-Current operating employee ID is 68
+2026-06-30 11:52:55.616 [http-nio-8080-exec-1] INFO  com.zzy.interceptor.TokenInterceptor-token is valid!
+2026-06-30 11:52:55.617 [http-nio-8080-exec-1] INFO  com.zzy.controller.LogController-Start log pagination query with page=1, pageSize=15
+2026-06-30 11:52:55.633 [http-nio-8080-exec-1] INFO  com.zzy.interceptor.TokenInterceptor-postHandle...
+2026-06-30 11:52:55.633 [http-nio-8080-exec-1] INFO  com.zzy.interceptor.TokenInterceptor-afterCompletion...
+2026-06-30 11:53:01.502 [http-nio-8080-exec-5] INFO  com.zzy.interceptor.TokenInterceptor-DemoFilter doFilter start
+2026-06-30 11:53:01.504 [http-nio-8080-exec-5] INFO  com.zzy.interceptor.TokenInterceptor-token exists!
+2026-06-30 11:53:01.507 [http-nio-8080-exec-5] INFO  com.zzy.interceptor.TokenInterceptor-Current operating employee ID is 68
+2026-06-30 11:53:01.508 [http-nio-8080-exec-5] INFO  com.zzy.interceptor.TokenInterceptor-token is valid!
+2026-06-30 11:53:01.510 [http-nio-8080-exec-5] INFO  com.zzy.controller.LogController-Start log pagination query with page=1, pageSize=10
+2026-06-30 11:53:01.526 [http-nio-8080-exec-5] INFO  com.zzy.interceptor.TokenInterceptor-postHandle...
+2026-06-30 11:53:01.526 [http-nio-8080-exec-5] INFO  com.zzy.interceptor.TokenInterceptor-afterCompletion...
+2026-06-30 11:53:03.062 [http-nio-8080-exec-6] INFO  com.zzy.interceptor.TokenInterceptor-DemoFilter doFilter start
+2026-06-30 11:53:03.062 [http-nio-8080-exec-6] INFO  com.zzy.interceptor.TokenInterceptor-token exists!
+2026-06-30 11:53:03.063 [http-nio-8080-exec-6] INFO  com.zzy.interceptor.TokenInterceptor-Current operating employee ID is 68
+2026-06-30 11:53:03.064 [http-nio-8080-exec-6] INFO  com.zzy.interceptor.TokenInterceptor-token is valid!
+2026-06-30 11:53:03.064 [http-nio-8080-exec-6] INFO  com.zzy.controller.LogController-Start log pagination query with page=2, pageSize=10
+2026-06-30 11:53:03.086 [http-nio-8080-exec-6] INFO  com.zzy.interceptor.TokenInterceptor-postHandle...
+2026-06-30 11:53:03.087 [http-nio-8080-exec-6] INFO  com.zzy.interceptor.TokenInterceptor-afterCompletion...
+2026-06-30 12:38:16.038 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=16m51s126ms).
+2026-06-30 15:16:08.210 [SpringApplicationShutdownHook] INFO  org.springframework.boot.tomcat.GracefulShutdown-Commencing graceful shutdown. Waiting for active requests to complete
+2026-06-30 15:16:10.575 [tomcat-shutdown] INFO  org.springframework.boot.tomcat.GracefulShutdown-Graceful shutdown complete
+2026-06-30 15:16:10.846 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Shutdown initiated...
+2026-06-30 15:16:10.901 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Shutdown completed.
+2026-06-30 15:16:24.763 [main] INFO  com.zzy.TilasWebManagementApplication-Starting TilasWebManagementApplication using Java 17.0.18 with PID 31619 (/Users/zhangzhengyang/code/web-ai-project/web-ai-project02/tilas-web-management/target/classes started by zhangzhengyang in /Users/zhangzhengyang/code/web-ai-project/web-ai-project02)
+2026-06-30 15:16:24.782 [main] INFO  com.zzy.TilasWebManagementApplication-No active profile set, falling back to 1 default profile: "default"
+2026-06-30 15:16:26.862 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer-Tomcat initialized with port 8080 (http)
+2026-06-30 15:16:26.882 [main] INFO  org.apache.coyote.http11.Http11NioProtocol-Initializing ProtocolHandler ["http-nio-8080"]
+2026-06-30 15:16:26.885 [main] INFO  org.apache.catalina.core.StandardService-Starting service [Tomcat]
+2026-06-30 15:16:26.885 [main] INFO  org.apache.catalina.core.StandardEngine-Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-06-30 15:16:26.973 [main] INFO  o.s.b.w.c.servlet.WebApplicationContextInitializer-Root WebApplicationContext: initialization completed in 2104 ms
+2026-06-30 15:16:28.311 [main] INFO  org.apache.coyote.http11.Http11NioProtocol-Starting ProtocolHandler ["http-nio-8080"]
+2026-06-30 15:16:28.349 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer-Tomcat started on port 8080 (http) with context path '/'
+2026-06-30 15:16:30.182 [main] INFO  com.zzy.TilasWebManagementApplication-Started TilasWebManagementApplication in 6.894 seconds (process running for 11.594)
+2026-06-30 15:16:56.398 [http-nio-8080-exec-1] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]-Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-30 15:16:56.408 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet-Initializing Servlet 'dispatcherServlet'
+2026-06-30 15:16:56.447 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet-Completed initialization in 31 ms
+2026-06-30 15:16:56.671 [http-nio-8080-exec-1] INFO  com.zzy.interceptor.TokenInterceptor-DemoFilter doFilter start
+2026-06-30 15:16:56.678 [http-nio-8080-exec-1] INFO  com.zzy.interceptor.TokenInterceptor-token exists!
+2026-06-30 15:16:57.680 [http-nio-8080-exec-1] INFO  com.zzy.interceptor.TokenInterceptor-Current operating employee ID is 68
+2026-06-30 15:16:57.680 [http-nio-8080-exec-1] INFO  com.zzy.interceptor.TokenInterceptor-token is valid!
+2026-06-30 15:16:57.818 [http-nio-8080-exec-1] INFO  com.zzy.controller.LogController-Start log pagination query with page=1, pageSize=15
+2026-06-30 15:16:58.398 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Starting...
+2026-06-30 15:17:00.384 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@7c3b983a
+2026-06-30 15:17:00.392 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Start completed.
+2026-06-30 15:17:02.220 [http-nio-8080-exec-1] INFO  com.zzy.interceptor.TokenInterceptor-postHandle...
+2026-06-30 15:17:02.223 [http-nio-8080-exec-1] INFO  com.zzy.interceptor.TokenInterceptor-afterCompletion...
+2026-06-30 15:17:06.734 [http-nio-8080-exec-3] INFO  com.zzy.interceptor.TokenInterceptor-DemoFilter doFilter start
+2026-06-30 15:17:06.734 [http-nio-8080-exec-4] INFO  com.zzy.interceptor.TokenInterceptor-DemoFilter doFilter start
+2026-06-30 15:17:06.743 [http-nio-8080-exec-4] INFO  com.zzy.interceptor.TokenInterceptor-token exists!
+2026-06-30 15:17:06.742 [http-nio-8080-exec-3] INFO  com.zzy.interceptor.TokenInterceptor-token exists!
+2026-06-30 15:17:06.755 [http-nio-8080-exec-3] INFO  com.zzy.interceptor.TokenInterceptor-Current operating employee ID is 68
+2026-06-30 15:17:06.755 [http-nio-8080-exec-4] INFO  com.zzy.interceptor.TokenInterceptor-Current operating employee ID is 68
+2026-06-30 15:17:06.755 [http-nio-8080-exec-3] INFO  com.zzy.interceptor.TokenInterceptor-token is valid!
+2026-06-30 15:17:06.755 [http-nio-8080-exec-4] INFO  com.zzy.interceptor.TokenInterceptor-token is valid!
+2026-06-30 15:17:06.797 [http-nio-8080-exec-4] INFO  com.zzy.controller.EmpController-Start find all emps
+2026-06-30 15:17:06.896 [http-nio-8080-exec-3] INFO  com.zzy.controller.ClazzController-Pagination inquiry with parameters: ClazzQueryParam(name=, begin=null, end=null, page=1, pageSize=10) 
+2026-06-30 15:17:06.905 [http-nio-8080-exec-4] INFO  com.zzy.interceptor.TokenInterceptor-postHandle...
+2026-06-30 15:17:06.905 [http-nio-8080-exec-4] INFO  com.zzy.interceptor.TokenInterceptor-afterCompletion...
+2026-06-30 15:17:07.393 [http-nio-8080-exec-3] INFO  com.zzy.interceptor.TokenInterceptor-postHandle...
+2026-06-30 15:17:07.393 [http-nio-8080-exec-3] INFO  com.zzy.interceptor.TokenInterceptor-afterCompletion...
+2026-06-30 15:17:30.838 [http-nio-8080-exec-6] INFO  com.zzy.interceptor.TokenInterceptor-DemoFilter doFilter start
+2026-06-30 15:17:30.845 [http-nio-8080-exec-6] INFO  com.zzy.interceptor.TokenInterceptor-token exists!
+2026-06-30 15:17:30.850 [http-nio-8080-exec-6] INFO  com.zzy.interceptor.TokenInterceptor-Current operating employee ID is 68
+2026-06-30 15:17:30.850 [http-nio-8080-exec-6] INFO  com.zzy.interceptor.TokenInterceptor-token is valid!
+2026-06-30 15:17:31.080 [http-nio-8080-exec-6] INFO  com.zzy.controller.ClazzController-Save class: Clazz(id=null, name=超级Python, room=123, beginDate=2026-06-09, endDate=2026-06-30, masterId=13, subject=4, createTime=null, updateTime=null, masterName=null, status=null)
+2026-06-30 15:17:31.536 [http-nio-8080-exec-6] INFO  com.zzy.interceptor.TokenInterceptor-postHandle...
+2026-06-30 15:17:31.536 [http-nio-8080-exec-6] INFO  com.zzy.interceptor.TokenInterceptor-afterCompletion...
+2026-06-30 15:17:31.731 [http-nio-8080-exec-9] INFO  com.zzy.interceptor.TokenInterceptor-DemoFilter doFilter start
+2026-06-30 15:17:31.731 [http-nio-8080-exec-9] INFO  com.zzy.interceptor.TokenInterceptor-token exists!
+2026-06-30 15:17:31.732 [http-nio-8080-exec-9] INFO  com.zzy.interceptor.TokenInterceptor-Current operating employee ID is 68
+2026-06-30 15:17:31.732 [http-nio-8080-exec-9] INFO  com.zzy.interceptor.TokenInterceptor-token is valid!
+2026-06-30 15:17:31.733 [http-nio-8080-exec-9] INFO  com.zzy.controller.ClazzController-Pagination inquiry with parameters: ClazzQueryParam(name=, begin=null, end=null, page=1, pageSize=10) 
+2026-06-30 15:17:31.854 [http-nio-8080-exec-9] INFO  com.zzy.interceptor.TokenInterceptor-postHandle...
+2026-06-30 15:17:31.854 [http-nio-8080-exec-9] INFO  com.zzy.interceptor.TokenInterceptor-afterCompletion...
+2026-06-30 15:40:15.838 [SpringApplicationShutdownHook] INFO  org.springframework.boot.tomcat.GracefulShutdown-Commencing graceful shutdown. Waiting for active requests to complete
+2026-06-30 15:40:17.901 [tomcat-shutdown] INFO  org.springframework.boot.tomcat.GracefulShutdown-Graceful shutdown complete
+2026-06-30 15:40:18.111 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Shutdown initiated...
+2026-06-30 15:40:18.346 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Shutdown completed.

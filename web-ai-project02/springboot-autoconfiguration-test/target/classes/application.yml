@@ -1,0 +1,5 @@
+alibabacloud:
+  oss:
+    bucketName: zzy-java-web-ai
+    endpoint: https://oss-cn-shenzhen.aliyuncs.com
+    region: cn-shenzhen

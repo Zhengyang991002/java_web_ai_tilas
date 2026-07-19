@@ -1,0 +1,647 @@
+2026-07-07 10:53:41.440 [main] INFO  com.zzy.TilasWebManagementApplication-Starting TilasWebManagementApplication using Java 17.0.18 with PID 2424 (/Users/zhangzhengyang/code/web-ai-project/web-ai-project02/tilas-web-management/target/classes started by zhangzhengyang in /Users/zhangzhengyang/code/web-ai-project/web-ai-project02)
+2026-07-07 10:53:41.454 [main] INFO  com.zzy.TilasWebManagementApplication-No active profile set, falling back to 1 default profile: "default"
+2026-07-07 10:53:43.788 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer-Tomcat initialized with port 8080 (http)
+2026-07-07 10:53:43.806 [main] INFO  org.apache.coyote.http11.Http11NioProtocol-Initializing ProtocolHandler ["http-nio-8080"]
+2026-07-07 10:53:43.809 [main] INFO  org.apache.catalina.core.StandardService-Starting service [Tomcat]
+2026-07-07 10:53:43.810 [main] INFO  org.apache.catalina.core.StandardEngine-Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-07-07 10:53:43.920 [main] INFO  o.s.b.w.c.servlet.WebApplicationContextInitializer-Root WebApplicationContext: initialization completed in 2361 ms
+2026-07-07 10:53:45.430 [main] INFO  org.apache.coyote.http11.Http11NioProtocol-Starting ProtocolHandler ["http-nio-8080"]
+2026-07-07 10:53:45.526 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer-Tomcat started on port 8080 (http) with context path '/'
+2026-07-07 10:53:47.766 [main] INFO  com.zzy.TilasWebManagementApplication-Started TilasWebManagementApplication in 7.653 seconds (process running for 11.19)
+2026-07-07 10:54:29.125 [SpringApplicationShutdownHook] INFO  org.springframework.boot.tomcat.GracefulShutdown-Commencing graceful shutdown. Waiting for active requests to complete
+2026-07-07 10:54:31.173 [tomcat-shutdown] INFO  org.springframework.boot.tomcat.GracefulShutdown-Graceful shutdown complete
+2026-07-07 10:54:43.713 [main] INFO  com.zzy.TilasWebManagementApplication-Starting TilasWebManagementApplication using Java 17.0.18 with PID 2436 (/Users/zhangzhengyang/code/web-ai-project/web-ai-project02/tilas-web-management/target/classes started by zhangzhengyang in /Users/zhangzhengyang/code/web-ai-project/web-ai-project02)
+2026-07-07 10:54:43.737 [main] INFO  com.zzy.TilasWebManagementApplication-No active profile set, falling back to 1 default profile: "default"
+2026-07-07 10:54:45.729 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer-Tomcat initialized with port 8080 (http)
+2026-07-07 10:54:45.746 [main] INFO  org.apache.coyote.http11.Http11NioProtocol-Initializing ProtocolHandler ["http-nio-8080"]
+2026-07-07 10:54:45.748 [main] INFO  org.apache.catalina.core.StandardService-Starting service [Tomcat]
+2026-07-07 10:54:45.749 [main] INFO  org.apache.catalina.core.StandardEngine-Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-07-07 10:54:45.823 [main] INFO  o.s.b.w.c.servlet.WebApplicationContextInitializer-Root WebApplicationContext: initialization completed in 1968 ms
+2026-07-07 10:54:46.961 [main] INFO  org.apache.coyote.http11.Http11NioProtocol-Starting ProtocolHandler ["http-nio-8080"]
+2026-07-07 10:54:46.986 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer-Tomcat started on port 8080 (http) with context path '/'
+2026-07-07 10:54:48.898 [main] INFO  com.zzy.TilasWebManagementApplication-Started TilasWebManagementApplication in 6.558 seconds (process running for 11.477)
+2026-07-07 10:58:10.518 [http-nio-8080-exec-1] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]-Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-07-07 10:58:10.523 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet-Initializing Servlet 'dispatcherServlet'
+2026-07-07 10:58:10.536 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet-Completed initialization in 12 ms
+2026-07-07 10:58:10.770 [http-nio-8080-exec-1] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 10:58:11.087 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Starting...
+2026-07-07 10:58:12.619 [http-nio-8080-exec-2] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 10:58:14.728 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4724c58
+2026-07-07 10:58:14.734 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Start completed.
+2026-07-07 10:58:19.735 [http-nio-8080-exec-3] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 10:58:33.763 [http-nio-8080-exec-4] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 10:58:35.659 [http-nio-8080-exec-5] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 11:04:05.449 [SpringApplicationShutdownHook] INFO  org.springframework.boot.tomcat.GracefulShutdown-Commencing graceful shutdown. Waiting for active requests to complete
+2026-07-07 11:04:07.542 [tomcat-shutdown] INFO  org.springframework.boot.tomcat.GracefulShutdown-Graceful shutdown complete
+2026-07-07 11:04:07.567 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Shutdown initiated...
+2026-07-07 11:04:07.709 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Shutdown completed.
+2026-07-07 11:34:19.016 [main] INFO  com.zzy.TilasWebManagementApplication-Starting TilasWebManagementApplication using Java 17.0.18 with PID 3461 (/Users/zhangzhengyang/code/web-ai-project/web-ai-project02/tilas-web-management/target/classes started by zhangzhengyang in /Users/zhangzhengyang/code/web-ai-project/web-ai-project02)
+2026-07-07 11:34:19.025 [main] INFO  com.zzy.TilasWebManagementApplication-No active profile set, falling back to 1 default profile: "default"
+2026-07-07 11:34:22.577 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer-Tomcat initialized with port 8080 (http)
+2026-07-07 11:34:22.602 [main] INFO  org.apache.coyote.http11.Http11NioProtocol-Initializing ProtocolHandler ["http-nio-8080"]
+2026-07-07 11:34:22.606 [main] INFO  org.apache.catalina.core.StandardService-Starting service [Tomcat]
+2026-07-07 11:34:22.607 [main] INFO  org.apache.catalina.core.StandardEngine-Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-07-07 11:34:22.748 [main] INFO  o.s.b.w.c.servlet.WebApplicationContextInitializer-Root WebApplicationContext: initialization completed in 3589 ms
+2026-07-07 11:34:26.072 [main] INFO  org.apache.coyote.http11.Http11NioProtocol-Starting ProtocolHandler ["http-nio-8080"]
+2026-07-07 11:34:26.156 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer-Tomcat started on port 8080 (http) with context path '/'
+2026-07-07 11:34:29.771 [main] INFO  com.zzy.TilasWebManagementApplication-Started TilasWebManagementApplication in 12.9 seconds (process running for 25.776)
+2026-07-07 11:34:56.280 [http-nio-8080-exec-1] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]-Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-07-07 11:34:56.283 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet-Initializing Servlet 'dispatcherServlet'
+2026-07-07 11:34:56.306 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet-Completed initialization in 22 ms
+2026-07-07 11:34:56.421 [http-nio-8080-exec-1] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 11:34:56.473 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Starting...
+2026-07-07 11:34:56.983 [http-nio-8080-exec-2] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 11:34:57.740 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@38e598e3
+2026-07-07 11:34:57.744 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Start completed.
+2026-07-07 11:36:16.738 [http-nio-8080-exec-3] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 11:38:15.569 [http-nio-8080-exec-4] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 11:40:31.391 [http-nio-8080-exec-5] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 11:41:09.821 [http-nio-8080-exec-6] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 11:45:51.917 [http-nio-8080-exec-7] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 11:45:55.340 [http-nio-8080-exec-8] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 11:45:58.874 [http-nio-8080-exec-9] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 11:57:51.041 [http-nio-8080-exec-10] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 12:02:40.700 [http-nio-8080-exec-1] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 12:05:12.694 [http-nio-8080-exec-2] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 12:05:49.089 [http-nio-8080-exec-3] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 12:06:13.126 [http-nio-8080-exec-4] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 12:06:45.863 [http-nio-8080-exec-5] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 12:06:46.904 [http-nio-8080-exec-6] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 12:06:49.739 [http-nio-8080-exec-7] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 12:06:53.103 [http-nio-8080-exec-8] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 12:08:28.481 [http-nio-8080-exec-9] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 12:11:24.536 [http-nio-8080-exec-10] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 12:11:29.244 [http-nio-8080-exec-1] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 12:11:52.763 [http-nio-8080-exec-2] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 12:12:36.665 [http-nio-8080-exec-3] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 12:12:52.980 [http-nio-8080-exec-4] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 12:12:54.821 [http-nio-8080-exec-5] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 12:13:02.851 [http-nio-8080-exec-6] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 12:13:04.470 [http-nio-8080-exec-7] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 12:13:10.741 [http-nio-8080-exec-8] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 12:13:12.006 [http-nio-8080-exec-9] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 12:13:13.299 [http-nio-8080-exec-10] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 12:13:38.541 [http-nio-8080-exec-1] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 12:13:39.874 [http-nio-8080-exec-2] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 12:14:04.040 [http-nio-8080-exec-3] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 12:14:07.964 [http-nio-8080-exec-4] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 12:14:21.352 [http-nio-8080-exec-5] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 12:14:31.812 [http-nio-8080-exec-6] INFO  com.zzy.controller.DeptController-Saving dept with name: 研发一部
+2026-07-07 12:14:34.142 [http-nio-8080-exec-7] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 12:14:43.295 [http-nio-8080-exec-8] INFO  com.zzy.controller.DeptController-Saving dept with name: 研发一部
+2026-07-07 12:14:46.898 [http-nio-8080-exec-9] INFO  com.zzy.controller.DeptController-Saving dept with name: 研发一部
+2026-07-07 12:14:48.224 [http-nio-8080-exec-8] ERROR com.zzy.exception.GlobalExceptionHandler-Exception caught in GlobalExceptionHandler: 
+org.springframework.dao.DuplicateKeyException: 
+### Error updating database.  Cause: java.sql.SQLIntegrityConstraintViolationException: Duplicate entry '研发一部' for key 'dept.name'
+### The error may exist in com/zzy/mapper/DeptMapper.java (best guess)
+### The error may involve com.zzy.mapper.DeptMapper.add-Inline
+### The error occurred while setting parameters
+### SQL: insert into dept ( name, create_time, update_time) values (?, ?, ?)
+### Cause: java.sql.SQLIntegrityConstraintViolationException: Duplicate entry '研发一部' for key 'dept.name'
+; Duplicate entry '研发一部' for key 'dept.name'
+	at org.springframework.jdbc.support.SQLErrorCodeSQLExceptionTranslator.doTranslate(SQLErrorCodeSQLExceptionTranslator.java:252)
+	at org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:102)
+	at org.mybatis.spring.MyBatisExceptionTranslator.translateExceptionIfPossible(MyBatisExceptionTranslator.java:95)
+	at org.mybatis.spring.SqlSessionTemplate$SqlSessionInterceptor.invoke(SqlSessionTemplate.java:362)
+	at jdk.proxy2/jdk.proxy2.$Proxy71.insert(Unknown Source)
+	at org.mybatis.spring.SqlSessionTemplate.insert(SqlSessionTemplate.java:239)
+	at org.apache.ibatis.binding.MapperMethod.execute(MapperMethod.java:62)
+	at org.apache.ibatis.binding.MapperProxy$PlainMethodInvoker.invoke(MapperProxy.java:141)
+	at org.apache.ibatis.binding.MapperProxy.invoke(MapperProxy.java:86)
+	at jdk.proxy2/jdk.proxy2.$Proxy84.add(Unknown Source)
+	at com.zzy.service.impl.DeptServiceImpl.add(DeptServiceImpl.java:40)
+	at com.zzy.controller.DeptController.add(DeptController.java:61)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:359)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.invokeJoinpoint(ReflectiveMethodInvocation.java:190)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:158)
+	at org.springframework.aop.aspectj.MethodInvocationProceedingJoinPoint.proceed(MethodInvocationProceedingJoinPoint.java:82)
+	at com.zzy.aop.LogAspect.recordLog(LogAspect.java:39)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.springframework.aop.aspectj.AbstractAspectJAdvice.invokeAdviceMethodWithGivenArgs(AbstractAspectJAdvice.java:648)
+	at org.springframework.aop.aspectj.AbstractAspectJAdvice.invokeAdviceMethod(AbstractAspectJAdvice.java:630)
+	at org.springframework.aop.aspectj.AspectJAroundAdvice.invoke(AspectJAroundAdvice.java:70)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:168)
+	at org.springframework.aop.interceptor.ExposeInvocationInterceptor.invoke(ExposeInvocationInterceptor.java:96)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:179)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:719)
+	at com.zzy.controller.DeptController$$SpringCGLIB$$0.add(<generated>)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:252)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:184)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1000)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:649)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1801)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: java.sql.SQLIntegrityConstraintViolationException: Duplicate entry '研发一部' for key 'dept.name'
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:109)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:114)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:988)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.execute(ClientPreparedStatement.java:383)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.execute(ProxyPreparedStatement.java:44)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.execute(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor15.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.apache.ibatis.logging.jdbc.PreparedStatementLogger.invoke(PreparedStatementLogger.java:58)
+	at jdk.proxy3/jdk.proxy3.$Proxy100.execute(Unknown Source)
+	at org.apache.ibatis.executor.statement.PreparedStatementHandler.update(PreparedStatementHandler.java:48)
+	at org.apache.ibatis.executor.statement.RoutingStatementHandler.update(RoutingStatementHandler.java:75)
+	at org.apache.ibatis.executor.SimpleExecutor.doUpdate(SimpleExecutor.java:50)
+	at org.apache.ibatis.executor.BaseExecutor.update(BaseExecutor.java:117)
+	at org.apache.ibatis.executor.CachingExecutor.update(CachingExecutor.java:76)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.apache.ibatis.plugin.Plugin.invoke(Plugin.java:61)
+	at jdk.proxy2/jdk.proxy2.$Proxy98.update(Unknown Source)
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.update(DefaultSqlSession.java:197)
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.insert(DefaultSqlSession.java:184)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.mybatis.spring.SqlSessionTemplate$SqlSessionInterceptor.invoke(SqlSessionTemplate.java:348)
+	... 74 common frames omitted
+2026-07-07 12:14:48.225 [http-nio-8080-exec-9] ERROR com.zzy.exception.GlobalExceptionHandler-Exception caught in GlobalExceptionHandler: 
+org.springframework.dao.DuplicateKeyException: 
+### Error updating database.  Cause: java.sql.SQLIntegrityConstraintViolationException: Duplicate entry '研发一部' for key 'dept.name'
+### The error may exist in com/zzy/mapper/DeptMapper.java (best guess)
+### The error may involve com.zzy.mapper.DeptMapper.add-Inline
+### The error occurred while setting parameters
+### SQL: insert into dept ( name, create_time, update_time) values (?, ?, ?)
+### Cause: java.sql.SQLIntegrityConstraintViolationException: Duplicate entry '研发一部' for key 'dept.name'
+; Duplicate entry '研发一部' for key 'dept.name'
+	at org.springframework.jdbc.support.SQLErrorCodeSQLExceptionTranslator.doTranslate(SQLErrorCodeSQLExceptionTranslator.java:252)
+	at org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:102)
+	at org.mybatis.spring.MyBatisExceptionTranslator.translateExceptionIfPossible(MyBatisExceptionTranslator.java:95)
+	at org.mybatis.spring.SqlSessionTemplate$SqlSessionInterceptor.invoke(SqlSessionTemplate.java:362)
+	at jdk.proxy2/jdk.proxy2.$Proxy71.insert(Unknown Source)
+	at org.mybatis.spring.SqlSessionTemplate.insert(SqlSessionTemplate.java:239)
+	at org.apache.ibatis.binding.MapperMethod.execute(MapperMethod.java:62)
+	at org.apache.ibatis.binding.MapperProxy$PlainMethodInvoker.invoke(MapperProxy.java:141)
+	at org.apache.ibatis.binding.MapperProxy.invoke(MapperProxy.java:86)
+	at jdk.proxy2/jdk.proxy2.$Proxy84.add(Unknown Source)
+	at com.zzy.service.impl.DeptServiceImpl.add(DeptServiceImpl.java:40)
+	at com.zzy.controller.DeptController.add(DeptController.java:61)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:359)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.invokeJoinpoint(ReflectiveMethodInvocation.java:190)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:158)
+	at org.springframework.aop.aspectj.MethodInvocationProceedingJoinPoint.proceed(MethodInvocationProceedingJoinPoint.java:82)
+	at com.zzy.aop.LogAspect.recordLog(LogAspect.java:39)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.springframework.aop.aspectj.AbstractAspectJAdvice.invokeAdviceMethodWithGivenArgs(AbstractAspectJAdvice.java:648)
+	at org.springframework.aop.aspectj.AbstractAspectJAdvice.invokeAdviceMethod(AbstractAspectJAdvice.java:630)
+	at org.springframework.aop.aspectj.AspectJAroundAdvice.invoke(AspectJAroundAdvice.java:70)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:168)
+	at org.springframework.aop.interceptor.ExposeInvocationInterceptor.invoke(ExposeInvocationInterceptor.java:96)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:179)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:719)
+	at com.zzy.controller.DeptController$$SpringCGLIB$$0.add(<generated>)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:252)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:184)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1000)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:649)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1801)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: java.sql.SQLIntegrityConstraintViolationException: Duplicate entry '研发一部' for key 'dept.name'
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:109)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:114)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:988)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.execute(ClientPreparedStatement.java:383)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.execute(ProxyPreparedStatement.java:44)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.execute(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor15.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.apache.ibatis.logging.jdbc.PreparedStatementLogger.invoke(PreparedStatementLogger.java:58)
+	at jdk.proxy3/jdk.proxy3.$Proxy100.execute(Unknown Source)
+	at org.apache.ibatis.executor.statement.PreparedStatementHandler.update(PreparedStatementHandler.java:48)
+	at org.apache.ibatis.executor.statement.RoutingStatementHandler.update(RoutingStatementHandler.java:75)
+	at org.apache.ibatis.executor.SimpleExecutor.doUpdate(SimpleExecutor.java:50)
+	at org.apache.ibatis.executor.BaseExecutor.update(BaseExecutor.java:117)
+	at org.apache.ibatis.executor.CachingExecutor.update(CachingExecutor.java:76)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.apache.ibatis.plugin.Plugin.invoke(Plugin.java:61)
+	at jdk.proxy2/jdk.proxy2.$Proxy98.update(Unknown Source)
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.update(DefaultSqlSession.java:197)
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.insert(DefaultSqlSession.java:184)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.mybatis.spring.SqlSessionTemplate$SqlSessionInterceptor.invoke(SqlSessionTemplate.java:348)
+	... 74 common frames omitted
+2026-07-07 12:16:26.565 [http-nio-8080-exec-10] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 12:16:27.934 [http-nio-8080-exec-1] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 12:16:34.503 [http-nio-8080-exec-2] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 12:16:38.986 [http-nio-8080-exec-3] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 12:16:39.992 [http-nio-8080-exec-4] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 12:16:59.126 [http-nio-8080-exec-5] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 12:17:03.048 [http-nio-8080-exec-6] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 12:17:08.728 [http-nio-8080-exec-7] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 12:17:40.461 [http-nio-8080-exec-9] INFO  com.zzy.controller.DeptController-Saving dept with name: 研发二部
+2026-07-07 12:17:40.513 [http-nio-8080-exec-8] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 12:17:44.226 [http-nio-8080-exec-10] INFO  com.zzy.controller.DeptController-Saving dept with name: 研发二部
+2026-07-07 12:17:44.244 [http-nio-8080-exec-10] ERROR com.zzy.exception.GlobalExceptionHandler-Exception caught in GlobalExceptionHandler: 
+org.springframework.dao.DuplicateKeyException: 
+### Error updating database.  Cause: java.sql.SQLIntegrityConstraintViolationException: Duplicate entry '研发二部' for key 'dept.name'
+### The error may exist in com/zzy/mapper/DeptMapper.java (best guess)
+### The error may involve com.zzy.mapper.DeptMapper.add-Inline
+### The error occurred while setting parameters
+### SQL: insert into dept ( name, create_time, update_time) values (?, ?, ?)
+### Cause: java.sql.SQLIntegrityConstraintViolationException: Duplicate entry '研发二部' for key 'dept.name'
+; Duplicate entry '研发二部' for key 'dept.name'
+	at org.springframework.jdbc.support.SQLErrorCodeSQLExceptionTranslator.doTranslate(SQLErrorCodeSQLExceptionTranslator.java:252)
+	at org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:102)
+	at org.mybatis.spring.MyBatisExceptionTranslator.translateExceptionIfPossible(MyBatisExceptionTranslator.java:95)
+	at org.mybatis.spring.SqlSessionTemplate$SqlSessionInterceptor.invoke(SqlSessionTemplate.java:362)
+	at jdk.proxy2/jdk.proxy2.$Proxy71.insert(Unknown Source)
+	at org.mybatis.spring.SqlSessionTemplate.insert(SqlSessionTemplate.java:239)
+	at org.apache.ibatis.binding.MapperMethod.execute(MapperMethod.java:62)
+	at org.apache.ibatis.binding.MapperProxy$PlainMethodInvoker.invoke(MapperProxy.java:141)
+	at org.apache.ibatis.binding.MapperProxy.invoke(MapperProxy.java:86)
+	at jdk.proxy2/jdk.proxy2.$Proxy84.add(Unknown Source)
+	at com.zzy.service.impl.DeptServiceImpl.add(DeptServiceImpl.java:40)
+	at com.zzy.controller.DeptController.add(DeptController.java:61)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:359)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.invokeJoinpoint(ReflectiveMethodInvocation.java:190)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:158)
+	at org.springframework.aop.aspectj.MethodInvocationProceedingJoinPoint.proceed(MethodInvocationProceedingJoinPoint.java:82)
+	at com.zzy.aop.LogAspect.recordLog(LogAspect.java:39)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.springframework.aop.aspectj.AbstractAspectJAdvice.invokeAdviceMethodWithGivenArgs(AbstractAspectJAdvice.java:648)
+	at org.springframework.aop.aspectj.AbstractAspectJAdvice.invokeAdviceMethod(AbstractAspectJAdvice.java:630)
+	at org.springframework.aop.aspectj.AspectJAroundAdvice.invoke(AspectJAroundAdvice.java:70)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:168)
+	at org.springframework.aop.interceptor.ExposeInvocationInterceptor.invoke(ExposeInvocationInterceptor.java:96)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:179)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:719)
+	at com.zzy.controller.DeptController$$SpringCGLIB$$0.add(<generated>)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:252)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:184)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1000)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:649)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1801)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: java.sql.SQLIntegrityConstraintViolationException: Duplicate entry '研发二部' for key 'dept.name'
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:109)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:114)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:988)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.execute(ClientPreparedStatement.java:383)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.execute(ProxyPreparedStatement.java:44)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.execute(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor15.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.apache.ibatis.logging.jdbc.PreparedStatementLogger.invoke(PreparedStatementLogger.java:58)
+	at jdk.proxy3/jdk.proxy3.$Proxy100.execute(Unknown Source)
+	at org.apache.ibatis.executor.statement.PreparedStatementHandler.update(PreparedStatementHandler.java:48)
+	at org.apache.ibatis.executor.statement.RoutingStatementHandler.update(RoutingStatementHandler.java:75)
+	at org.apache.ibatis.executor.SimpleExecutor.doUpdate(SimpleExecutor.java:50)
+	at org.apache.ibatis.executor.BaseExecutor.update(BaseExecutor.java:117)
+	at org.apache.ibatis.executor.CachingExecutor.update(CachingExecutor.java:76)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.apache.ibatis.plugin.Plugin.invoke(Plugin.java:61)
+	at jdk.proxy2/jdk.proxy2.$Proxy98.update(Unknown Source)
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.update(DefaultSqlSession.java:197)
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.insert(DefaultSqlSession.java:184)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.mybatis.spring.SqlSessionTemplate$SqlSessionInterceptor.invoke(SqlSessionTemplate.java:348)
+	... 74 common frames omitted
+2026-07-07 12:17:56.529 [http-nio-8080-exec-1] INFO  com.zzy.controller.DeptController-Saving dept with name: 研发六部
+2026-07-07 12:17:56.578 [http-nio-8080-exec-2] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 12:18:06.912 [http-nio-8080-exec-3] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 12:18:20.157 [http-nio-8080-exec-4] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 12:19:12.453 [http-nio-8080-exec-5] INFO  com.zzy.controller.DeptController-Saving dept with name: 大罗
+2026-07-07 12:19:12.530 [http-nio-8080-exec-6] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 12:28:28.264 [http-nio-8080-exec-7] INFO  com.zzy.controller.DeptController-Saving dept with name: x
+2026-07-07 12:28:28.339 [http-nio-8080-exec-9] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 12:46:01.075 [http-nio-8080-exec-8] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 13:15:45.274 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=28m46s673ms).
+2026-07-07 13:58:36.655 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=42m51s408ms).
+2026-07-07 14:21:42.669 [http-nio-8080-exec-10] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 14:21:56.233 [http-nio-8080-exec-1] INFO  com.zzy.controller.DeptController-Saving dept with name: 1
+2026-07-07 14:21:56.318 [http-nio-8080-exec-2] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 15:11:28.348 [http-nio-8080-exec-3] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 15:11:31.405 [http-nio-8080-exec-4] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 15:14:18.573 [http-nio-8080-exec-5] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 15:14:21.542 [http-nio-8080-exec-6] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 15:14:30.305 [http-nio-8080-exec-7] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 15:14:34.324 [http-nio-8080-exec-9] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 15:16:37.248 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Retrograde clock change detected (housekeeper delta=29s851ms), soft-evicting connections from pool.
+2026-07-07 15:22:14.257 [http-nio-8080-exec-8] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 15:22:17.198 [http-nio-8080-exec-10] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 15:22:34.711 [http-nio-8080-exec-1] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 15:22:38.276 [http-nio-8080-exec-2] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 15:22:41.326 [http-nio-8080-exec-3] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 15:22:55.425 [http-nio-8080-exec-4] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 15:22:58.288 [http-nio-8080-exec-5] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 15:23:02.549 [http-nio-8080-exec-6] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 15:23:12.742 [http-nio-8080-exec-7] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 15:23:17.077 [http-nio-8080-exec-9] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 15:24:08.434 [http-nio-8080-exec-8] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 15:24:15.036 [http-nio-8080-exec-10] INFO  com.zzy.controller.DeptController-Saving dept with name: 13
+2026-07-07 15:24:15.233 [http-nio-8080-exec-1] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 15:24:37.679 [http-nio-8080-exec-2] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 15:25:23.991 [http-nio-8080-exec-3] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 15:25:50.464 [http-nio-8080-exec-4] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 15:25:52.693 [http-nio-8080-exec-5] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 15:25:55.083 [http-nio-8080-exec-6] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 15:26:26.841 [http-nio-8080-exec-7] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 15:26:30.680 [http-nio-8080-exec-9] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 15:26:35.842 [http-nio-8080-exec-8] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 15:26:37.245 [http-nio-8080-exec-10] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 15:27:37.321 [http-nio-8080-exec-1] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 15:27:41.879 [http-nio-8080-exec-2] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 15:27:43.531 [http-nio-8080-exec-3] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 15:38:26.615 [http-nio-8080-exec-4] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 15:38:28.227 [http-nio-8080-exec-5] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 15:38:31.756 [http-nio-8080-exec-6] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 15:38:34.659 [http-nio-8080-exec-7] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 15:38:41.834 [http-nio-8080-exec-9] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 15:38:41.915 [http-nio-8080-exec-8] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 15:38:48.996 [http-nio-8080-exec-10] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 15:38:51.088 [http-nio-8080-exec-1] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 15:39:57.353 [http-nio-8080-exec-2] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 15:40:41.821 [http-nio-8080-exec-3] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 15:41:27.948 [http-nio-8080-exec-4] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 15:41:30.998 [http-nio-8080-exec-5] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 15:42:08.669 [http-nio-8080-exec-6] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 15:42:38.979 [http-nio-8080-exec-7] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 15:42:41.605 [http-nio-8080-exec-9] INFO  com.zzy.controller.DeptController-Getting dept with id: 22
+2026-07-07 15:42:54.235 [http-nio-8080-exec-8] INFO  com.zzy.controller.DeptController-Saving dept with name: 1fw
+2026-07-07 15:42:54.301 [http-nio-8080-exec-10] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 15:42:56.822 [http-nio-8080-exec-1] INFO  com.zzy.controller.DeptController-Getting dept with id: 23
+2026-07-07 15:43:01.091 [http-nio-8080-exec-2] INFO  com.zzy.controller.DeptController-Saving dept with name: 1fw23
+2026-07-07 15:43:01.133 [http-nio-8080-exec-3] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 15:43:04.347 [http-nio-8080-exec-4] INFO  com.zzy.controller.DeptController-Getting dept with id: 24
+2026-07-07 15:43:15.852 [http-nio-8080-exec-5] INFO  com.zzy.controller.DeptController-Getting dept with id: 24
+2026-07-07 15:43:34.233 [http-nio-8080-exec-6] INFO  com.zzy.controller.DeptController-Getting dept with id: 23
+2026-07-07 15:43:36.751 [http-nio-8080-exec-7] INFO  com.zzy.controller.DeptController-Getting dept with id: 24
+2026-07-07 15:43:38.766 [http-nio-8080-exec-9] INFO  com.zzy.controller.DeptController-Getting dept with id: 20
+2026-07-07 15:43:40.584 [http-nio-8080-exec-8] INFO  com.zzy.controller.DeptController-Getting dept with id: 18
+2026-07-07 15:43:43.201 [http-nio-8080-exec-10] INFO  com.zzy.controller.DeptController-Getting dept with id: 16
+2026-07-07 15:43:45.502 [http-nio-8080-exec-1] INFO  com.zzy.controller.DeptController-Getting dept with id: 13
+2026-07-07 15:43:47.596 [http-nio-8080-exec-2] INFO  com.zzy.controller.DeptController-Getting dept with id: 3
+2026-07-07 15:51:45.044 [http-nio-8080-exec-3] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 15:55:39.468 [http-nio-8080-exec-4] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 15:58:12.631 [http-nio-8080-exec-5] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 15:58:15.281 [http-nio-8080-exec-6] INFO  com.zzy.controller.DeptController-Getting dept with id: 24
+2026-07-07 15:58:40.664 [http-nio-8080-exec-7] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 16:00:44.349 [http-nio-8080-exec-9] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 16:03:28.875 [http-nio-8080-exec-8] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 16:04:10.649 [http-nio-8080-exec-10] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 16:04:13.076 [http-nio-8080-exec-1] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 16:04:38.746 [http-nio-8080-exec-2] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 16:05:01.471 [http-nio-8080-exec-3] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 16:05:07.512 [http-nio-8080-exec-4] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 16:05:10.277 [http-nio-8080-exec-5] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 16:05:22.338 [http-nio-8080-exec-6] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 16:05:24.754 [http-nio-8080-exec-7] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 16:05:26.194 [http-nio-8080-exec-9] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 16:08:17.297 [http-nio-8080-exec-8] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 16:08:28.731 [http-nio-8080-exec-10] INFO  com.zzy.controller.DeptController-Getting dept with id: 24
+2026-07-07 16:09:28.259 [http-nio-8080-exec-1] INFO  com.zzy.controller.DeptController-Getting dept with id: 24
+2026-07-07 16:10:13.695 [http-nio-8080-exec-2] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 16:10:32.069 [http-nio-8080-exec-3] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 16:10:50.489 [http-nio-8080-exec-4] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 16:10:54.387 [http-nio-8080-exec-5] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 16:11:22.592 [http-nio-8080-exec-6] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 16:11:27.093 [http-nio-8080-exec-7] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 16:13:00.533 [http-nio-8080-exec-9] INFO  com.zzy.controller.DeptController-Saving dept with name: 888
+2026-07-07 16:13:00.746 [http-nio-8080-exec-8] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 16:13:03.699 [http-nio-8080-exec-10] INFO  com.zzy.controller.DeptController-Getting dept with id: 21
+2026-07-07 16:13:09.020 [http-nio-8080-exec-1] INFO  com.zzy.controller.DeptController-Updating dept: Dept(id=21, name=34444, createTime=2026-07-07T14:21:56, updateTime=2026-07-07T14:21:56)
+2026-07-07 16:13:09.519 [http-nio-8080-exec-2] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 16:21:50.750 [http-nio-8080-exec-3] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 16:41:34.885 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=18m43s993ms).
+2026-07-07 17:00:10.111 [http-nio-8080-exec-4] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 17:00:35.366 [http-nio-8080-exec-5] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 17:00:53.594 [http-nio-8080-exec-6] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 17:06:45.224 [http-nio-8080-exec-7] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 17:12:25.533 [http-nio-8080-exec-9] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 17:12:27.269 [http-nio-8080-exec-8] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 17:13:42.303 [http-nio-8080-exec-10] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 17:13:44.023 [http-nio-8080-exec-1] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 17:13:53.448 [http-nio-8080-exec-2] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 17:13:55.784 [http-nio-8080-exec-3] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 17:14:03.033 [http-nio-8080-exec-4] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 17:14:05.114 [http-nio-8080-exec-5] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 17:14:06.473 [http-nio-8080-exec-6] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 17:14:33.589 [http-nio-8080-exec-7] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 17:14:44.494 [http-nio-8080-exec-9] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 17:14:52.452 [http-nio-8080-exec-8] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 17:15:22.827 [http-nio-8080-exec-10] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 17:16:02.934 [http-nio-8080-exec-1] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 17:16:04.496 [http-nio-8080-exec-2] INFO  com.zzy.controller.DeptController-Deleting dept with ID 21: 
+2026-07-07 17:16:29.014 [http-nio-8080-exec-3] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 17:16:31.341 [http-nio-8080-exec-4] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 17:16:32.093 [http-nio-8080-exec-5] INFO  com.zzy.controller.DeptController-Deleting dept with ID 25: 
+2026-07-07 17:17:00.596 [http-nio-8080-exec-6] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 17:17:08.173 [http-nio-8080-exec-7] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 17:17:10.463 [http-nio-8080-exec-9] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 17:17:14.533 [http-nio-8080-exec-8] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 17:17:31.397 [http-nio-8080-exec-10] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 17:17:31.981 [http-nio-8080-exec-1] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 17:17:34.821 [http-nio-8080-exec-2] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 17:17:37.960 [http-nio-8080-exec-3] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 17:17:41.114 [http-nio-8080-exec-4] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 17:17:45.018 [http-nio-8080-exec-5] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 17:18:05.612 [http-nio-8080-exec-6] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 17:18:22.458 [http-nio-8080-exec-7] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 17:18:25.822 [http-nio-8080-exec-9] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 17:18:27.421 [http-nio-8080-exec-8] INFO  com.zzy.controller.DeptController-Deleting dept with ID 24: 
+2026-07-07 17:18:34.863 [http-nio-8080-exec-10] INFO  com.zzy.controller.DeptController-Deleting dept with ID 24: 
+2026-07-07 17:19:28.171 [http-nio-8080-exec-1] INFO  com.zzy.controller.DeptController-Getting dept with id: 24
+2026-07-07 17:19:39.391 [http-nio-8080-exec-2] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 17:19:40.340 [http-nio-8080-exec-3] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 17:19:40.884 [http-nio-8080-exec-4] INFO  com.zzy.controller.DeptController-Getting dept with id: 23
+2026-07-07 17:19:44.631 [http-nio-8080-exec-5] INFO  com.zzy.controller.DeptController-Updating dept: Dept(id=23, name=1fw2131, createTime=2026-07-07T15:42:54, updateTime=2026-07-07T15:42:54)
+2026-07-07 17:19:45.042 [http-nio-8080-exec-6] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 17:19:47.102 [http-nio-8080-exec-7] INFO  com.zzy.controller.DeptController-Getting dept with id: 23
+2026-07-07 17:19:48.720 [http-nio-8080-exec-9] INFO  com.zzy.controller.DeptController-Updating dept: Dept(id=23, name=1fw2131, createTime=2026-07-07T15:42:54, updateTime=2026-07-07T17:19:45)
+2026-07-07 17:19:48.768 [http-nio-8080-exec-8] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 17:19:49.969 [http-nio-8080-exec-10] INFO  com.zzy.controller.DeptController-Getting dept with id: 22
+2026-07-07 17:19:52.224 [http-nio-8080-exec-1] INFO  com.zzy.controller.DeptController-Updating dept: Dept(id=22, name=13342, createTime=2026-07-07T15:24:15, updateTime=2026-07-07T15:24:15)
+2026-07-07 17:19:52.280 [http-nio-8080-exec-2] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 17:19:55.504 [http-nio-8080-exec-3] INFO  com.zzy.controller.DeptController-Getting dept with id: 22
+2026-07-07 17:19:57.656 [http-nio-8080-exec-4] INFO  com.zzy.controller.DeptController-Getting dept with id: 19
+2026-07-07 17:20:01.503 [http-nio-8080-exec-5] INFO  com.zzy.controller.DeptController-Updating dept: Dept(id=19, name=大罗9, createTime=2026-07-07T12:19:12, updateTime=2026-07-07T12:19:12)
+2026-07-07 17:20:01.536 [http-nio-8080-exec-6] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 17:20:10.679 [http-nio-8080-exec-7] INFO  com.zzy.controller.DeptController-Saving dept with name: C罗
+2026-07-07 17:20:10.738 [http-nio-8080-exec-9] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 17:20:41.428 [http-nio-8080-exec-8] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 17:23:54.181 [http-nio-8080-exec-10] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 17:24:03.622 [http-nio-8080-exec-1] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 17:24:09.223 [http-nio-8080-exec-2] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 17:24:26.656 [http-nio-8080-exec-3] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 17:24:34.057 [http-nio-8080-exec-4] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 17:24:36.280 [http-nio-8080-exec-5] INFO  com.zzy.controller.DeptController-Deleting dept with ID 26: 
+2026-07-07 17:24:36.368 [http-nio-8080-exec-6] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 17:24:38.777 [http-nio-8080-exec-7] INFO  com.zzy.controller.DeptController-Deleting dept with ID 19: 
+2026-07-07 17:24:38.814 [http-nio-8080-exec-9] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 17:24:40.670 [http-nio-8080-exec-8] INFO  com.zzy.controller.DeptController-Deleting dept with ID 22: 
+2026-07-07 17:24:40.723 [http-nio-8080-exec-10] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 17:24:43.024 [http-nio-8080-exec-1] INFO  com.zzy.controller.DeptController-Deleting dept with ID 23: 
+2026-07-07 17:24:43.249 [http-nio-8080-exec-2] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 17:24:44.579 [http-nio-8080-exec-3] INFO  com.zzy.controller.DeptController-Deleting dept with ID 20: 
+2026-07-07 17:24:44.645 [http-nio-8080-exec-4] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 17:24:51.989 [http-nio-8080-exec-5] INFO  com.zzy.controller.DeptController-Getting dept with id: 18
+2026-07-07 17:24:53.944 [http-nio-8080-exec-6] INFO  com.zzy.controller.DeptController-Getting dept with id: 18
+2026-07-07 17:25:11.745 [http-nio-8080-exec-7] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 17:28:15.385 [http-nio-8080-exec-9] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-07-07 17:28:35.593 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Retrograde clock change detected (housekeeper delta=29s830ms), soft-evicting connections from pool.
+2026-07-07 17:29:03.932 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Retrograde clock change detected (housekeeper delta=28s386ms), soft-evicting connections from pool.
+2026-07-07 17:30:53.425 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m49s493ms).
+2026-07-07 17:55:34.392 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=24m40s966ms).
+2026-07-07 18:08:01.265 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=11m14s248ms).
+2026-07-07 18:14:41.365 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=5m57s834ms).
+2026-07-07 18:21:20.856 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=5m58s240ms).
+2026-07-07 19:38:55.241 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h17m4s380ms).

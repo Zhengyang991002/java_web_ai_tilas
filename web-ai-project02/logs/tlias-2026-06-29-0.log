@@ -1,0 +1,155 @@
+2026-06-29 11:44:18.939 [main] INFO  com.zzy.TilasWebManagementApplication-Starting TilasWebManagementApplication using Java 17.0.18 with PID 2701 (/Users/zhangzhengyang/code/web-ai-project/web-ai-project02/tilas-web-management/target/classes started by zhangzhengyang in /Users/zhangzhengyang/code/web-ai-project/web-ai-project02)
+2026-06-29 11:44:18.944 [main] INFO  com.zzy.TilasWebManagementApplication-No active profile set, falling back to 1 default profile: "default"
+2026-06-29 11:44:23.396 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer-Tomcat initialized with port 8080 (http)
+2026-06-29 11:44:23.419 [main] INFO  org.apache.coyote.http11.Http11NioProtocol-Initializing ProtocolHandler ["http-nio-8080"]
+2026-06-29 11:44:23.422 [main] INFO  org.apache.catalina.core.StandardService-Starting service [Tomcat]
+2026-06-29 11:44:23.423 [main] INFO  org.apache.catalina.core.StandardEngine-Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-06-29 11:44:23.546 [main] INFO  o.s.b.w.c.servlet.WebApplicationContextInitializer-Root WebApplicationContext: initialization completed in 4481 ms
+2026-06-29 11:44:30.361 [main] INFO  org.apache.coyote.http11.Http11NioProtocol-Starting ProtocolHandler ["http-nio-8080"]
+2026-06-29 11:44:30.380 [main] WARN  o.s.b.w.s.s.c.AnnotationConfigServletWebServerApplicationContext-Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'
+2026-06-29 11:44:30.412 [main] INFO  o.s.b.a.logging.ConditionEvaluationReportLogger-
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-06-29 11:44:30.531 [main] ERROR o.s.b.diagnostics.LoggingFailureAnalysisReporter-
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8080 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8080 or configure this application to listen on another port.
+
+2026-06-29 11:45:20.832 [main] INFO  com.zzy.TilasWebManagementApplication-Starting TilasWebManagementApplication using Java 17.0.18 with PID 2836 (/Users/zhangzhengyang/code/web-ai-project/web-ai-project02/tilas-web-management/target/classes started by zhangzhengyang in /Users/zhangzhengyang/code/web-ai-project/web-ai-project02)
+2026-06-29 11:45:20.845 [main] INFO  com.zzy.TilasWebManagementApplication-No active profile set, falling back to 1 default profile: "default"
+2026-06-29 11:45:22.760 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer-Tomcat initialized with port 8080 (http)
+2026-06-29 11:45:22.777 [main] INFO  org.apache.coyote.http11.Http11NioProtocol-Initializing ProtocolHandler ["http-nio-8080"]
+2026-06-29 11:45:22.779 [main] INFO  org.apache.catalina.core.StandardService-Starting service [Tomcat]
+2026-06-29 11:45:22.779 [main] INFO  org.apache.catalina.core.StandardEngine-Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-06-29 11:45:22.847 [main] INFO  o.s.b.w.c.servlet.WebApplicationContextInitializer-Root WebApplicationContext: initialization completed in 1898 ms
+2026-06-29 11:45:23.988 [main] INFO  org.apache.coyote.http11.Http11NioProtocol-Starting ProtocolHandler ["http-nio-8080"]
+2026-06-29 11:45:24.008 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer-Tomcat started on port 8080 (http) with context path '/'
+2026-06-29 11:45:25.380 [main] INFO  com.zzy.TilasWebManagementApplication-Started TilasWebManagementApplication in 5.547 seconds (process running for 7.949)
+2026-06-29 11:45:42.576 [http-nio-8080-exec-1] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]-Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-29 11:45:42.580 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet-Initializing Servlet 'dispatcherServlet'
+2026-06-29 11:45:42.588 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet-Completed initialization in 8 ms
+2026-06-29 11:46:01.388 [http-nio-8080-exec-1] INFO  com.zzy.interceptor.TokenInterceptor-DemoFilter doFilter start
+2026-06-29 11:46:01.394 [http-nio-8080-exec-1] INFO  com.zzy.interceptor.TokenInterceptor-token does not exist!
+2026-06-29 11:46:06.815 [http-nio-8080-exec-3] INFO  com.zzy.controller.LoginController-Start logging in account: sterling
+2026-06-29 11:46:06.939 [http-nio-8080-exec-3] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Starting...
+2026-06-29 11:46:07.983 [http-nio-8080-exec-3] INFO  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@708ec41e
+2026-06-29 11:46:07.988 [http-nio-8080-exec-3] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Start completed.
+2026-06-29 11:46:13.673 [http-nio-8080-exec-5] INFO  com.zzy.interceptor.TokenInterceptor-DemoFilter doFilter start
+2026-06-29 11:46:13.673 [http-nio-8080-exec-5] INFO  com.zzy.interceptor.TokenInterceptor-token exists!
+2026-06-29 11:46:13.673 [http-nio-8080-exec-6] INFO  com.zzy.interceptor.TokenInterceptor-DemoFilter doFilter start
+2026-06-29 11:46:13.674 [http-nio-8080-exec-6] INFO  com.zzy.interceptor.TokenInterceptor-token exists!
+2026-06-29 11:46:13.820 [http-nio-8080-exec-5] INFO  com.zzy.interceptor.TokenInterceptor-token is valid!
+2026-06-29 11:46:13.820 [http-nio-8080-exec-6] INFO  com.zzy.interceptor.TokenInterceptor-token is valid!
+2026-06-29 11:46:13.823 [http-nio-8080-exec-6] INFO  com.zzy.controller.DeptController-List all departments: 
+2026-06-29 11:46:13.866 [http-nio-8080-exec-5] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=1, pageSize=10)
+2026-06-29 11:46:13.888 [http-nio-8080-exec-6] INFO  com.zzy.interceptor.TokenInterceptor-postHandle...
+2026-06-29 11:46:13.888 [http-nio-8080-exec-6] INFO  com.zzy.interceptor.TokenInterceptor-afterCompletion...
+2026-06-29 11:46:14.086 [http-nio-8080-exec-5] INFO  com.zzy.interceptor.TokenInterceptor-postHandle...
+2026-06-29 11:46:14.086 [http-nio-8080-exec-5] INFO  com.zzy.interceptor.TokenInterceptor-afterCompletion...
+2026-06-29 11:47:48.377 [http-nio-8080-exec-9] INFO  com.zzy.interceptor.TokenInterceptor-DemoFilter doFilter start
+2026-06-29 11:47:48.379 [http-nio-8080-exec-9] INFO  com.zzy.interceptor.TokenInterceptor-token exists!
+2026-06-29 11:47:48.380 [http-nio-8080-exec-9] INFO  com.zzy.interceptor.TokenInterceptor-token is valid!
+2026-06-29 11:47:48.474 [http-nio-8080-exec-9] INFO  com.zzy.controller.EmpController-Start add emp: Emp(id=null, username=modric, password=null, name=莫德里奇, gender=1, phone=13499949994, job=1, salary=2321214, image=, entryDate=2026-06-04, deptId=3, createTime=null, updateTime=null, deptName=null, exprList=[EmpExpr(id=null, empId=null, begin=2026-06-19, end=2026-07-21, company=皇马马德里, job=右中场)])
+2026-06-29 11:47:48.525 [http-nio-8080-exec-9] DEBUG o.s.jdbc.support.JdbcTransactionManager-Creating new transaction with name [com.zzy.service.impl.EmpServiceImpl.add]: PROPAGATION_REQUIRED,ISOLATION_DEFAULT,-java.lang.Exception
+2026-06-29 11:47:48.530 [http-nio-8080-exec-9] DEBUG o.s.jdbc.support.JdbcTransactionManager-Acquired Connection [HikariProxyConnection@1033820874 wrapping com.mysql.cj.jdbc.ConnectionImpl@708ec41e] for JDBC transaction
+2026-06-29 11:47:48.536 [http-nio-8080-exec-9] DEBUG o.s.jdbc.support.JdbcTransactionManager-Switching JDBC Connection [HikariProxyConnection@1033820874 wrapping com.mysql.cj.jdbc.ConnectionImpl@708ec41e] to manual commit
+2026-06-29 11:47:49.047 [http-nio-8080-exec-9] DEBUG o.s.jdbc.support.JdbcTransactionManager-Suspending current transaction, creating new transaction with name [com.zzy.service.impl.EmpLogServiceImpl.insertLog]
+2026-06-29 11:47:49.048 [http-nio-8080-exec-9] DEBUG o.s.jdbc.support.JdbcTransactionManager-Acquired Connection [HikariProxyConnection@2013727703 wrapping com.mysql.cj.jdbc.ConnectionImpl@5456c070] for JDBC transaction
+2026-06-29 11:47:49.048 [http-nio-8080-exec-9] DEBUG o.s.jdbc.support.JdbcTransactionManager-Switching JDBC Connection [HikariProxyConnection@2013727703 wrapping com.mysql.cj.jdbc.ConnectionImpl@5456c070] to manual commit
+2026-06-29 11:47:49.069 [http-nio-8080-exec-9] DEBUG o.s.jdbc.support.JdbcTransactionManager-Initiating transaction commit
+2026-06-29 11:47:49.070 [http-nio-8080-exec-9] DEBUG o.s.jdbc.support.JdbcTransactionManager-Committing JDBC transaction on Connection [HikariProxyConnection@2013727703 wrapping com.mysql.cj.jdbc.ConnectionImpl@5456c070]
+2026-06-29 11:47:49.257 [http-nio-8080-exec-9] DEBUG o.s.jdbc.support.JdbcTransactionManager-Releasing JDBC Connection [HikariProxyConnection@2013727703 wrapping com.mysql.cj.jdbc.ConnectionImpl@5456c070] after transaction
+2026-06-29 11:47:49.257 [http-nio-8080-exec-9] DEBUG o.s.jdbc.support.JdbcTransactionManager-Resuming suspended transaction after completion of inner transaction
+2026-06-29 11:47:49.258 [http-nio-8080-exec-9] DEBUG o.s.jdbc.support.JdbcTransactionManager-Initiating transaction commit
+2026-06-29 11:47:49.258 [http-nio-8080-exec-9] DEBUG o.s.jdbc.support.JdbcTransactionManager-Committing JDBC transaction on Connection [HikariProxyConnection@1033820874 wrapping com.mysql.cj.jdbc.ConnectionImpl@708ec41e]
+2026-06-29 11:47:49.264 [http-nio-8080-exec-9] DEBUG o.s.jdbc.support.JdbcTransactionManager-Releasing JDBC Connection [HikariProxyConnection@1033820874 wrapping com.mysql.cj.jdbc.ConnectionImpl@708ec41e] after transaction
+2026-06-29 11:47:49.604 [http-nio-8080-exec-9] INFO  com.zzy.interceptor.TokenInterceptor-postHandle...
+2026-06-29 11:47:49.605 [http-nio-8080-exec-9] INFO  com.zzy.interceptor.TokenInterceptor-afterCompletion...
+2026-06-29 11:47:49.662 [http-nio-8080-exec-1] INFO  com.zzy.interceptor.TokenInterceptor-DemoFilter doFilter start
+2026-06-29 11:47:49.662 [http-nio-8080-exec-1] INFO  com.zzy.interceptor.TokenInterceptor-token exists!
+2026-06-29 11:47:49.663 [http-nio-8080-exec-1] INFO  com.zzy.interceptor.TokenInterceptor-token is valid!
+2026-06-29 11:47:49.666 [http-nio-8080-exec-1] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=1, pageSize=10)
+2026-06-29 11:47:49.803 [http-nio-8080-exec-1] INFO  com.zzy.interceptor.TokenInterceptor-postHandle...
+2026-06-29 11:47:49.803 [http-nio-8080-exec-1] INFO  com.zzy.interceptor.TokenInterceptor-afterCompletion...
+2026-06-29 11:47:55.491 [http-nio-8080-exec-3] INFO  com.zzy.interceptor.TokenInterceptor-DemoFilter doFilter start
+2026-06-29 11:47:55.491 [http-nio-8080-exec-3] INFO  com.zzy.interceptor.TokenInterceptor-token exists!
+2026-06-29 11:47:55.492 [http-nio-8080-exec-3] INFO  com.zzy.interceptor.TokenInterceptor-token is valid!
+2026-06-29 11:47:55.495 [http-nio-8080-exec-3] INFO  com.zzy.controller.EmpController-Start find emp by id: 69
+2026-06-29 11:47:55.511 [http-nio-8080-exec-3] INFO  com.zzy.interceptor.TokenInterceptor-postHandle...
+2026-06-29 11:47:55.511 [http-nio-8080-exec-3] INFO  com.zzy.interceptor.TokenInterceptor-afterCompletion...
+2026-06-29 11:48:26.126 [http-nio-8080-exec-4] INFO  com.zzy.interceptor.TokenInterceptor-DemoFilter doFilter start
+2026-06-29 11:48:26.127 [http-nio-8080-exec-4] INFO  com.zzy.interceptor.TokenInterceptor-token exists!
+2026-06-29 11:48:26.128 [http-nio-8080-exec-4] INFO  com.zzy.interceptor.TokenInterceptor-token is valid!
+2026-06-29 11:48:26.131 [http-nio-8080-exec-4] INFO  com.zzy.controller.EmpController-Start update emp: Emp(id=69, username=kroos, password=123456, name=托尼克罗斯, gender=1, phone=13499949994, job=4, salary=232134, image=, entryDate=2026-06-04, deptId=4, createTime=2026-06-29T11:47:49, updateTime=2026-06-29T11:47:49, deptName=null, exprList=[EmpExpr(id=47, empId=69, begin=2026-06-19, end=2026-07-21, company=皇马马德里, job=左中场)])
+2026-06-29 11:48:26.131 [http-nio-8080-exec-4] DEBUG o.s.jdbc.support.JdbcTransactionManager-Creating new transaction with name [com.zzy.service.impl.EmpServiceImpl.updateById]: PROPAGATION_REQUIRED,ISOLATION_DEFAULT,-java.lang.Exception
+2026-06-29 11:48:26.132 [http-nio-8080-exec-4] DEBUG o.s.jdbc.support.JdbcTransactionManager-Acquired Connection [HikariProxyConnection@1529958822 wrapping com.mysql.cj.jdbc.ConnectionImpl@708ec41e] for JDBC transaction
+2026-06-29 11:48:26.132 [http-nio-8080-exec-4] DEBUG o.s.jdbc.support.JdbcTransactionManager-Switching JDBC Connection [HikariProxyConnection@1529958822 wrapping com.mysql.cj.jdbc.ConnectionImpl@708ec41e] to manual commit
+2026-06-29 11:48:26.168 [http-nio-8080-exec-4] DEBUG o.s.jdbc.support.JdbcTransactionManager-Initiating transaction commit
+2026-06-29 11:48:26.169 [http-nio-8080-exec-4] DEBUG o.s.jdbc.support.JdbcTransactionManager-Committing JDBC transaction on Connection [HikariProxyConnection@1529958822 wrapping com.mysql.cj.jdbc.ConnectionImpl@708ec41e]
+2026-06-29 11:48:26.180 [http-nio-8080-exec-4] DEBUG o.s.jdbc.support.JdbcTransactionManager-Releasing JDBC Connection [HikariProxyConnection@1529958822 wrapping com.mysql.cj.jdbc.ConnectionImpl@708ec41e] after transaction
+2026-06-29 11:48:26.194 [http-nio-8080-exec-4] INFO  com.zzy.interceptor.TokenInterceptor-postHandle...
+2026-06-29 11:48:26.194 [http-nio-8080-exec-4] INFO  com.zzy.interceptor.TokenInterceptor-afterCompletion...
+2026-06-29 11:48:26.238 [http-nio-8080-exec-6] INFO  com.zzy.interceptor.TokenInterceptor-DemoFilter doFilter start
+2026-06-29 11:48:26.239 [http-nio-8080-exec-6] INFO  com.zzy.interceptor.TokenInterceptor-token exists!
+2026-06-29 11:48:26.240 [http-nio-8080-exec-6] INFO  com.zzy.interceptor.TokenInterceptor-token is valid!
+2026-06-29 11:48:26.242 [http-nio-8080-exec-6] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=1, pageSize=10)
+2026-06-29 11:48:26.324 [http-nio-8080-exec-6] INFO  com.zzy.interceptor.TokenInterceptor-postHandle...
+2026-06-29 11:48:26.324 [http-nio-8080-exec-6] INFO  com.zzy.interceptor.TokenInterceptor-afterCompletion...
+2026-06-29 11:48:30.489 [http-nio-8080-exec-5] INFO  com.zzy.interceptor.TokenInterceptor-DemoFilter doFilter start
+2026-06-29 11:48:30.489 [http-nio-8080-exec-5] INFO  com.zzy.interceptor.TokenInterceptor-token exists!
+2026-06-29 11:48:30.491 [http-nio-8080-exec-5] INFO  com.zzy.interceptor.TokenInterceptor-token is valid!
+2026-06-29 11:48:30.495 [http-nio-8080-exec-5] INFO  com.zzy.controller.EmpController-Start delete emps: [69]
+2026-06-29 11:48:30.495 [http-nio-8080-exec-5] DEBUG o.s.jdbc.support.JdbcTransactionManager-Creating new transaction with name [com.zzy.service.impl.EmpServiceImpl.delete]: PROPAGATION_REQUIRED,ISOLATION_DEFAULT,-java.lang.Exception
+2026-06-29 11:48:30.496 [http-nio-8080-exec-5] DEBUG o.s.jdbc.support.JdbcTransactionManager-Acquired Connection [HikariProxyConnection@197040720 wrapping com.mysql.cj.jdbc.ConnectionImpl@708ec41e] for JDBC transaction
+2026-06-29 11:48:30.496 [http-nio-8080-exec-5] DEBUG o.s.jdbc.support.JdbcTransactionManager-Switching JDBC Connection [HikariProxyConnection@197040720 wrapping com.mysql.cj.jdbc.ConnectionImpl@708ec41e] to manual commit
+2026-06-29 11:48:30.521 [http-nio-8080-exec-5] DEBUG o.s.jdbc.support.JdbcTransactionManager-Initiating transaction commit
+2026-06-29 11:48:30.522 [http-nio-8080-exec-5] DEBUG o.s.jdbc.support.JdbcTransactionManager-Committing JDBC transaction on Connection [HikariProxyConnection@197040720 wrapping com.mysql.cj.jdbc.ConnectionImpl@708ec41e]
+2026-06-29 11:48:30.539 [http-nio-8080-exec-5] DEBUG o.s.jdbc.support.JdbcTransactionManager-Releasing JDBC Connection [HikariProxyConnection@197040720 wrapping com.mysql.cj.jdbc.ConnectionImpl@708ec41e] after transaction
+2026-06-29 11:48:30.547 [http-nio-8080-exec-5] INFO  com.zzy.interceptor.TokenInterceptor-postHandle...
+2026-06-29 11:48:30.547 [http-nio-8080-exec-5] INFO  com.zzy.interceptor.TokenInterceptor-afterCompletion...
+2026-06-29 11:48:30.562 [http-nio-8080-exec-8] INFO  com.zzy.interceptor.TokenInterceptor-DemoFilter doFilter start
+2026-06-29 11:48:30.562 [http-nio-8080-exec-8] INFO  com.zzy.interceptor.TokenInterceptor-token exists!
+2026-06-29 11:48:30.564 [http-nio-8080-exec-8] INFO  com.zzy.interceptor.TokenInterceptor-token is valid!
+2026-06-29 11:48:30.569 [http-nio-8080-exec-8] INFO  com.zzy.controller.EmpController-Start Pagination with parameters: EmpQueryParam(name=, gender=null, begin=null, end=null, page=1, pageSize=10)
+2026-06-29 11:48:30.600 [http-nio-8080-exec-8] INFO  com.zzy.interceptor.TokenInterceptor-postHandle...
+2026-06-29 11:48:30.600 [http-nio-8080-exec-8] INFO  com.zzy.interceptor.TokenInterceptor-afterCompletion...
+2026-06-29 12:04:02.322 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=10m23s341ms).
+2026-06-29 12:16:24.185 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=51s462ms).
+2026-06-29 12:25:57.035 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m1s553ms).
+2026-06-29 12:44:59.890 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=14m32s690ms).
+2026-06-29 12:45:29.122 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Retrograde clock change detected (housekeeper delta=29s225ms), soft-evicting connections from pool.
+2026-06-29 12:50:15.694 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2m16s461ms).
+2026-06-29 12:50:43.820 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Retrograde clock change detected (housekeeper delta=28s126ms), soft-evicting connections from pool.
+2026-06-29 12:51:45.969 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m2s149ms).
+2026-06-29 13:18:43.237 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=26m27s256ms).
+2026-06-29 13:37:57.520 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=17m14s254ms).
+2026-06-29 13:54:11.305 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m43s771ms).
+2026-06-29 13:56:42.943 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2m1s635ms).
+2026-06-29 16:53:12.314 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Retrograde clock change detected (housekeeper delta=28s95ms), soft-evicting connections from pool.
+2026-06-29 16:54:05.152 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=52s857ms).
+2026-06-29 17:08:51.556 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Retrograde clock change detected (housekeeper delta=27s536ms), soft-evicting connections from pool.
+2026-06-29 17:09:51.080 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Retrograde clock change detected (housekeeper delta=28s588ms), soft-evicting connections from pool.
+2026-06-29 17:12:35.053 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Retrograde clock change detected (housekeeper delta=26s613ms), soft-evicting connections from pool.
+2026-06-29 17:17:59.677 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Retrograde clock change detected (housekeeper delta=26s621ms), soft-evicting connections from pool.
+2026-06-29 17:20:47.011 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Retrograde clock change detected (housekeeper delta=29s8ms), soft-evicting connections from pool.
+2026-06-29 17:23:30.124 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Retrograde clock change detected (housekeeper delta=27s119ms), soft-evicting connections from pool.
+2026-06-29 17:42:01.359 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Retrograde clock change detected (housekeeper delta=28s503ms), soft-evicting connections from pool.
+2026-06-29 17:45:52.064 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2m45s982ms).
+2026-06-29 17:47:35.072 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m43s8ms).
+2026-06-29 17:49:38.253 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2m3s180ms).
+2026-06-29 18:15:37.011 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=56s775ms).
+2026-06-29 18:17:19.087 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m11s231ms).
+2026-06-29 18:41:04.496 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=23m45s409ms).
+2026-06-29 18:41:53.321 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=48s825ms).
+2026-06-29 20:02:07.922 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h17m37s726ms).
+2026-06-29 23:44:38.275 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Retrograde clock change detected (housekeeper delta=28s35ms), soft-evicting connections from pool.
+2026-06-29 23:55:27.641 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m47s257ms).

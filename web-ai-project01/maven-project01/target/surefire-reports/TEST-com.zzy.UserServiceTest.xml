@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="com.zzy.UserServiceTest" time="1.196" tests="7" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="socksProxyHost" value="127.0.0.1"/>
+    <property name="http.proxyHost" value="127.0.0.1"/>
+    <property name="java.specification.version" value="17"/>
+    <property name="sun.jnu.encoding" value="UTF-8"/>
+    <property name="java.class.path" value="/Users/zhangzhengyang/code/web-ai-project/web-ai-project01/maven-project01/target/test-classes:/Users/zhangzhengyang/code/web-ai-project/web-ai-project01/maven-project01/target/classes:/usr/local/maven/maven-repo/org/springframework/spring-context/6.2.18/spring-context-6.2.18.jar:/usr/local/maven/maven-repo/org/springframework/spring-aop/6.2.18/spring-aop-6.2.18.jar:/usr/local/maven/maven-repo/org/springframework/spring-beans/6.2.18/spring-beans-6.2.18.jar:/usr/local/maven/maven-repo/org/springframework/spring-core/6.2.18/spring-core-6.2.18.jar:/usr/local/maven/maven-repo/org/springframework/spring-jcl/6.2.18/spring-jcl-6.2.18.jar:/usr/local/maven/maven-repo/org/springframework/spring-expression/6.2.18/spring-expression-6.2.18.jar:/usr/local/maven/maven-repo/org/junit/jupiter/junit-jupiter/5.9.1/junit-jupiter-5.9.1.jar:/usr/local/maven/maven-repo/org/junit/jupiter/junit-jupiter-api/5.9.1/junit-jupiter-api-5.9.1.jar:/usr/local/maven/maven-repo/org/opentest4j/opentest4j/1.2.0/opentest4j-1.2.0.jar:/usr/local/maven/maven-repo/org/junit/platform/junit-platform-commons/1.9.1/junit-platform-commons-1.9.1.jar:/usr/local/maven/maven-repo/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/usr/local/maven/maven-repo/org/junit/jupiter/junit-jupiter-params/5.9.1/junit-jupiter-params-5.9.1.jar:/usr/local/maven/maven-repo/org/junit/jupiter/junit-jupiter-engine/5.9.1/junit-jupiter-engine-5.9.1.jar:/usr/local/maven/maven-repo/org/junit/platform/junit-platform-engine/1.9.1/junit-platform-engine-1.9.1.jar:"/>
+    <property name="https.proxyPort" value="7897"/>
+    <property name="java.vm.vendor" value="Eclipse Adoptium"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="java.vendor.url" value="https://adoptium.net/"/>
+    <property name="user.timezone" value="Asia/Shanghai"/>
+    <property name="os.name" value="Mac OS X"/>
+    <property name="java.vm.specification.version" value="17"/>
+    <property name="user.country" value="CN"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="sun.boot.library.path" value="/Library/Java/JavaVirtualMachines/temurin-17.jdk/Contents/Home/lib"/>
+    <property name="sun.java.command" value="/Users/zhangzhengyang/code/web-ai-project/web-ai-project01/maven-project01/target/surefire/surefirebooter-20260601172538450_3.jar /Users/zhangzhengyang/code/web-ai-project/web-ai-project01/maven-project01/target/surefire 2026-06-01T17-25-28_721-jvmRun1 surefire-20260601172538450_1tmp surefire_0-20260601172538450_2tmp"/>
+    <property name="http.nonProxyHosts" value="127.0.0.1|192.168.0.0/16|*.192.168.0.0/16|10.0.0.0/8|*.10.0.0.0/8|172.16.0.0/12|*.172.16.0.0/12|localhost|*.localhost|local|*.local|crashlytics.com|*.crashlytics.com|&lt;local&gt;|*.&lt;local&gt;"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="/Users/zhangzhengyang/code/web-ai-project/web-ai-project01/maven-project01/target/test-classes:/Users/zhangzhengyang/code/web-ai-project/web-ai-project01/maven-project01/target/classes:/usr/local/maven/maven-repo/org/springframework/spring-context/6.2.18/spring-context-6.2.18.jar:/usr/local/maven/maven-repo/org/springframework/spring-aop/6.2.18/spring-aop-6.2.18.jar:/usr/local/maven/maven-repo/org/springframework/spring-beans/6.2.18/spring-beans-6.2.18.jar:/usr/local/maven/maven-repo/org/springframework/spring-core/6.2.18/spring-core-6.2.18.jar:/usr/local/maven/maven-repo/org/springframework/spring-jcl/6.2.18/spring-jcl-6.2.18.jar:/usr/local/maven/maven-repo/org/springframework/spring-expression/6.2.18/spring-expression-6.2.18.jar:/usr/local/maven/maven-repo/org/junit/jupiter/junit-jupiter/5.9.1/junit-jupiter-5.9.1.jar:/usr/local/maven/maven-repo/org/junit/jupiter/junit-jupiter-api/5.9.1/junit-jupiter-api-5.9.1.jar:/usr/local/maven/maven-repo/org/opentest4j/opentest4j/1.2.0/opentest4j-1.2.0.jar:/usr/local/maven/maven-repo/org/junit/platform/junit-platform-commons/1.9.1/junit-platform-commons-1.9.1.jar:/usr/local/maven/maven-repo/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/usr/local/maven/maven-repo/org/junit/jupiter/junit-jupiter-params/5.9.1/junit-jupiter-params-5.9.1.jar:/usr/local/maven/maven-repo/org/junit/jupiter/junit-jupiter-engine/5.9.1/junit-jupiter-engine-5.9.1.jar:/usr/local/maven/maven-repo/org/junit/platform/junit-platform-engine/1.9.1/junit-platform-engine-1.9.1.jar:"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="/Users/zhangzhengyang"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2026-01-20"/>
+    <property name="java.home" value="/Library/Java/JavaVirtualMachines/temurin-17.jdk/Contents/Home"/>
+    <property name="file.separator" value="/"/>
+    <property name="https.proxyHost" value="127.0.0.1"/>
+    <property name="style.color" value="always"/>
+    <property name="basedir" value="/Users/zhangzhengyang/code/web-ai-project/web-ai-project01/maven-project01"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="/Users/zhangzhengyang/code/web-ai-project/web-ai-project01/maven-project01/target/surefire/surefirebooter-20260601172538450_3.jar"/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="ftp.nonProxyHosts" value="127.0.0.1|192.168.0.0/16|*.192.168.0.0/16|10.0.0.0/8|*.10.0.0.0/8|172.16.0.0/12|*.172.16.0.0/12|localhost|*.localhost|local|*.local|crashlytics.com|*.crashlytics.com|&lt;local&gt;|*.&lt;local&gt;"/>
+    <property name="java.runtime.version" value="17.0.18+8"/>
+    <property name="user.name" value="zhangzhengyang"/>
+    <property name="path.separator" value=":"/>
+    <property name="os.version" value="13.7.2"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Temurin-17.0.18+8"/>
+    <property name="maven.ext.class.path" value="/Applications/IntelliJ IDEA.app/Contents/plugins/maven/lib/maven-event-listener.jar"/>
+    <property name="localRepository" value="/usr/local/maven/maven-repo"/>
+    <property name="java.vendor.url.bug" value="https://github.com/adoptium/adoptium-support/issues"/>
+    <property name="java.io.tmpdir" value="/var/folders/1r/3ngc89jj3r3fpt0_p1d7qzr80000gn/T/"/>
+    <property name="idea.version" value="2025.3.1.1"/>
+    <property name="java.version" value="17.0.18"/>
+    <property name="user.dir" value="/Users/zhangzhengyang/code/web-ai-project/web-ai-project01/maven-project01"/>
+    <property name="os.arch" value="x86_64"/>
+    <property name="socksProxyPort" value="7897"/>
+    <property name="jansi.passthrough" value="true"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="native.encoding" value="UTF-8"/>
+    <property name="java.library.path" value="/Users/zhangzhengyang/Library/Java/Extensions:/Library/Java/Extensions:/Network/Library/Java/Extensions:/System/Library/Java/Extensions:/usr/lib/java:."/>
+    <property name="java.vm.info" value="mixed mode"/>
+    <property name="java.vendor" value="Eclipse Adoptium"/>
+    <property name="java.vm.version" value="17.0.18+8"/>
+    <property name="java.specification.maintenance.version" value="1"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeBig"/>
+    <property name="maven.repo.local" value="/usr/local/maven/maven-repo"/>
+    <property name="socksNonProxyHosts" value="127.0.0.1|192.168.0.0/16|*.192.168.0.0/16|10.0.0.0/8|*.10.0.0.0/8|172.16.0.0/12|*.172.16.0.0/12|localhost|*.localhost|local|*.local|crashlytics.com|*.crashlytics.com|&lt;local&gt;|*.&lt;local&gt;"/>
+    <property name="java.class.version" value="61.0"/>
+    <property name="http.proxyPort" value="7897"/>
+  </properties>
+  <testcase name="testGetGenderAssertion" classname="UserServiceTest" time="0.788"/>
+  <testcase name="testGetGenderAssertionParametrized(String)[1]" classname="UserServiceTest" time="0.13"/>
+  <testcase name="testGetGenderAssertionParametrized(String)[2]" classname="UserServiceTest" time="0.005"/>
+  <testcase name="testGetGenderAssertionParametrized(String)[3]" classname="UserServiceTest" time="0.003"/>
+  <testcase name="testGetGenderAssertion2" classname="UserServiceTest" time="0.008"/>
+  <testcase name="testGetGender" classname="UserServiceTest" time="0.003">
+    <system-out><![CDATA[女
+]]></system-out>
+  </testcase>
+  <testcase name="testGetAge" classname="UserServiceTest" time="0.053">
+    <system-out><![CDATA[48
+]]></system-out>
+  </testcase>
+</testsuite>
